@@ -3,9 +3,10 @@ import { readEntries, RIGHTS, STATUS, CLIENTS, CATEGORIES } from "./lib.mjs";
 const data = await readEntries();
 const errors = [];
 const ids = new Set();
-const allowedSections = new Set(["online", "shutdown"]);
+const allowedSections = new Set(["online", "github", "shutdown"]);
 const allowedKinds = new Set(["platform", "game"]);
 const allowedCategories = new Set(Object.keys(CATEGORIES));
+const allowedGithubCategories = new Set(["browser", "engine-remake"]);
 const allowedStatuses = new Set(Object.keys(STATUS));
 const allowedClients = new Set(Object.keys(CLIENTS));
 const allowedRights = new Set(Object.keys(RIGHTS));
@@ -101,6 +102,27 @@ for (const e of data.entries ?? []) {
       fail(id, "shutdown_year 不能早于 release_year");
     }
     if (e.kind !== undefined) fail(id, "停服条目不应包含 kind");
+  }
+
+  if (e.section === "github") {
+    if (!allowedGithubCategories.has(e.category)) {
+      fail(id, `GitHub 项目 category 非法：${e.category}`);
+    }
+    if (!nonEmptyString(e.game)) fail(id, "GitHub 项目必须提供 game");
+    if (!nonEmptyString(e.original_name)) {
+      fail(id, "GitHub 项目必须提供 original_name");
+    }
+    if (!Number.isInteger(e.release_year)) {
+      fail(id, "GitHub 项目必须提供整数 release_year");
+    }
+    if (e.kind !== undefined) fail(id, "GitHub 项目不应包含 kind");
+    try {
+      if (!new URL(e.links[0].url).hostname.endsWith("github.com")) {
+        fail(id, "GitHub 项目的主链接必须指向 github.com");
+      }
+    } catch {
+      // URL 本身已经在通用链接校验里报过
+    }
   }
 }
 

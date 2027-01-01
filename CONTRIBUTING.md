@@ -96,13 +96,15 @@ npm run build
 
 字段含义：
 
-- `section`：`online` 或 `shutdown`；
+- `section`：`online`、`github` 或 `shutdown`；
 - `kind`：只给线上条目，`platform` / `game`；
-- `category`：只给停服条目，`licensed` / `open` / `official` / `community`；
+- `category`：停服条目用 `licensed` / `open` / `official` / `community`；GitHub 项目用 `browser` / `engine-remake`；
 - `status`：`live` / `beta` / `alpha` / `preserved` / `self-host`；
 - `rights`：标签的意思见 [docs/criteria.md](docs/criteria.md)；
 - `client`：`none` / `launcher` / `own-client` / `project-download`；
 - `reviewed`：这次核对的日期。
+
+GitHub 项目的主链接必须是 `github.com` 上的项目页；README 表格里的“类型”会按 `category` 显示成“浏览器移植”或“引擎重制”。
 
 ## 来源怎么写
 

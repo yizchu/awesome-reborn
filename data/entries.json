@@ -292,6 +292,174 @@
       "reviewed": "2027-01-01"
     },
     {
+      "id": "z2rs",
+      "section": "github",
+      "category": "browser",
+      "name": "z2rs",
+      "game": "Zelda II: The Adventure of Link",
+      "original_name": "Zelda II: The Adventure of Link",
+      "status": "live",
+      "access": "浏览器 / 桌面",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "z2rs 代码为 MIT；游戏 ROM、美术和角色归 Nintendo 等权利人，项目要求自备 ROM。",
+      "code_license": "MIT",
+      "release_year": 1987,
+      "summary": "用 Rust 重写的 Zelda II，桌面和浏览器都能跑；需要自备 NES ROM。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/troyedwardsjr/z2rs"
+        },
+        {
+          "label": "在线版",
+          "url": "https://z2rs.com/"
+        }
+      ],
+      "caution": "没有 ROM 只能看到启动界面；不要从网盘下 ROM。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "generalsx-web",
+      "section": "github",
+      "category": "browser",
+      "name": "GeneralsX for Web",
+      "game": "Command & Conquer: Generals – Zero Hour",
+      "original_name": "Command & Conquer: Generals – Zero Hour",
+      "status": "beta",
+      "access": "浏览器",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "GeneralsX for Web 以 GPL-3.0 开源，基于 EA 公开的 GeneralsGameCode；游戏数据仍需自备正版副本，EA 未背书。",
+      "code_license": "GPL-3.0",
+      "release_year": 2003,
+      "summary": "把开源版 C&C Generals: Zero Hour 引擎编译成 WebAssembly，在浏览器里跑；需要自备游戏文件。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fadi-labib/generals-dx8wasm"
+        },
+        {
+          "label": "浏览器版",
+          "url": "https://generals.fadilabib.com/"
+        }
+      ],
+      "caution": "非 EA 官方；需要自备游戏文件。浏览器里跑大场面 RTS 可能受性能影响。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "openrct2",
+      "section": "github",
+      "category": "engine-remake",
+      "name": "OpenRCT2",
+      "game": "RollerCoaster Tycoon 2",
+      "original_name": "RollerCoaster Tycoon 2",
+      "status": "live",
+      "access": "Windows / macOS / Linux",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "OpenRCT2 代码以 GPL-3.0 开源；RollerCoaster Tycoon 2 的游戏素材归其权利人，需要自备游戏文件。",
+      "code_license": "GPL-3.0",
+      "release_year": 2002,
+      "summary": "《过山车大亨 2》的开源引擎重制，支持多人、高分辨率和现代系统。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/OpenRCT2/OpenRCT2"
+        },
+        {
+          "label": "官网",
+          "url": "https://openrct2.io/"
+        }
+      ],
+      "caution": "需要自备《RollerCoaster Tycoon 2》游戏文件；不包含原版素材。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "openmw",
+      "section": "github",
+      "category": "engine-remake",
+      "name": "OpenMW",
+      "game": "The Elder Scrolls III: Morrowind",
+      "original_name": "The Elder Scrolls III: Morrowind",
+      "status": "live",
+      "access": "Windows / macOS / Linux / Android",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "OpenMW 代码以 GPL-3.0 开源；Morrowind 游戏素材归其权利人，需要自备游戏文件。GitHub 是镜像，主仓库在 GitLab。",
+      "code_license": "GPL-3.0",
+      "release_year": 2002,
+      "summary": "《上古卷轴 3：晨风》的开源引擎重制，支持现代系统、模组和更高分辨率。",
+      "links": [
+        {
+          "label": "GitHub 镜像",
+          "url": "https://github.com/OpenMW/openmw"
+        },
+        {
+          "label": "官网",
+          "url": "https://openmw.org/"
+        }
+      ],
+      "caution": "需要自备 Morrowind 游戏文件；GitHub 仓库是镜像。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "openra",
+      "section": "github",
+      "category": "engine-remake",
+      "name": "OpenRA",
+      "game": "Command & Conquer: Red Alert",
+      "original_name": "Command & Conquer: Red Alert",
+      "status": "live",
+      "access": "Windows / macOS / Linux / BSD",
+      "client": "none",
+      "rights": "open-code",
+      "rights_note": "OpenRA 代码以 GPL-3.0 开源；自带免费素材，部分第三方模组可能仍需要原版游戏文件。",
+      "code_license": "GPL-3.0",
+      "release_year": 1996,
+      "summary": "用 C# 重写的早期 Westwood RTS 引擎，可玩 Red Alert、Tiberian Dawn 和 Dune 2000 风格内容。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/OpenRA/OpenRA"
+        },
+        {
+          "label": "官网",
+          "url": "https://www.openra.net/"
+        }
+      ],
+      "caution": "官方自带内容可直接玩；部分模组可能仍需要原版游戏文件。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "openttd",
+      "section": "github",
+      "category": "engine-remake",
+      "name": "OpenTTD",
+      "game": "Transport Tycoon Deluxe",
+      "original_name": "Transport Tycoon Deluxe",
+      "status": "live",
+      "access": "Windows / macOS / Linux",
+      "client": "none",
+      "rights": "open-code",
+      "rights_note": "OpenTTD 主程序以 GPL-2.0 开源，部分第三方模块有单独许可；自带免费图形和音效。",
+      "code_license": "GPL-2.0（部分第三方模块例外）",
+      "release_year": 1995,
+      "summary": "《运输大亨豪华版》的开源重制，自带免费图形和音效，支持多人。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/OpenTTD/OpenTTD"
+        },
+        {
+          "label": "官网",
+          "url": "https://www.openttd.org/"
+        }
+      ],
+      "caution": "主程序和自带素材可直接玩；某些第三方模块有单独许可。",
+      "reviewed": "2027-01-01"
+    },
+    {
       "id": "city-of-heroes-homecoming",
       "section": "shutdown",
       "category": "licensed",
@@ -1059,6 +1227,60 @@
         }
       ],
       "caution": "需要自备零售客户端；这是自建/研究项目，不是公开运营的服务器。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "asherons-call-ace",
+      "section": "shutdown",
+      "category": "community",
+      "name": "ACE (ACEmulator)",
+      "game": "Asheron's Call",
+      "original_name": "Asheron's Call",
+      "status": "live",
+      "access": "自建服务器",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "ACE 代码以 AGPL-3.0 开源；Asheron's Call 客户端与素材归其权利人，项目不提供客户端。",
+      "code_license": "AGPL-3.0",
+      "release_year": 1999,
+      "shutdown_year": 2017,
+      "summary": "Asheron's Call 的开源服务器模拟器，已持续维护多年；需要自备客户端并自己搭建。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ACEmulator/ACE"
+        },
+        {
+          "label": "项目官网",
+          "url": "https://emulator.ac/"
+        }
+      ],
+      "caution": "需要自备客户端和数据库环境；项目与权利方无关。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "tabula-rasa-rasa-net",
+      "section": "shutdown",
+      "category": "community",
+      "name": "Rasa.NET (Infinite Rasa)",
+      "game": "Tabula Rasa",
+      "original_name": "Tabula Rasa",
+      "status": "alpha",
+      "access": "自建服务器",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "Rasa.NET 代码以 GPL-3.0 开源；Tabula Rasa 客户端与素材归 NCsoft 等权利人，项目不提供。",
+      "code_license": "GPL-3.0",
+      "release_year": 2007,
+      "shutdown_year": 2009,
+      "summary": "Tabula Rasa 的开源服务器模拟器，仍在开发；需要自备客户端并自己搭建。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/InfiniteRasa/Rasa.NET"
+        }
+      ],
+      "caution": "目前仍在开发阶段，不是开箱即玩的服务器；需要 Tabula Rasa 客户端。",
       "reviewed": "2027-01-01"
     }
   ]

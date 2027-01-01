@@ -30,6 +30,11 @@ export const CLIENTS = {
   "project-download": "项目提供下载"
 };
 
+export const GITHUB_TYPES = {
+  browser: "浏览器移植",
+  "engine-remake": "引擎重制"
+};
+
 export const CATEGORIES = {
   licensed: {
     title: "有明确授权",
@@ -117,13 +122,6 @@ export function accessCell(e) {
   return `${esc(e.access)}<br><sub>${esc(CLIENTS[e.client] ?? e.client)}</sub>`;
 }
 
-function extraLinks(e) {
-  const links = e.links
-    .slice(1)
-    .map(({ label, url }) => `[${esc(label)}](${url})`);
-  return links.length > 0 ? links.join(" · ") : "—";
-}
-
 function sourceTag(e) {
   const tag = RIGHTS[e.rights] ?? RIGHTS.unclear;
   return `${tag.icon} ${tag.label}`;
@@ -132,25 +130,36 @@ function sourceTag(e) {
 function onlineTable(entries, firstHeader) {
   const rows = entries.map((e) => {
     const link = firstLink(e);
-    return `| [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${esc(CLIENTS[e.client] ?? e.client)} | ${sourceTag(e)} | ${e.reviewed} | ${extraLinks(e)} |`;
+    return `| [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| ${firstHeader} | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
-| --- | --- | --- | --- | --- | --- | --- |
+  return `| ${firstHeader} | 状态 | 获取 | 来源 | 核对 |
+| --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
 
 function shutdownTable(entries) {
   const rows = entries.map((e) => {
     const link = firstLink(e);
-    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${esc(CLIENTS[e.client] ?? e.client)} | ${sourceTag(e)} | ${e.reviewed} | ${extraLinks(e)} |`;
+    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| 游戏 | 项目 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+  return `| 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
+| --- | --- | --- | --- | --- | --- |
+${rows.join("\n")}`;
+}
+
+function githubTable(entries) {
+  const rows = entries.map((e) => {
+    const link = firstLink(e);
+    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(GITHUB_TYPES[e.category] ?? e.category)} | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
+  });
+  return `| 游戏 | 项目 | 类型 | 状态 | 平台 | 来源 | 核对 |
+| --- | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
 
 export function awesomeListMd(data) {
   const online = data.entries.filter((e) => e.section === "online");
+  const github = data.entries.filter((e) => e.section === "github");
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
@@ -171,6 +180,10 @@ ${onlineTable(platform, "名称")}
 ### 单款游戏
 
 ${onlineTable(games, "游戏")}
+
+## GitHub 项目
+
+${githubTable(github)}
 
 ## 停服重建
 

@@ -8,7 +8,6 @@
 | --- | --- | --- | --- |
 | FusionFall | OpenFusion 已有主列表；社区还有 Retrobution 等分支 | 存在多个名称相近的服务器与营销站点，需要确认哪一个与核心团队一致 | 核对 OpenFusion 官方 Discord/文档与各分支关系 |
 | RuneScape Classic | OpenRSC 已收录；还有别的 RSC 私服 | 私服数量多，部分长期停更或源码状态不明 | 只保留有公开代码和活跃社区的项目 |
-| Tabula Rasa | 社区曾讨论复活 | 官方客户端获取、服务器状态均未核实 | 确认是否有可运行的项目与合法客户端来源 |
 | Auto Assault | 老 MMO 保存讨论 | 未见稳定公开项目 | 继续观察 |
 | Star Wars: Uprising | 停服后曾有离线化/恢复讨论 | 没有确认公开在线项目 | 关注项目仓库与社区公告 |
 | Dragalia Lost | 停服后存在私服/离线化讨论 | 法律状态与客户端获取方式复杂 | 只考虑有公开代码、可核验来源的项目 |
@@ -19,6 +18,7 @@
 ## 最近加进主列表的
 
 - **The Matrix Online**：Hardline Dreams / mxo-hd 服务器模拟器（MIT，自己搭着用）。没找到公开运营的服务器，所以主列表写的是“自建”，不是“在线”。
+- **Tabula Rasa**：Rasa.NET（GPL-3.0，开发中，自己搭着用）。项目还在开发，先放进主列表并标明 Alpha。
 
 ## 有线索怎么提
 

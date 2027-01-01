@@ -1,5 +1,5 @@
 name: 推荐资源
-description: 推荐一个线上可玩或停服重建的游戏资源
+description: 推荐一个线上可玩、GitHub 项目或停服重建的游戏资源
 title: "Add: "
 labels:
   - resource
@@ -21,6 +21,7 @@ body:
       label: 类别
       options:
         - 线上即玩
+        - GitHub 项目（浏览器移植 / 引擎重制）
         - 停服重建（有明确授权）
         - 停服重建（开放素材）
         - 停服重建（官方重启）
