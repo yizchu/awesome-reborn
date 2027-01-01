@@ -96,6 +96,10 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **iGoogle** | [iGoogle revival](https://github.com/sardistic/iGoogle) | 测试中 | 本地 / 自建 | 社区项目 | 2027-01-01 |
 | **The Palace** | [Avatar Palace](https://avatarpalace.net/) | 在线 | 桌面客户端 | 社区项目 | 2027-01-01 |
 | **Friendster** | [Friendster](https://friendster.com/) | 在线 | 网页 / iOS / Android | 待核实 | 2027-01-01 |
+| **天涯社区** | [天涯社区](https://www.tianya.net/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
+| **西祠胡同** | [西祠胡同](https://www.xici.com/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
+| **射手网** | [射手网(伪) / ASSRT](https://assrt.net/) | 在线 | 浏览器 | 社区项目 | 2027-01-01 |
+| **IGN 中国** | [IGN中国](https://www.ign.com.cn/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
 
 ## 应用重制
 
@@ -115,6 +119,9 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Gowalla** | [Gowalla](https://gowalla.framer.website/) | 测试中 | iOS / 网页 | 官方运营 | 2027-01-01 |
 | **Eudora** | [Eudora 7.2](https://github.com/HansWurst81675/Eudora7.2) | 在线 | Windows | 社区项目 | 2027-01-01 |
 | **Picasa** | [PicasaPy](https://github.com/sanchomuzax/PicasaPy) | 测试中 | Linux | 仅代码开源 | 2027-01-01 |
+| **QQ宠物** | [QQ宠物（手机QQ）](https://im.qq.com/) | 在线 | 手机 QQ 内 | 官方运营 | 2027-01-01 |
+| **微视** | [微视](https://weishi.qq.com/) | 在线 | iOS / Android | 官方运营 | 2027-01-01 |
+| **人人影视** | [人人影视分享精彩](https://www.yyets.com/) | 在线 | iOS / Android | 待核实 | 2027-01-01 |
 <!-- LIST:END -->
 
 ## Contributing

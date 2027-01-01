@@ -2005,6 +2005,167 @@
       ],
       "caution": "目前面向 Linux；还在开发；不是 Google 官方。",
       "reviewed": "2027-01-01"
+    },
+    {
+      "id": "tianya",
+      "section": "website",
+      "name": "天涯社区",
+      "original_name": "天涯社区",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "official",
+      "rights_note": "原天涯公司和新天涯联合工作组恢复访问；不是第三方仿站。",
+      "code_license": null,
+      "release_year": 1999,
+      "shutdown_year": 2023,
+      "summary": "停摆三年后，2026 年 6 月以 tianya.net 恢复访问，老帖在分批回来。",
+      "links": [
+        {
+          "label": "天涯社区",
+          "url": "https://www.tianya.net/"
+        }
+      ],
+      "caution": "老帖和互动功能分批恢复；tianya.cn 暂时不可用。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "xici",
+      "section": "website",
+      "name": "西祠胡同",
+      "original_name": "西祠胡同",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "official",
+      "rights_note": "西祠运营团队恢复的站点；2026-07-01 重新上线。",
+      "code_license": null,
+      "release_year": 1998,
+      "shutdown_year": 2021,
+      "summary": "停更五年后，2026 年 7 月以 xici.com 重新上线，先开放浏览。",
+      "links": [
+        {
+          "label": "西祠胡同",
+          "url": "https://www.xici.com/"
+        }
+      ],
+      "caution": "登录、发帖和老数据恢复是分步骤的，进度看官方。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "shooter-assrt",
+      "section": "website",
+      "name": "射手网(伪) / ASSRT",
+      "original_name": "射手网",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "fan",
+      "rights_note": "原射手网 2014 年关闭；assrt.net 是爱好者做的仿站/镜像，不是原站。",
+      "code_license": null,
+      "release_year": 2000,
+      "shutdown_year": 2014,
+      "summary": "原射手网关闭后，爱好者做的字幕站和镜像，保留了下载和字幕库。",
+      "links": [
+        {
+          "label": "射手网(伪)",
+          "url": "https://assrt.net/"
+        }
+      ],
+      "caution": "不是原射手网官方；字幕版权和来源需自行判断。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "ign-china",
+      "section": "website",
+      "name": "IGN中国",
+      "original_name": "IGN 中国",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "official",
+      "rights_note": "Ziff Davis 旗下 IGN 的中国站，由腾讯经授权运营；旧站 2018 年停运。",
+      "code_license": null,
+      "release_year": 2017,
+      "shutdown_year": 2018,
+      "summary": "IGN 的中文游戏资讯站，旧站 2018 年停运，2020 年由腾讯重新上线。",
+      "links": [
+        {
+          "label": "IGN中国",
+          "url": "https://www.ign.com.cn/"
+        }
+      ],
+      "caution": "和英文站内容不完全同步；由腾讯运营。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "qq-pet",
+      "section": "app",
+      "name": "QQ宠物（手机QQ）",
+      "original_name": "QQ宠物",
+      "status": "live",
+      "access": "手机 QQ 内",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "腾讯官方；2026 年 7 月在手机 QQ 内回归。",
+      "code_license": null,
+      "release_year": 2005,
+      "shutdown_year": 2018,
+      "summary": "腾讯在 2026 年 7 月把 QQ 宠物放回手机 QQ，支持 AI 性格和好友互动。",
+      "links": [
+        {
+          "label": "手机 QQ",
+          "url": "https://im.qq.com/"
+        }
+      ],
+      "caution": "入口是手机 QQ 搜索“QQ宠物”；不是原 PC 版，老宠物数据没有。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "weishi",
+      "section": "app",
+      "name": "微视",
+      "original_name": "微视",
+      "status": "live",
+      "access": "iOS / Android",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "腾讯官方；2017 年停运后于 2018 年重启。",
+      "code_license": null,
+      "release_year": 2013,
+      "shutdown_year": 2017,
+      "summary": "腾讯短视频 App 微视在 2017 年停运后重启，现在还在运营。",
+      "links": [
+        {
+          "label": "微视",
+          "url": "https://weishi.qq.com/"
+        }
+      ],
+      "caution": "重启版和 2013 版的内容、产品形态不同。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "yyets",
+      "section": "app",
+      "name": "人人影视分享精彩",
+      "original_name": "人人影视",
+      "status": "live",
+      "access": "iOS / Android",
+      "client": "project-download",
+      "rights": "unclear",
+      "rights_note": "2026 年新 App 以“人人影视分享精彩”上线，与旧人人影视切割；与华数传媒合作，片源为正版购买。",
+      "code_license": null,
+      "release_year": 2003,
+      "shutdown_year": 2020,
+      "summary": "2026 年以“人人影视分享精彩”App 回归，和华数传媒合作，正版片源和会员制。",
+      "links": [
+        {
+          "label": "人人影视",
+          "url": "https://www.yyets.com/"
+        }
+      ],
+      "caution": "和旧人人影视字幕组切割；会员付费；品牌授权关系以官方为准。",
+      "reviewed": "2027-01-01"
     }
   ]
 }
