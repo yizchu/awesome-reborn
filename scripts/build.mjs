@@ -3,8 +3,7 @@ import path from "node:path";
 import {
   ROOT,
   readEntries,
-  statsMd,
-  featuredMd,
+  awesomeListMd,
   playNowMd,
   revivedMd
 } from "./lib.mjs";
@@ -70,15 +69,10 @@ if (readme === null) {
   ok = false;
 } else {
   const nextReadme = replaceSection(
-    replaceSection(
-      readme,
-      "<!-- STATS:START -->",
-      "<!-- STATS:END -->",
-      statsMd(data)
-    ),
-    "<!-- FEATURED:START -->",
-    "<!-- FEATURED:END -->",
-    featuredMd(data)
+    readme,
+    "<!-- LIST:START -->",
+    "<!-- LIST:END -->",
+    awesomeListMd(data)
   );
 
   if (checkOnly) {

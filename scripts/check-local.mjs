@@ -32,7 +32,7 @@ const broken = [];
 let checked = 0;
 
 for (const file of files) {
-  const text = await readFile(file, "utf8");
+  const text = (await readFile(file, "utf8")).replace(/```[\s\S]*?```/g, "");
   const pattern = /\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g;
   for (const match of text.matchAll(pattern)) {
     let target = match[1].trim();

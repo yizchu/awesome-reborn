@@ -47,7 +47,7 @@ export const CATEGORIES = {
       "原厂或者接手运营的公司自己重新开的服。一般走官方渠道，有的要买断。"
   },
   community: {
-    title: "社区重建",
+    title: "粉丝项目",
     intro:
       "粉丝自己做的，和权利方没关系。能玩，但服务器可能随时关，法律风险也要自己判断。"
   }
@@ -117,54 +117,47 @@ export function accessCell(e) {
   return `${esc(e.access)}<br><sub>${esc(CLIENTS[e.client] ?? e.client)}</sub>`;
 }
 
-export function stats(data) {
+function listItem(e) {
+  const link = firstLink(e);
+  const tag = RIGHTS[e.rights] ?? RIGHTS.unclear;
+  return `- [${esc(e.name)}](${link.url}) - ${esc(e.summary)}（${tag.icon} ${tag.label}）`;
+}
+
+function listItems(entries) {
+  return entries.map(listItem).join("\n");
+}
+
+export function awesomeListMd(data) {
   const online = data.entries.filter((e) => e.section === "online");
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
-  const byKind = (kind) => online.filter((e) => e.kind === kind).length;
-  const byCategory = (category) =>
-    shutdown.filter((e) => e.category === category).length;
-  const browser = data.entries.filter(
-    (e) => e.kind !== "tool" && String(e.access).includes("浏览器")
-  ).length;
+  const platform = online.filter((e) => e.kind === "platform");
+  const games = online.filter((e) => e.kind === "game");
+  const tools = online.filter((e) => e.kind === "tool");
+  const categoryOrder = ["licensed", "open", "official", "community"];
+  const categorySections = categoryOrder.map((category) => {
+    const entries = shutdown.filter((e) => e.category === category);
+    return `### ${CATEGORIES[category].title}
 
-  return {
-    total: data.entries.length,
-    online: online.length,
-    platforms: byKind("platform"),
-    games: byKind("game"),
-    tools: byKind("tool"),
-    shutdown: shutdown.length,
-    licensed: byCategory("licensed"),
-    open: byCategory("open"),
-    official: byCategory("official"),
-    community: byCategory("community"),
-    browser
-  };
-}
-
-export function statsMd(data) {
-  const s = stats(data);
-  return [
-    `- 现在一共 **${s.total}** 条：能在线玩的 **${s.online}** 条（网站 ${s.platforms}、单款游戏 ${s.games}、工具 ${s.tools}），停服后重开的 **${s.shutdown}** 条（有授权 ${s.licensed}、开放素材 ${s.open}、官方重启 ${s.official}、粉丝项目 ${s.community}）。`,
-    `- 其中 **${s.browser}** 条能用浏览器打开（包括网页入口和网页客户端）。`,
-    `- 最近核对：**${data.updated}**。项目状态会变，以官网为准。`
-  ].join("\n");
-}
-
-export function featuredMd(data) {
-  const rows = data.entries.filter((e) => e.featured).map((e) => {
-    const type =
-      e.section === "online"
-        ? `线上 · ${e.kind === "game" ? "游戏" : e.kind === "tool" ? "工具" : "平台"}`
-        : `停服 · ${CATEGORIES[e.category]?.title ?? e.category}`;
-    const link = firstLink(e);
-    return `| ${type} | **${esc(e.name)}** | ${esc(e.summary)} | [${esc(link.label)}](${link.url}) |`;
+${listItems(entries)}`;
   });
-  return [
-    "| 类型 | 名称 | 一句话 | 入口 |",
-    "| --- | --- | --- | --- |",
-    ...rows
-  ].join("\n");
+
+  return `## 线上即玩
+
+### 游戏站与档案
+
+${listItems(platform)}
+
+### 单款游戏
+
+${listItems(games)}
+
+### 工具
+
+${listItems(tools)}
+
+## 停服重建
+
+${categorySections.join("\n\n")}`;
 }
 
 export function playNowMd(data) {
@@ -269,7 +262,7 @@ ${rows.join("\n")}
 - **有明确授权**：权利方点头了。现在最确定的是 Homecoming。
 - **开放素材/代码**：权利方公开了美术或服务器代码。注意，“服务器代码开源”和“游戏客户端/美术能用”是两回事。
 - **官方重启**：原厂或接手的人自己重开。有的要买，有的只在部分平台能玩。
-- **社区重建**：粉丝自己做的，和权利方没关系。它保存了老游戏，但能撑多久、会不会有法律问题，都要看地区和权利人的态度。这里只记录，不替你判断合法不合法。
+- **粉丝项目**：粉丝自己做的，和权利方没关系。它保存了老游戏，但能撑多久、会不会有法律问题，都要看地区和权利人的态度。这里只记录，不替你判断合法不合法。
 - 有的项目要**自己准备原版客户端**，有的启动器会帮你下。别从网盘、论坛附件或者“整合包”里捡来源不明的客户端。
 - 标签说明见 [docs/criteria.md](../docs/criteria.md)。
 

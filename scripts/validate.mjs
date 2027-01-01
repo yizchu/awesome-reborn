@@ -104,13 +104,10 @@ for (const e of data.entries ?? []) {
   }
 }
 
-const featured = (data.entries ?? []).filter((e) => e.featured);
-if (featured.length === 0) errors.push("至少需要一个 featured 条目");
-
 if (errors.length > 0) {
   console.error("✗ 数据校验失败：");
   for (const error of errors) console.error(`  - ${error}`);
   process.exit(1);
 }
 
-console.log(`✓ 数据校验通过：${data.entries.length} 条，${featured.length} 条精选。`);
+console.log(`✓ 数据校验通过：${data.entries.length} 条。`);

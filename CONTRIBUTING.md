@@ -21,7 +21,7 @@
 
 所有条目都在 [data/entries.json](data/entries.json)。
 
-`games/play-now.md`、`games/revived.md` 和 README 里带标记的表格是脚本生成的，别直接改。改完数据跑：
+`games/play-now.md`、`games/revived.md` 和 README 里带标记的列表是脚本生成的，别直接改。改完数据跑：
 
 ```bash
 npm run check
@@ -102,7 +102,6 @@ npm run build
 - `status`：`live` / `beta` / `alpha` / `preserved` / `self-host`；
 - `rights`：标签的意思见 [docs/criteria.md](docs/criteria.md)；
 - `client`：`none` / `launcher` / `own-client` / `project-download`；
-- `featured`：可加 `true`，会进 README 的精选区；
 - `reviewed`：这次核对的日期。
 
 ## 来源怎么写

@@ -9,7 +9,7 @@
 - **有明确授权**：权利方点头了。现在最确定的是 Homecoming。
 - **开放素材/代码**：权利方公开了美术或服务器代码。注意，“服务器代码开源”和“游戏客户端/美术能用”是两回事。
 - **官方重启**：原厂或接手的人自己重开。有的要买，有的只在部分平台能玩。
-- **社区重建**：粉丝自己做的，和权利方没关系。它保存了老游戏，但能撑多久、会不会有法律问题，都要看地区和权利人的态度。这里只记录，不替你判断合法不合法。
+- **粉丝项目**：粉丝自己做的，和权利方没关系。它保存了老游戏，但能撑多久、会不会有法律问题，都要看地区和权利人的态度。这里只记录，不替你判断合法不合法。
 - 有的项目要**自己准备原版客户端**，有的启动器会帮你下。别从网盘、论坛附件或者“整合包”里捡来源不明的客户端。
 - 标签说明见 [docs/criteria.md](../docs/criteria.md)。
 
@@ -47,7 +47,7 @@
 | **Grand Chase**<br><sub>2003–2015</sub> | **GrandChase / GrandChase Classic**<br>2015 年停服后由 KOG 重启；Steam 全球版 GrandChase 于 2021-07-28 上线，部分亚洲渠道使用 GrandChase Classic 名称。<br>⚠️ 不同地区的发行渠道、语言版本与服务状态可能不同；请认准 KOG 官方渠道。 | 在线 | Steam / 官方平台<br><sub>项目提供下载</sub> | **🟢 官方运营**<br>原开发商 KOG 推出的官方重启版本；Steam 全球版名为 GrandChase，部分亚洲渠道使用 GrandChase Classic 名称。 | [官方页面（Playpark / GCC）](https://gcc.playpark.com/) · [Steam 全球版](https://store.steampowered.com/app/985810/GrandChase/) |
 | **Gigantic**<br><sub>2017–2018</sub> | **Gigantic: Rampage Edition**<br>原 5v5 英雄射击 MMO 于 2018 年停服，2024 年以买断制 Rampage Edition 回归，支持跨平台联机。<br>⚠️ 需要付费购买；联机人数和匹配体验会影响实际可玩性。 | 在线 | PC / 主机商店<br><sub>项目提供下载</sub> | **🟢 官方运营**<br>Abstraction Games 开发、Arc Games 发行的官方买断制重启版本（2024-04-09）。 | [官方网站](https://www.gogigantic.com/) · [Arc Games 商店页](https://www.arcgames.com/en/store/gigantic-rampage-edition/4419) |
 
-## 四、社区重建
+## 四、粉丝项目
 
 粉丝自己做的，和权利方没关系。能玩，但服务器可能随时关，法律风险也要自己判断。
 
