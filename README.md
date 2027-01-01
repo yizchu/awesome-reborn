@@ -45,7 +45,7 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Command & Conquer: Red Alert** | [OpenRA](https://github.com/OpenRA/OpenRA) | 引擎重制 | 在线 | Windows / macOS / Linux / BSD | 仅代码开源 | 2027-01-01 |
 | **Transport Tycoon Deluxe** | [OpenTTD](https://github.com/OpenTTD/OpenTTD) | 引擎重制 | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
 
-## 停服重建
+## 停运重建
 
 | 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |

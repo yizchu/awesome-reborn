@@ -167,22 +167,17 @@ export function awesomeListMd(data) {
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
+  const onlineEntries = [...platform, ...games];
 
   return `## 线上即玩
 
-### 游戏站与档案
-
-${onlineTable(platform, "名称")}
-
-### 单款游戏
-
-${onlineTable(games, "名称")}
+${onlineTable(onlineEntries, "名称")}
 
 ## GitHub 项目
 
 ${githubTable(github)}
 
-## 停服重建
+## 停运重建
 
 ${shutdownTable(shutdown)}`;
 }
