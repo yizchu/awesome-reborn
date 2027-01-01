@@ -20,39 +20,16 @@
 - 想找来源更清楚的：先看**有明确授权**、**开放素材**，以及线上用 freeware/shareware 的。
 - 还在测试、暂时玩不了的：New Foundations 现在还是 Alpha；SWGEmu Finalizer 已于 2026-12-31 关闭，Pre-CU 社区由 New Foundations 接着做。
 
-## 一、有明确授权
-
-权利方点头同意过的项目。能玩不代表能随便转载，具体还要看它们的协议。
+## 项目列表
 
 | 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
 | --- | --- | --- | --- | --- | --- |
 | **City of Heroes**<br><sub>2004–2012</sub> | **Homecoming**<br>NCSoft 2012 年关了 City of Heroes。Homecoming 2024 年拿到 NCSOFT 的有限授权，现在还在开服。<br>⚠️ 这是有条件和期限的有限授权，不是把 IP 给了 Homecoming。注册账号后要遵守它的协议。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟢 明确授权**<br>Homecoming 2024 年 1 月说拿到了 NCSOFT 的有限授权，可以开 City of Heroes 服并继续开发；论坛页脚也写着它是在授权下运营。 | [安装与注册指引](https://forums.homecomingservers.com/getting-started/) · [NCSOFT 授权公告](https://forums.homecomingservers.com/topic/47223-ncsoft-homecoming-license-announcement/) · [Homecoming 论坛](https://forums.homecomingservers.com/) |
-
-## 二、开放素材重建
-
-用了权利方公开出来的美术、内容或代码。注意：代码开源不等于游戏素材也能用。
-
-| 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
-| --- | --- | --- | --- | --- | --- |
 | **Glitch**<br><sub>2011–2012</sub> | **Groddle Afternoon**<br>Glitch 的美术和服务器代码公开后，有人用它们重做的网页版。能单机，也能注册后和别人一起玩。<br>⚠️ 还在更新；哪些地方有差距，看它的修复说明页。 | 在线 | 浏览器<br><sub>无需原始客户端</sub> | **🟢 开放素材**<br>Tiny Speck 用 CC0 公开了 Glitch 的美术和服务器代码；Groddle Afternoon 用它重做，项目代码是 MIT，也不使用 Glitch 的名字和 Logo。<br><sub>代码：MIT</sub> | [浏览器联机版](https://groddleafternoon.com/play/online/) · [各 Glitch 重建项目对比](https://groddleafternoon.com/compare/) · [GitHub 组织](https://github.com/TinyBitAdventures/groddle-afternoon) |
 | **Glitch**<br><sub>2011–2012</sub> | **Odd Giants**<br>用现代引擎重制的 Glitch 共享世界，提供 Windows/Linux/macOS 桌面版。<br>⚠️ 项目自称早期 Alpha；闭源桌面程序，仅从官网下载。 | Alpha | 桌面客户端<br><sub>项目提供下载</sub> | **🟢 开放素材**<br>使用 Tiny Speck 以 CC0 发布的 Glitch 美术；项目代码未公开，使用 Glitch 名称/Logo 的许可边界需自行留意。<br><sub>代码：闭源</sub> | [下载](https://oddgiants.com/downloads) · [项目主页](https://oddgiants.com/) |
-
-## 三、官方重启
-
-原厂或者接手运营的公司自己重新开的服。一般走官方渠道，有的要买断。
-
-| 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
-| --- | --- | --- | --- | --- | --- |
 | **Defiance**<br><sub>2013–2021</sub> | **Defiance（Fawkes Games）**<br>Gamigo 于 2021 年关闭 Defiance；Fawkes Games 接手后重启，基础游戏与 5 个 DLC 免费提供。<br>⚠️ 目前通过 Fawkes Hub 分发，主要为 PC；账号、地区可用性与后续运营以官方为准。 | 在线 | Fawkes Hub 启动器<br><sub>项目启动器提供</sub> | **🟢 官方运营**<br>Fawkes Games 公布从原运营方接手 Defiance，并作为正式运营方在 2025 年重新上线 PC 版。 | [Defiance 页面](https://fawkesgames.com/en/defiance/) · [Fawkes Games 首页](https://fawkesgames.com/) |
 | **Grand Chase**<br><sub>2003–2015</sub> | **GrandChase / GrandChase Classic**<br>2015 年停服后由 KOG 重启；Steam 全球版 GrandChase 于 2021-07-28 上线，部分亚洲渠道使用 GrandChase Classic 名称。<br>⚠️ 不同地区的发行渠道、语言版本与服务状态可能不同；请认准 KOG 官方渠道。 | 在线 | Steam / 官方平台<br><sub>项目提供下载</sub> | **🟢 官方运营**<br>原开发商 KOG 推出的官方重启版本；Steam 全球版名为 GrandChase，部分亚洲渠道使用 GrandChase Classic 名称。 | [官方页面（Playpark / GCC）](https://gcc.playpark.com/) · [Steam 全球版](https://store.steampowered.com/app/985810/GrandChase/) |
 | **Gigantic**<br><sub>2017–2018</sub> | **Gigantic: Rampage Edition**<br>原 5v5 英雄射击 MMO 于 2018 年停服，2024 年以买断制 Rampage Edition 回归，支持跨平台联机。<br>⚠️ 需要付费购买；联机人数和匹配体验会影响实际可玩性。 | 在线 | PC / 主机商店<br><sub>项目提供下载</sub> | **🟢 官方运营**<br>Abstraction Games 开发、Arc Games 发行的官方买断制重启版本（2024-04-09）。 | [官方网站](https://www.gogigantic.com/) · [Arc Games 商店页](https://www.arcgames.com/en/store/gigantic-rampage-edition/4419) |
-
-## 四、社区项目
-
-粉丝自己做的，和权利方没关系。能玩，但服务器可能随时关，法律风险也要自己判断。
-
-| 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
-| --- | --- | --- | --- | --- | --- |
 | **Toontown Online**<br><sub>2003–2013</sub> | **Toontown Rewritten**<br>迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。<br>⚠️ 启动器是第三方的，只从官网下；账号和进度都在项目那边。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>项目自己说是粉丝做的 Toontown Online 复兴，和 Disney 没关系，也没有授权。<br><sub>代码：未公开</sub> | [官网与下载](https://www.toontownrewritten.com/) · [最新版本说明](https://www.toontownrewritten.com/news) |
 | **Toontown Online**<br><sub>2003–2013</sub> | **Toontown: Corporate Clash**<br>另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。<br>⚠️ 与 Toontown Rewritten 是不同项目，账号和客户端不互通。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>非营利社区项目，自称是 Disney's Toontown Online 的粉丝重制，与 Disney 无关联，未获授权。<br><sub>代码：未公开</sub> | [官网](https://corporateclash.net/) · [FAQ](https://corporateclash.net/help/faq) |
 | **Club Penguin**<br><sub>2005–2017</sub> | **Club Penguin Journey**<br>目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。<br>⚠️ 使用非官方账号；不要复用原版密码，未成年玩家需家长陪同。 | 在线 | 浏览器<br><sub>无需原始客户端</sub> | **🟡 社区项目**<br>独立、免费、粉丝自制的 Club Penguin 复刻，与 Disney 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://cpjourney.net/) · [直接进入游戏](https://play.cpjourney.net/) |
@@ -75,7 +52,6 @@
 | **The Matrix Online**<br><sub>2005–2009</sub> | **Hardline Dreams / mxo-hd**<br>The Matrix Online 的 C# 服务器模拟器，基于零售客户端的数据包捕获与逆向分析重建；仓库在 2026 年仍有更新，另有现代化分支。<br>⚠️ 需要自备零售客户端；这是自建/研究项目，不是公开运营的服务器。 | 可自建 | 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>Hardline Dreams / mxo-hd 以 MIT 开源；The Matrix Online 客户端与素材归 Warner Bros. 等权利人，项目不提供。<br><sub>代码：MIT</sub> | [Hardline Dreams 源码](https://github.com/hdneo/mxo-hd) · [现代化分支](https://github.com/0xmp3/mxo-hd) |
 | **Asheron's Call**<br><sub>1999–2017</sub> | **ACE (ACEmulator)**<br>Asheron's Call 的开源服务器模拟器，已持续维护多年；需要自备客户端并自己搭建。<br>⚠️ 需要自备客户端和数据库环境；项目与权利方无关。 | 在线 | 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>ACE 代码以 AGPL-3.0 开源；Asheron's Call 客户端与素材归其权利人，项目不提供客户端。<br><sub>代码：AGPL-3.0</sub> | [GitHub](https://github.com/ACEmulator/ACE) · [项目官网](https://emulator.ac/) |
 | **Tabula Rasa**<br><sub>2007–2009</sub> | **Rasa.NET (Infinite Rasa)**<br>Tabula Rasa 的开源服务器模拟器，仍在开发；需要自备客户端并自己搭建。<br>⚠️ 目前仍在开发阶段，不是开箱即玩的服务器；需要 Tabula Rasa 客户端。 | Alpha | 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>Rasa.NET 代码以 GPL-3.0 开源；Tabula Rasa 客户端与素材归 NCsoft 等权利人，项目不提供。<br><sub>代码：GPL-3.0</sub> | [GitHub](https://github.com/InfiniteRasa/Rasa.NET) |
-
 
 ## 下载前，注意这几件事
 

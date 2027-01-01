@@ -11,10 +11,6 @@
   - [单款游戏](#单款游戏)
 - [GitHub 项目](#github-项目)
 - [停服重建](#停服重建)
-  - [有明确授权](#有明确授权)
-  - [开放素材重建](#开放素材重建)
-  - [官方重启](#官方重启)
-  - [社区项目](#社区项目)
 - [Notes](#notes)
 - [Contributing](#contributing)
 
@@ -56,31 +52,14 @@
 
 ## 停服重建
 
-### 有明确授权
-
 | 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
 | --- | --- | --- | --- | --- | --- |
 | **City of Heroes** | [Homecoming](https://forums.homecomingservers.com/getting-started/) | 在线 | 项目启动器 | 🟢 明确授权 | 2027-01-01 |
-
-### 开放素材重建
-
-| 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
-| --- | --- | --- | --- | --- | --- |
 | **Glitch** | [Groddle Afternoon](https://groddleafternoon.com/play/online/) | 在线 | 浏览器 | 🟢 开放素材 | 2027-01-01 |
 | **Glitch** | [Odd Giants](https://oddgiants.com/downloads) | Alpha | 桌面客户端 | 🟢 开放素材 | 2027-01-01 |
-
-### 官方重启
-
-| 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
-| --- | --- | --- | --- | --- | --- |
 | **Defiance** | [Defiance（Fawkes Games）](https://fawkesgames.com/en/defiance/) | 在线 | Fawkes Hub 启动器 | 🟢 官方运营 | 2027-01-01 |
 | **Grand Chase** | [GrandChase / GrandChase Classic](https://gcc.playpark.com/) | 在线 | Steam / 官方平台 | 🟢 官方运营 | 2027-01-01 |
 | **Gigantic** | [Gigantic: Rampage Edition](https://www.gogigantic.com/) | 在线 | PC / 主机商店 | 🟢 官方运营 | 2027-01-01 |
-
-### 社区项目
-
-| 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
-| --- | --- | --- | --- | --- | --- |
 | **Toontown Online** | [Toontown Rewritten](https://www.toontownrewritten.com/) | 在线 | 项目启动器 | 🟡 社区项目 | 2027-01-01 |
 | **Toontown Online** | [Toontown: Corporate Clash](https://corporateclash.net/) | 在线 | 项目启动器 | 🟡 社区项目 | 2027-01-01 |
 | **Club Penguin** | [Club Penguin Journey](https://cpjourney.net/) | 在线 | 浏览器 | 🟡 社区项目 | 2027-01-01 |

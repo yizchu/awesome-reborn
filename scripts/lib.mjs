@@ -163,13 +163,6 @@ export function awesomeListMd(data) {
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
-  const categoryOrder = ["licensed", "open", "official", "community"];
-  const categorySections = categoryOrder.map((category) => {
-    const entries = shutdown.filter((e) => e.category === category);
-    return `### ${CATEGORIES[category].title}
-
-${shutdownTable(entries)}`;
-  });
 
   return `## 线上即玩
 
@@ -187,7 +180,7 @@ ${githubTable(github)}
 
 ## 停服重建
 
-${categorySections.join("\n\n")}`;
+${shutdownTable(shutdown)}`;
 }
 
 export function playNowMd(data) {
@@ -249,23 +242,10 @@ ${gameRows.join("\n")}
 
 export function revivedMd(data) {
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
-  const order = ["licensed", "open", "official", "community"];
-  const sections = order.map((category, index) => {
-    const entries = shutdown.filter((e) => e.category === category);
-    const rows = entries.map(
-      (e) =>
-        `| ${gameCell(e)} | ${projectCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${accessCell(e)} | ${rightsMd(e)} | ${linksMd(e.links)} |`
-    );
-    const numeral = ["一", "二", "三", "四"][index];
-    return `## ${numeral}、${CATEGORIES[category].title}
-
-${CATEGORIES[category].intro}
-
-| 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
-| --- | --- | --- | --- | --- | --- |
-${rows.join("\n")}
-`;
-  });
+  const rows = shutdown.map(
+    (e) =>
+      `| ${gameCell(e)} | ${projectCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${accessCell(e)} | ${rightsMd(e)} | ${linksMd(e.links)} |`
+  );
 
   return `# 停服游戏：还能去哪玩
 
@@ -289,7 +269,11 @@ ${rows.join("\n")}
 - 想找来源更清楚的：先看**有明确授权**、**开放素材**，以及线上用 freeware/shareware 的。
 - 还在测试、暂时玩不了的：New Foundations 现在还是 Alpha；SWGEmu Finalizer 已于 2026-12-31 关闭，Pre-CU 社区由 New Foundations 接着做。
 
-${sections.join("\n")}
+## 项目列表
+
+| 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
+| --- | --- | --- | --- | --- | --- |
+${rows.join("\n")}
 
 ## 下载前，注意这几件事
 
