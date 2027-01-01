@@ -1,6 +1,6 @@
 # Awesome Reborn [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 能玩的旧游戏和停服游戏重新跑起来的地方。
+> 旧游戏、停运游戏、关停网站、下架应用重新跑起来的地方。
 
 AI使复活过去的游戏、网站、应用成为可能，于是我们构建了awesome-reborn，专门用于收录复活的停运游戏、已下线网站和应用等。本项目的初衷并不只是为专业人员提供学习资料，更是为大众提供可体验的怀旧入口，希望大家都能在这里找回失去的记忆。
 更多说明见 [docs/criteria.md](docs/criteria.md)。
@@ -84,12 +84,10 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 
 | 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
-| **GeoCities** | [GeoCities Gallery](https://geocities.restorativland.org/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
 | **DMOZ / Open Directory Project** | [Curlie](https://curlie.org/) | 在线 | 浏览器 | 开放素材 | 2027-01-01 |
 | **Orkut** | [Angiru](https://www.angiru.com.py/) | 在线 | 浏览器 | 社区项目 | 2027-01-01 |
 | **iGoogle** | [iGoogle revival](https://github.com/sardistic/iGoogle) | 测试中 | 本地 / 自建 | 社区项目 | 2027-01-01 |
 | **The Palace** | [Avatar Palace](https://avatarpalace.net/) | 在线 | 桌面客户端 | 社区项目 | 2027-01-01 |
-| **Friendster** | [Friendster](https://friendster.com/) | 在线 | 网页 / iOS / Android | 待核实 | 2027-01-01 |
 | **天涯社区** | [天涯社区](https://www.tianya.net/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
 | **西祠胡同** | [西祠胡同](https://www.xici.com/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
 | **射手网** | [射手网(伪) / ASSRT](https://assrt.net/) | 在线 | 浏览器 | 社区项目 | 2027-01-01 |
@@ -107,15 +105,12 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Classic Shell** | [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) | 在线 | Windows | 仅代码开源 | 2027-01-01 |
 | **Windows Sidebar / Gadgets** | [GadgetPack](https://gadgetpack.net/) | 在线 | Windows | 社区项目 | 2027-01-01 |
 | **Adobe Flash Player** | [Ruffle](https://ruffle.rs/) | 在线 | 浏览器 / 桌面 | 仅代码开源 | 2027-01-01 |
-| **Flash 游戏 / 动画** | [Flashpoint Archive](https://flashpointarchive.org/) | 在线 | Windows 客户端 | 仅代码开源 | 2027-01-01 |
-| **Vine** | [diVine](https://divine.video/) | 在线 | 网页 / iOS / Android | 社区项目 | 2027-01-01 |
 | **Yik Yak** | [Yik Yak](https://yikyak.com/) | 在线 | 网页 / iOS | 官方运营 | 2027-01-01 |
 | **Gowalla** | [Gowalla](https://gowalla.framer.website/) | 测试中 | iOS / 网页 | 官方运营 | 2027-01-01 |
 | **Eudora** | [Eudora 7.2](https://github.com/HansWurst81675/Eudora7.2) | 在线 | Windows | 社区项目 | 2027-01-01 |
 | **Picasa** | [PicasaPy](https://github.com/sanchomuzax/PicasaPy) | 测试中 | Linux | 仅代码开源 | 2027-01-01 |
 | **QQ宠物** | [QQ宠物（手机QQ）](https://im.qq.com/) | 在线 | 手机 QQ 内 | 官方运营 | 2027-01-01 |
 | **微视** | [微视](https://weishi.qq.com/) | 在线 | iOS / Android | 官方运营 | 2027-01-01 |
-| **人人影视** | [人人影视分享精彩](https://www.yyets.com/) | 在线 | iOS / Android | 待核实 | 2027-01-01 |
 <!-- LIST:END -->
 
 ## Contributing

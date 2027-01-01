@@ -1543,29 +1543,6 @@
       "reviewed": "2027-01-01"
     },
     {
-      "id": "geocities-gallery",
-      "section": "website",
-      "name": "GeoCities Gallery",
-      "original_name": "GeoCities",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "archive",
-      "rights_note": "Restorativland 的归档展示；只恢复可浏览页面，不是原 GeoCities 托管服务。",
-      "code_license": null,
-      "release_year": 1994,
-      "shutdown_year": 2009,
-      "summary": "按街区恢复展示的 GeoCities 归档，老旧网页、图片和 MIDI 还能浏览。",
-      "links": [
-        {
-          "label": "GeoCities Gallery",
-          "url": "https://geocities.restorativland.org/"
-        }
-      ],
-      "caution": "不能注册或上传；部分页面文件缺失；不是原站。",
-      "reviewed": "2027-01-01"
-    },
-    {
       "id": "curlie",
       "section": "website",
       "name": "Curlie",
@@ -1655,29 +1632,6 @@
         }
       ],
       "caution": "需要客户端；不是原公司官方，房间素材和名称的权利状态需自行判断。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "friendster",
-      "section": "website",
-      "name": "Friendster",
-      "original_name": "Friendster",
-      "status": "live",
-      "access": "网页 / iOS / Android",
-      "client": "project-download",
-      "rights": "unclear",
-      "rights_note": "2026 年由 Friendster Labs 重新推出；和原 Friendster 公司的授权关系没有看到明确说明。",
-      "code_license": null,
-      "release_year": 2002,
-      "shutdown_year": 2015,
-      "summary": "老牌社交网站 Friendster 在 2026 年以网页和手机 App 回归，主打面对面加好友。",
-      "links": [
-        {
-          "label": "Friendster",
-          "url": "https://friendster.com/"
-        }
-      ],
-      "caution": "品牌关系待核实；旧账号和老数据没有回来。",
       "reviewed": "2027-01-01"
     },
     {
@@ -1862,56 +1816,6 @@
         }
       ],
       "caution": "不是所有 Flash/AS3 内容都能跑；不是 Adobe 官方。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "flashpoint",
-      "section": "app",
-      "name": "Flashpoint Archive",
-      "original_name": "Flash 游戏 / 动画",
-      "status": "live",
-      "access": "Windows 客户端",
-      "client": "project-download",
-      "rights": "open-code",
-      "rights_note": "社区保存 Flash、Shockwave 和 HTML5 内容；不是 Flash Player 本身。",
-      "code_license": "开源（见仓库）",
-      "release_year": 1996,
-      "shutdown_year": 2020,
-      "summary": "保存了 20 多万条 Flash、Shockwave 和 HTML5 内容的启动器和资源库。",
-      "links": [
-        {
-          "label": "Flashpoint",
-          "url": "https://flashpointarchive.org/"
-        }
-      ],
-      "caution": "需要下载启动器；部分插件和老内容仍有兼容/安全风险。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "divine",
-      "section": "app",
-      "name": "diVine",
-      "original_name": "Vine",
-      "status": "live",
-      "access": "网页 / iOS / Android",
-      "client": "project-download",
-      "rights": "fan",
-      "rights_note": "独立短视频项目；和 X/Twitter、原 Vine 无关。",
-      "code_license": "开源（见项目）",
-      "release_year": 2013,
-      "shutdown_year": 2017,
-      "summary": "独立团队做的 6 秒短视频应用，导入了 ArchiveTeam 保存的 Vine 视频。",
-      "links": [
-        {
-          "label": "diVine",
-          "url": "https://divine.video/"
-        },
-        {
-          "label": "关于 diVine",
-          "url": "https://about.divine.video/"
-        }
-      ],
-      "caution": "不是 Vine 官方复活；老账号/关注关系回不来；内容和运营方式不同。",
       "reviewed": "2027-01-01"
     },
     {
@@ -2142,29 +2046,6 @@
         }
       ],
       "caution": "重启版和 2013 版的内容、产品形态不同。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "yyets",
-      "section": "app",
-      "name": "人人影视分享精彩",
-      "original_name": "人人影视",
-      "status": "live",
-      "access": "iOS / Android",
-      "client": "project-download",
-      "rights": "unclear",
-      "rights_note": "2026 年新 App 以“人人影视分享精彩”上线，与旧人人影视切割；与华数传媒合作，片源为正版购买。",
-      "code_license": null,
-      "release_year": 2003,
-      "shutdown_year": 2020,
-      "summary": "2026 年以“人人影视分享精彩”App 回归，和华数传媒合作，正版片源和会员制。",
-      "links": [
-        {
-          "label": "人人影视",
-          "url": "https://www.yyets.com/"
-        }
-      ],
-      "caution": "和旧人人影视字幕组切割；会员付费；品牌授权关系以官方为准。",
       "reviewed": "2027-01-01"
     }
   ]
