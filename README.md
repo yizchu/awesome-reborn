@@ -32,17 +32,22 @@
 | [Kuakua 游戏区](https://kuakua.app/zh-CN/games) | 在线 | 浏览器 | 🟠 档案 / 第三方 | 2027-01-01 |
 | [MiniGamesVille](https://minigamesville.com/) | 在线 | 浏览器 | 🟠 档案 / 第三方 | 2027-01-01 |
 | [ClassicReload](https://classicreload.com/) | 在线 | 浏览器 | 🟠 档案 / 第三方 | 2027-01-01 |
+| [在线 DOS 游戏（dos.lol）](https://dos.lol/) | 在线 | 浏览器 | 🟠 档案 / 第三方 | 2027-01-01 |
 
 ### 单款游戏
 
 | 游戏 | 状态 | 获取 | 来源 | 核对 |
 | --- | --- | --- | --- | --- |
 | [Prince of Persia (PrinceJS)](https://princejs.com/) | 在线 | 浏览器 | 🟡 仅代码开源 | 2027-01-01 |
+| [红色警戒2：Chrono Divide](https://game.chronodivide.com/) | 测试中 | 浏览器 | 🟡 社区项目 | 2027-01-01 |
+| [摩尔庄园（页游）](http://mole.61.com/) | 在线 | 浏览器 | 🟢 官方运营 | 2027-01-01 |
 
 ## GitHub 项目
 
 | 游戏 | 项目 | 类型 | 状态 | 平台 | 来源 | 核对 |
 | --- | --- | --- | --- | --- | --- | --- |
+| **仙剑奇侠传** | [SDLPal](https://github.com/sdlpal/sdlpal) | 引擎重制 | 在线 | Windows / macOS / Linux / 移动端 | 🟡 仅代码开源 | 2027-01-01 |
+| **流星蝴蝶剑.net** | [流星蝴蝶剑 Web](https://github.com/facingMaple/meteor-web) | 浏览器移植 | 测试中 | 浏览器 | 🟡 社区项目 | 2027-01-01 |
 | **Zelda II: The Adventure of Link** | [z2rs](https://github.com/troyedwardsjr/z2rs) | 浏览器移植 | 在线 | 浏览器 / 桌面 | 🟡 仅代码开源 | 2027-01-01 |
 | **Command & Conquer: Generals – Zero Hour** | [GeneralsX for Web](https://github.com/fadi-labib/generals-dx8wasm) | 浏览器移植 | 测试中 | 浏览器 | 🟡 仅代码开源 | 2027-01-01 |
 | **RollerCoaster Tycoon 2** | [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 引擎重制 | 在线 | Windows / macOS / Linux | 🟡 仅代码开源 | 2027-01-01 |
@@ -54,6 +59,7 @@
 
 | 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
 | --- | --- | --- | --- | --- | --- |
+| **QQ堂** | [QQTang 怀旧版](https://github.com/kuuhaku1314/qqtang) | 可自建 | 本机客户端 + 服务端 | 🟡 仅代码开源 | 2027-01-01 |
 | **City of Heroes** | [Homecoming](https://forums.homecomingservers.com/getting-started/) | 在线 | 项目启动器 | 🟢 明确授权 | 2027-01-01 |
 | **Glitch** | [Groddle Afternoon](https://groddleafternoon.com/play/online/) | 在线 | 浏览器 | 🟢 开放素材 | 2027-01-01 |
 | **Glitch** | [Odd Giants](https://oddgiants.com/downloads) | Alpha | 桌面客户端 | 🟢 开放素材 | 2027-01-01 |

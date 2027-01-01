@@ -292,6 +292,138 @@
       "reviewed": "2027-01-01"
     },
     {
+      "id": "dos-lol",
+      "section": "online",
+      "kind": "platform",
+      "name": "在线 DOS 游戏（dos.lol）",
+      "original_name": null,
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "archive",
+      "rights_note": "个人维护的中文 DOS 游戏合集；游戏版权归各自权利人，站点没有提供逐款授权说明。",
+      "code_license": null,
+      "summary": "1800 多款中文 DOS 游戏，点开就能在浏览器里跑；《金庸群侠传》《大富翁3》《三国志II》等都在。",
+      "links": [
+        {
+          "label": "在线 DOS 游戏",
+          "url": "https://dos.lol/"
+        },
+        {
+          "label": "数据源 GitHub",
+          "url": "https://github.com/rwv/chinese-dos-games"
+        }
+      ],
+      "caution": "有 VIP/桌面版入口；第三方游戏版权要按地区判断。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "red-alert-2-chrono-divide",
+      "section": "online",
+      "kind": "game",
+      "name": "红色警戒2：Chrono Divide",
+      "original_name": "Command & Conquer: Red Alert 2",
+      "status": "beta",
+      "access": "浏览器",
+      "client": "own-client",
+      "rights": "fan",
+      "rights_note": "Chrono Divide 是非营利粉丝项目，和 EA 无关、未获授权；需要自备原版 Red Alert 2 游戏文件。",
+      "code_license": "未公开",
+      "release_year": 2000,
+      "summary": "把《红色警戒2》重做成网页版，支持多人对战；需要自备原版游戏文件。",
+      "links": [
+        {
+          "label": "直接玩",
+          "url": "https://game.chronodivide.com/"
+        },
+        {
+          "label": "项目主页",
+          "url": "https://chronodivide.com/"
+        }
+      ],
+      "caution": "非 EA 官方；国内联机延迟可能高；需要自己准备游戏文件。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "mole-mole",
+      "section": "online",
+      "kind": "game",
+      "name": "摩尔庄园（页游）",
+      "original_name": "摩尔庄园",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "official",
+      "rights_note": "淘米官方页游；部分旧玩法和小游戏仍在运营，官网是当前入口。",
+      "code_license": null,
+      "release_year": 2008,
+      "summary": "淘米的经典网页社区，社区和部分经典多人小游戏还在；适合老玩家回去看看。",
+      "links": [
+        {
+          "label": "官网",
+          "url": "http://mole.61.com/"
+        }
+      ],
+      "caution": "有些旧玩法需要账号或已经下线；别用第三方“夜间版”“破解版”。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "sdlpal",
+      "section": "github",
+      "category": "engine-remake",
+      "name": "SDLPal",
+      "game": "仙剑奇侠传",
+      "original_name": "The Legend of Sword and Fairy",
+      "status": "live",
+      "access": "Windows / macOS / Linux / 移动端",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "SDLPal 代码以 GPL-3.0 开源；原版游戏资源归软星等权利人，项目不包含游戏数据。",
+      "code_license": "GPL-3.0",
+      "release_year": 1995,
+      "summary": "《仙剑奇侠传》95/98 的开源重实现，支持多平台；需要自备原版游戏数据。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sdlpal/sdlpal"
+        },
+        {
+          "label": "项目页面",
+          "url": "https://sdlpal.github.io/sdlpal/"
+        }
+      ],
+      "caution": "不包含原版资源数据；需要用合法副本，官方建议从 Steam 买原版。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "meteor-web",
+      "section": "github",
+      "category": "browser",
+      "name": "流星蝴蝶剑 Web",
+      "game": "流星蝴蝶剑.net",
+      "original_name": "流星蝴蝶剑.net",
+      "status": "beta",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "fan",
+      "rights_note": "流星蝴蝶剑 Web 是粉丝逆向移植，仓库未声明代码许可；原版地图、人物、武器等素材权利状态不明。",
+      "code_license": "未声明",
+      "release_year": 2002,
+      "summary": "把《流星蝴蝶剑.net》移植到浏览器，能读原版地图、人物、武器和任务脚本，也有在线试玩。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/facingMaple/meteor-web"
+        },
+        {
+          "label": "在线试玩",
+          "url": "https://linfengya.cn/lx/"
+        }
+      ],
+      "caution": "粉丝项目，未声明许可；试玩站带宽有限，首次加载较慢；素材权利状态不明。",
+      "reviewed": "2027-01-01"
+    },
+    {
       "id": "z2rs",
       "section": "github",
       "category": "browser",
@@ -457,6 +589,31 @@
         }
       ],
       "caution": "主程序和自带素材可直接玩；某些第三方模块有单独许可。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "qqtang",
+      "section": "shutdown",
+      "category": "community",
+      "name": "QQTang 怀旧版",
+      "game": "QQ堂",
+      "original_name": "QQ堂",
+      "status": "self-host",
+      "access": "本机客户端 + 服务端",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "QQTang 代码以 Apache-2.0 开源；QQ堂 客户端与美术归腾讯等权利人，项目不提供所有权。",
+      "code_license": "Apache-2.0",
+      "release_year": 2004,
+      "shutdown_year": 2022,
+      "summary": "QQ堂 的非商业怀旧与技术研究项目，通过逆向和协议分析恢复登录、大厅、房间、竞技等；有本地启动包。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kuuhaku1314/qqtang"
+        }
+      ],
+      "caution": "不是腾讯官方；项目要求别付费买整合包。原客户端素材权利状态需自行判断。",
       "reviewed": "2027-01-01"
     },
     {
