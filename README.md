@@ -10,6 +10,8 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 - [线上即玩](#线上即玩)
 - [GitHub 项目](#github-项目)
 - [停运重建](#停运重建)
+- [网站](#网站)
+- [应用](#应用)
 - [Contributing](#contributing)
 
 <!-- LIST:START -->
@@ -83,6 +85,36 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **千年** | [千年：归来](https://play.google.com/store/apps/details?id=com.lulingame.qnss.gp&hl=zh) | 在线 | iOS / Android | 官方运营 | 2027-01-01 |
 | **QQ音速** | [R2Beat：音速觉醒](https://store.steampowered.com/app/1630280/R2Beat/) | 在线 | Steam / PC | 官方运营 | 2027-01-01 |
 | **泡泡战士** | [BubbleFighter CN0280 Server](https://github.com/K1roSama/BubbleFighter_CN0280_Server) | 可自建 | 自建服务器 | 仅代码开源 | 2027-01-01 |
+
+## 网站
+
+| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
+| --- | --- | --- | --- | --- | --- |
+| **GeoCities** | [GeoCities Gallery](https://geocities.restorativland.org/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
+| **DMOZ / Open Directory Project** | [Curlie](https://curlie.org/) | 在线 | 浏览器 | 开放素材 | 2027-01-01 |
+| **Orkut** | [Angiru](https://www.angiru.com.py/) | 在线 | 浏览器 | 社区项目 | 2027-01-01 |
+| **iGoogle** | [iGoogle revival](https://github.com/sardistic/iGoogle) | 测试中 | 本地 / 自建 | 社区项目 | 2027-01-01 |
+| **The Palace** | [Avatar Palace](https://avatarpalace.net/) | 在线 | 桌面客户端 | 社区项目 | 2027-01-01 |
+| **Friendster** | [Friendster](https://friendster.com/) | 在线 | 网页 / iOS / Android | 待核实 | 2027-01-01 |
+
+## 应用
+
+| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
+| --- | --- | --- | --- | --- | --- |
+| **MSN Messenger / Windows Live Messenger** | [Escargot](https://escargot.chat/) | 在线 | 原版客户端 | 仅代码开源 | 2027-01-01 |
+| **AIM / ICQ** | [NINA](https://nina.chat/) | 在线 | 原版客户端 | 仅代码开源 | 2027-01-01 |
+| **AIM** | [Runningman Network](https://runningman.network/) | 在线 | 原版 AIM 客户端 | 社区项目 | 2027-01-01 |
+| **Pebble** | [Rebble](https://rebble.io/) | 在线 | Pebble 手表 / 网页 | 社区项目 | 2027-01-01 |
+| **Windows Live Writer** | [Open Live Writer](https://github.com/OpenLiveWriter/OpenLiveWriter) | 在线 | Windows / macOS（Alpha） | 仅代码开源 | 2027-01-01 |
+| **Classic Shell** | [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) | 在线 | Windows | 仅代码开源 | 2027-01-01 |
+| **Windows Sidebar / Gadgets** | [GadgetPack](https://gadgetpack.net/) | 在线 | Windows | 社区项目 | 2027-01-01 |
+| **Adobe Flash Player** | [Ruffle](https://ruffle.rs/) | 在线 | 浏览器 / 桌面 | 仅代码开源 | 2027-01-01 |
+| **Flash 游戏 / 动画** | [Flashpoint Archive](https://flashpointarchive.org/) | 在线 | Windows 客户端 | 仅代码开源 | 2027-01-01 |
+| **Vine** | [diVine](https://divine.video/) | 在线 | 网页 / iOS / Android | 社区项目 | 2027-01-01 |
+| **Yik Yak** | [Yik Yak](https://yikyak.com/) | 在线 | 网页 / iOS | 官方运营 | 2027-01-01 |
+| **Gowalla** | [Gowalla](https://gowalla.framer.website/) | 测试中 | iOS / 网页 | 官方运营 | 2027-01-01 |
+| **Eudora** | [Eudora 7.2](https://github.com/HansWurst81675/Eudora7.2) | 在线 | Windows | 社区项目 | 2027-01-01 |
+| **Picasa** | [PicasaPy](https://github.com/sanchomuzax/PicasaPy) | 测试中 | Linux | 仅代码开源 | 2027-01-01 |
 <!-- LIST:END -->
 
 ## Contributing

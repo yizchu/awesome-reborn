@@ -1541,6 +1541,470 @@
       ],
       "caution": "需要自备旧客户端和 MySQL，配置门槛高；不是腾讯官方服务器。",
       "reviewed": "2027-01-01"
+    },
+    {
+      "id": "geocities-gallery",
+      "section": "website",
+      "name": "GeoCities Gallery",
+      "original_name": "GeoCities",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "archive",
+      "rights_note": "Restorativland 的归档展示；只恢复可浏览页面，不是原 GeoCities 托管服务。",
+      "code_license": null,
+      "release_year": 1994,
+      "shutdown_year": 2009,
+      "summary": "按街区恢复展示的 GeoCities 归档，老旧网页、图片和 MIDI 还能浏览。",
+      "links": [
+        {
+          "label": "GeoCities Gallery",
+          "url": "https://geocities.restorativland.org/"
+        }
+      ],
+      "caution": "不能注册或上传；部分页面文件缺失；不是原站。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "curlie",
+      "section": "website",
+      "name": "Curlie",
+      "original_name": "DMOZ / Open Directory Project",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "open-assets",
+      "rights_note": "DMOZ 编辑社区在关站后重启的继承目录；不是 Google 官方。",
+      "code_license": null,
+      "release_year": 1998,
+      "shutdown_year": 2017,
+      "summary": "DMOZ 关闭后，由编辑社区继续维护的人工网页目录。",
+      "links": [
+        {
+          "label": "Curlie",
+          "url": "https://curlie.org/"
+        }
+      ],
+      "caution": "志愿者维护，站点偶有不可用；不是 DMOZ 官方原站。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "angiru",
+      "section": "website",
+      "name": "Angiru",
+      "original_name": "Orkut",
+      "status": "live",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "fan",
+      "rights_note": "巴拉圭 Softwarani 独立开发的 Orkut 风格社区；和 Google 无关。",
+      "code_license": null,
+      "release_year": 2004,
+      "shutdown_year": 2014,
+      "summary": "独立团队做的 Orkut 风格社区，界面和熟人/社区玩法仿旧版。",
+      "links": [
+        {
+          "label": "Angiru",
+          "url": "https://www.angiru.com.py/"
+        }
+      ],
+      "caution": "需要重新注册，老 Orkut 数据没有；不是 Google 官方。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "igoogle-revival",
+      "section": "website",
+      "name": "iGoogle revival",
+      "original_name": "iGoogle",
+      "status": "beta",
+      "access": "本地 / 自建",
+      "client": "none",
+      "rights": "fan",
+      "rights_note": "独立项目，非 Google 官方；仓库未声明许可证。",
+      "code_license": "未声明",
+      "release_year": 2005,
+      "shutdown_year": 2013,
+      "summary": "把 iGoogle 的标签页、RSS、天气、新闻和主题重新实现；需要本地打开或自己部署。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sardistic/iGoogle"
+        }
+      ],
+      "caution": "不是 Google 官方；没有现成托管站，部分旧 gadget 不兼容。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "avatar-palace",
+      "section": "website",
+      "name": "Avatar Palace",
+      "original_name": "The Palace",
+      "status": "live",
+      "access": "桌面客户端",
+      "client": "project-download",
+      "rights": "fan",
+      "rights_note": "原公司 2000 年停止支持；Avatar Palace 是独立社区服务器，不是官方。",
+      "code_license": "未公开",
+      "release_year": 1995,
+      "shutdown_year": 2000,
+      "summary": "The Palace 的社区服务器，旧式房间、头像和聊天还能用。",
+      "links": [
+        {
+          "label": "Avatar Palace",
+          "url": "https://avatarpalace.net/"
+        }
+      ],
+      "caution": "需要客户端；不是原公司官方，房间素材和名称的权利状态需自行判断。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "friendster",
+      "section": "website",
+      "name": "Friendster",
+      "original_name": "Friendster",
+      "status": "live",
+      "access": "网页 / iOS / Android",
+      "client": "project-download",
+      "rights": "unclear",
+      "rights_note": "2026 年由 Friendster Labs 重新推出；和原 Friendster 公司的授权关系没有看到明确说明。",
+      "code_license": null,
+      "release_year": 2002,
+      "shutdown_year": 2015,
+      "summary": "老牌社交网站 Friendster 在 2026 年以网页和手机 App 回归，主打面对面加好友。",
+      "links": [
+        {
+          "label": "Friendster",
+          "url": "https://friendster.com/"
+        }
+      ],
+      "caution": "品牌关系待核实；旧账号和老数据没有回来。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "escargot",
+      "section": "app",
+      "name": "Escargot",
+      "original_name": "MSN Messenger / Windows Live Messenger",
+      "status": "live",
+      "access": "原版客户端",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "社区重建的 MSN/WLM 后端；不是微软官方。",
+      "code_license": "开源（见 GitLab）",
+      "release_year": 1999,
+      "shutdown_year": 2013,
+      "summary": "重建 MSN Messenger 和 Windows Live Messenger 的社区服务，原版客户端还能登录。",
+      "links": [
+        {
+          "label": "Escargot",
+          "url": "https://escargot.chat/"
+        }
+      ],
+      "caution": "要自备旧客户端；不是微软官方；部分旧系统/版本会有登录兼容问题。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "nina",
+      "section": "app",
+      "name": "NINA",
+      "original_name": "AIM / ICQ",
+      "status": "live",
+      "access": "原版客户端",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "社区重建 AIM、ICQ 和经典 AOL 服务；原账号数据无法恢复。",
+      "code_license": "开源（见 GitLab）",
+      "release_year": 1996,
+      "shutdown_year": 2024,
+      "summary": "重建 AIM 和 ICQ 的社区服务，也支持部分经典 AOL 客户端。",
+      "links": [
+        {
+          "label": "NINA",
+          "url": "https://nina.chat/"
+        }
+      ],
+      "caution": "要自备旧客户端；不是 AOL 官方；部分服务和版本还在测试。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "runningman-network",
+      "section": "app",
+      "name": "Runningman Network",
+      "original_name": "AIM",
+      "status": "live",
+      "access": "原版 AIM 客户端",
+      "client": "own-client",
+      "rights": "fan",
+      "rights_note": "AIM 社区服务器；不是 AOL 官方。",
+      "code_license": "未公开",
+      "release_year": 1997,
+      "shutdown_year": 2017,
+      "summary": "另一个 AIM 社区服务器，原版 AIM 客户端还能注册和聊天。",
+      "links": [
+        {
+          "label": "Runningman Network",
+          "url": "https://runningman.network/"
+        }
+      ],
+      "caution": "不是 AOL 官方；账号和服务独立；偶尔会不稳定。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "rebble",
+      "section": "app",
+      "name": "Rebble",
+      "original_name": "Pebble",
+      "status": "live",
+      "access": "Pebble 手表 / 网页",
+      "client": "own-client",
+      "rights": "fan",
+      "rights_note": "Pebble 社区服务；不是 Fitbit 或 Google 官方。",
+      "code_license": "部分开源",
+      "release_year": 2012,
+      "shutdown_year": 2016,
+      "summary": "接手 Pebble 的应用商店和云服务，老 Pebble 手表还能继续用。",
+      "links": [
+        {
+          "label": "Rebble",
+          "url": "https://rebble.io/"
+        }
+      ],
+      "caution": "需要 Pebble 硬件；不是 Fitbit/Google 官方。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "open-live-writer",
+      "section": "app",
+      "name": "Open Live Writer",
+      "original_name": "Windows Live Writer",
+      "status": "live",
+      "access": "Windows / macOS（Alpha）",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "Windows Live Writer 的开源分支；MIT。",
+      "code_license": "MIT",
+      "release_year": 2006,
+      "shutdown_year": 2017,
+      "summary": "Windows Live Writer 的社区分支，继续用来写、预览和发布博客。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/OpenLiveWriter/OpenLiveWriter"
+        }
+      ],
+      "caution": "不是微软官方；macOS 版还是 Alpha。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "open-shell",
+      "section": "app",
+      "name": "Open-Shell",
+      "original_name": "Classic Shell",
+      "status": "live",
+      "access": "Windows",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "Classic Shell 的社区分支；MIT。",
+      "code_license": "MIT",
+      "release_year": 2008,
+      "shutdown_year": 2017,
+      "summary": "Classic Shell 的社区分支，在 Windows 上恢复经典开始菜单和资源管理器功能。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Open-Shell/Open-Shell-Menu"
+        }
+      ],
+      "caution": "不是 Classic Shell 官方延续；Windows 更新后偶尔需要适配。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "gadgetpack",
+      "section": "app",
+      "name": "GadgetPack",
+      "original_name": "Windows Sidebar / Gadgets",
+      "status": "live",
+      "access": "Windows",
+      "client": "project-download",
+      "rights": "fan",
+      "rights_note": "把 Windows 7 的 Gadget 平台装回 Windows 10/11；免费但闭源。",
+      "code_license": "闭源",
+      "release_year": 2007,
+      "shutdown_year": 2015,
+      "summary": "把 Windows 7 的桌面 Gadget 平台和一批小工具装回 Windows 10/11。",
+      "links": [
+        {
+          "label": "GadgetPack",
+          "url": "https://gadgetpack.net/"
+        }
+      ],
+      "caution": "非微软官方；闭源安装包，安装前自己确认来源。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "ruffle",
+      "section": "app",
+      "name": "Ruffle",
+      "original_name": "Adobe Flash Player",
+      "status": "live",
+      "access": "浏览器 / 桌面",
+      "client": "none",
+      "rights": "open-code",
+      "rights_note": "开源 Flash 模拟器；不是 Adobe 官方。",
+      "code_license": "MIT / Apache-2.0",
+      "release_year": 1996,
+      "shutdown_year": 2020,
+      "summary": "在现代浏览器和桌面系统上运行旧 Flash 内容的开源模拟器。",
+      "links": [
+        {
+          "label": "Ruffle",
+          "url": "https://ruffle.rs/"
+        }
+      ],
+      "caution": "不是所有 Flash/AS3 内容都能跑；不是 Adobe 官方。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "flashpoint",
+      "section": "app",
+      "name": "Flashpoint Archive",
+      "original_name": "Flash 游戏 / 动画",
+      "status": "live",
+      "access": "Windows 客户端",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "社区保存 Flash、Shockwave 和 HTML5 内容；不是 Flash Player 本身。",
+      "code_license": "开源（见仓库）",
+      "release_year": 1996,
+      "shutdown_year": 2020,
+      "summary": "保存了 20 多万条 Flash、Shockwave 和 HTML5 内容的启动器和资源库。",
+      "links": [
+        {
+          "label": "Flashpoint",
+          "url": "https://flashpointarchive.org/"
+        }
+      ],
+      "caution": "需要下载启动器；部分插件和老内容仍有兼容/安全风险。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "divine",
+      "section": "app",
+      "name": "diVine",
+      "original_name": "Vine",
+      "status": "live",
+      "access": "网页 / iOS / Android",
+      "client": "project-download",
+      "rights": "fan",
+      "rights_note": "独立短视频项目；和 X/Twitter、原 Vine 无关。",
+      "code_license": "开源（见项目）",
+      "release_year": 2013,
+      "shutdown_year": 2017,
+      "summary": "独立团队做的 6 秒短视频应用，导入了 ArchiveTeam 保存的 Vine 视频。",
+      "links": [
+        {
+          "label": "diVine",
+          "url": "https://divine.video/"
+        },
+        {
+          "label": "关于 diVine",
+          "url": "https://about.divine.video/"
+        }
+      ],
+      "caution": "不是 Vine 官方复活；老账号/关注关系回不来；内容和运营方式不同。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "yik-yak",
+      "section": "app",
+      "name": "Yik Yak",
+      "original_name": "Yik Yak",
+      "status": "live",
+      "access": "网页 / iOS",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "2017 年关停后重新上线的版本；和原社区数据独立。",
+      "code_license": null,
+      "release_year": 2013,
+      "shutdown_year": 2017,
+      "summary": "匿名校园社区 Yik Yak 在 2021 年重新上线，只覆盖部分大学校园。",
+      "links": [
+        {
+          "label": "Yik Yak",
+          "url": "https://yikyak.com/"
+        }
+      ],
+      "caution": "网页只能浏览；发帖/互动要 iPhone App；不是原社区数据。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "gowalla",
+      "section": "app",
+      "name": "Gowalla",
+      "original_name": "Gowalla",
+      "status": "beta",
+      "access": "iOS / 网页",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "2007–2012 运营，2023 年由创始人团队重启；目前仍在 Beta/低频开发。",
+      "code_license": null,
+      "release_year": 2007,
+      "shutdown_year": 2012,
+      "summary": "位置打卡社交应用 Gowalla 在 2023 年由创始人重启，旧品牌回来了。",
+      "links": [
+        {
+          "label": "Gowalla",
+          "url": "https://gowalla.framer.website/"
+        }
+      ],
+      "caution": "开发节奏曾暂停；账号、服务状态和 App 可用性以官方为准。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "eudora-7-2",
+      "section": "app",
+      "name": "Eudora 7.2",
+      "original_name": "Eudora",
+      "status": "live",
+      "access": "Windows",
+      "client": "project-download",
+      "rights": "fan",
+      "rights_note": "社区维护的 Eudora 7.2 分支；Qualcomm 原版 2006 年停止开发。",
+      "code_license": "Other",
+      "release_year": 1988,
+      "shutdown_year": 2006,
+      "summary": "社区继续维护的 Eudora 邮件客户端分支，保留了老式本地邮件工作流。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HansWurst81675/Eudora7.2"
+        }
+      ],
+      "caution": "不是 Qualcomm 官方；许可证特殊，旧邮件格式/SSL 配置需要自己处理。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "picasa-py",
+      "section": "app",
+      "name": "PicasaPy",
+      "original_name": "Picasa",
+      "status": "beta",
+      "access": "Linux",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "GPL-3.0 的 Picasa 3.9 重写；不是 Google 官方。",
+      "code_license": "GPL-3.0",
+      "release_year": 2002,
+      "shutdown_year": 2016,
+      "summary": "用 Python/Qt 重写的 Picasa 3.9，支持相册、编辑和 .picasa.ini。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sanchomuzax/PicasaPy"
+        }
+      ],
+      "caution": "目前面向 Linux；还在开发；不是 Google 官方。",
+      "reviewed": "2027-01-01"
     }
   ]
 }

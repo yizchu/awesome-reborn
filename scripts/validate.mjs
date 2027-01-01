@@ -3,7 +3,7 @@ import { readEntries, RIGHTS, STATUS, CLIENTS, CATEGORIES } from "./lib.mjs";
 const data = await readEntries();
 const errors = [];
 const ids = new Set();
-const allowedSections = new Set(["online", "github", "shutdown"]);
+const allowedSections = new Set(["online", "github", "shutdown", "website", "app"]);
 const allowedKinds = new Set(["platform", "game"]);
 const allowedCategories = new Set(Object.keys(CATEGORIES));
 const allowedGithubCategories = new Set([
@@ -130,6 +130,28 @@ for (const e of data.entries ?? []) {
     } catch {
       // URL 本身已经在通用链接校验里报过
     }
+  }
+
+  if (e.section === "website" || e.section === "app") {
+    if (!nonEmptyString(e.original_name)) {
+      fail(id, "网站/应用条目必须提供 original_name");
+    }
+    if (!Number.isInteger(e.release_year)) {
+      fail(id, "网站/应用条目必须提供整数 release_year");
+    }
+    if (!Number.isInteger(e.shutdown_year)) {
+      fail(id, "网站/应用条目必须提供整数 shutdown_year");
+    }
+    if (
+      Number.isInteger(e.release_year) &&
+      Number.isInteger(e.shutdown_year) &&
+      e.shutdown_year < e.release_year
+    ) {
+      fail(id, "shutdown_year 不能早于 release_year");
+    }
+    if (e.kind !== undefined) fail(id, "网站/应用条目不应包含 kind");
+    if (e.category !== undefined) fail(id, "网站/应用条目不应包含 category");
+    if (e.game !== undefined) fail(id, "网站/应用条目不应包含 game");
   }
 }
 

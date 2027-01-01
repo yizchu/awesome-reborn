@@ -161,10 +161,22 @@ function githubTable(entries) {
 ${rows.join("\n")}`;
 }
 
+function serviceTable(entries) {
+  const rows = entries.map((e) => {
+    const link = firstLink(e);
+    return `| **${esc(e.original_name)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
+  });
+  return `| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
+| --- | --- | --- | --- | --- | --- |
+${rows.join("\n")}`;
+}
+
 export function awesomeListMd(data) {
   const online = data.entries.filter((e) => e.section === "online");
   const github = data.entries.filter((e) => e.section === "github");
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
+  const websites = data.entries.filter((e) => e.section === "website");
+  const apps = data.entries.filter((e) => e.section === "app");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
   const onlineEntries = [...platform, ...games];
@@ -179,7 +191,15 @@ ${githubTable(github)}
 
 ## 停运重建
 
-${shutdownTable(shutdown)}`;
+${shutdownTable(shutdown)}
+
+## 网站
+
+${serviceTable(websites)}
+
+## 应用
+
+${serviceTable(apps)}`;
 }
 
 export function playNowMd(data) {

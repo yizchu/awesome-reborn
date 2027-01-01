@@ -31,10 +31,11 @@ Open a PR that adds an entry to the `entries` array in `data/entries.json`. If y
 ```
 
 - `id` must be unique.
-- `section` is `online`, `github` or `shutdown`.
+- `section` is `online`, `github`, `shutdown`, `website` or `app`.
 - `online` entries use `kind`: `platform` or `game`.
 - `github` entries use `category`: `browser`, `engine-remake`, `mod`, `rom-hack`, `fan-game` or `tool`. The primary link must be the project page on `github.com`.
 - `shutdown` entries use `category`: `licensed`, `open`, `official` or `community`, and also need `shutdown_year`.
+- `website` and `app` entries use `name` for the revival project, `original_name` for the original service, and the same `release_year` / `shutdown_year` pair. They do not use `kind`, `category` or `game`.
 - Allowed values for `status`, `rights` and `client` are in the existing entries and in [docs/criteria.md](docs/criteria.md).
 - `reviewed` is the date shown in the last-upload column.
 
@@ -44,13 +45,14 @@ Open a PR that adds an entry to the `entries` array in `data/entries.json`. If y
 - **Shutdown revivals:** official or authorized relaunches, community servers, and single-player reimplementations of games that actually shut down. If it never shut down, it is not a revival.
 - **GitHub projects:** browser ports and engine remakes, with a primary link to a `github.com` project page.
 - **Mods, ROM hacks, fan games and tools:** accepted as GitHub projects. For a mod or ROM hack, put the original game in `game`; for a fan game or tool with no original game, use its own name. Link to the project page, not to a ROM, client or patch file.
+- **Websites and apps:** services that actually shut down and now have a working remake, fork, archive restoration, community server, or official relaunch. Include the original launch year and shutdown year.
 - There must be at least one public, working page or repository. Official authorization is not required for community projects, but the rights status must be stated honestly.
 
 ## What is never accepted
 
 - "Licensed" claims without a source. If you can't find one, use `unclear` or say so in `rights_note`.
 - Duplicate entries.
-- Still-running games presented as shutdown revivals.
+- Still-running games, websites or apps presented as revivals.
 
 ## Fix an entry
 
