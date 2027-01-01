@@ -2,21 +2,18 @@
 
 > 能玩的旧游戏和停服游戏重新跑起来的地方。
 
-**来源标签**：明确授权、官方运营、开放素材、官方免费、共享软件、仅代码开源、社区项目、档案 / 第三方、待核实。更多说明见 [docs/criteria.md](docs/criteria.md)。
+AI使复活过去的游戏、网站、应用成为可能，于是我们构建了awesome-reborn，专门用于收录复活的停运游戏、已下线网站和应用等。本项目的初衷并不只是为专业人员提供学习资料，更是为大众提供可体验的怀旧入口，希望大家都能在这里找回失去的记忆。
+更多说明见 [docs/criteria.md](docs/criteria.md)。
 
 ## Contents
 
 - [线上即玩](#线上即玩)
-  - [游戏站与档案](#游戏站与档案)
-  - [单款游戏](#单款游戏)
 - [GitHub 项目](#github-项目)
-- [停服重建](#停服重建)
+- [停运重建](#停运重建)
 - [Contributing](#contributing)
 
 <!-- LIST:START -->
 ## 线上即玩
-
-### 游戏站与档案
 
 | 名称 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- |
@@ -32,11 +29,6 @@
 | [MiniGamesVille](https://minigamesville.com/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
 | [ClassicReload](https://classicreload.com/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
 | [在线 DOS 游戏（dos.lol）](https://dos.lol/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
-
-### 单款游戏
-
-| 名称 | 状态 | 获取 | 来源 | 最后上传 |
-| --- | --- | --- | --- | --- |
 | [Prince of Persia (PrinceJS)](https://princejs.com/) | 在线 | 浏览器 | 仅代码开源 | 2027-01-01 |
 | [红色警戒2：Chrono Divide](https://game.chronodivide.com/) | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
 
@@ -45,7 +37,7 @@
 | 名称 | 项目 | 类型 | 状态 | 平台 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- | --- |
 | **仙剑奇侠传** | [SDLPal](https://github.com/sdlpal/sdlpal) | 引擎重制 | 在线 | Windows / macOS / Linux / 移动端 | 仅代码开源 | 2027-01-01 |
-| **流星蝴蝶剑.net** | [流星蝴蝶剑 Web](https://github.com/facingMaple/meteor-web) | 浏览器移植 | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
+| **流星蝴蝶剑** | [流星蝴蝶剑 Web](https://github.com/facingMaple/meteor-web) | 浏览器移植 | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
 | **Zelda II: The Adventure of Link** | [z2rs](https://github.com/troyedwardsjr/z2rs) | 浏览器移植 | 在线 | 浏览器 / 桌面 | 仅代码开源 | 2027-01-01 |
 | **Command & Conquer: Generals – Zero Hour** | [GeneralsX for Web](https://github.com/fadi-labib/generals-dx8wasm) | 浏览器移植 | 测试中 | 浏览器 | 仅代码开源 | 2027-01-01 |
 | **RollerCoaster Tycoon 2** | [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 引擎重制 | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
@@ -95,8 +87,6 @@
 
 ## Contributing
 
-欢迎提 PR，也欢迎直接开 Issue。推荐游戏、报告失效链接、纠错、补充来源都行；不用先研究格式，知道多少写多少，剩下的复核和整理交给我们。
-
-哪怕只发一个名字、一条链接，也算贡献。谢谢每一个参与的人，这个列表是大家一起攒出来的。
+欢迎推荐游戏、报告失效链接、纠错、补充来源。谢谢每一个参与的人。
 
 想直接改数据的，详细方式在 [CONTRIBUTING.md](CONTRIBUTING.md)。

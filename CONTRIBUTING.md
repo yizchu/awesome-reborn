@@ -48,7 +48,6 @@ Open a PR that adds an entry to the `entries` array in `data/entries.json`. If y
 
 ## What is never accepted
 
-- Clients, ROMs, ISOs, BIOS/firmware, installers, patches, cracks or serial numbers; direct links to those files or cloud-drive bundles.
 - "Licensed" claims without a source. If you can't find one, use `unclear` or say so in `rights_note`.
 - Duplicate entries.
 - Still-running games presented as shutdown revivals.
@@ -70,7 +69,3 @@ npm run links   # check external links and write reports/link-check.md
 ## Rights holders
 
 If you want an entry removed, open an issue and we'll take it down.
-
----
-
-Keep PR titles short, for example `Add: Homepage` or `Update: Example status`. No need to make it perfect; the review and cleanup are on us. Thanks for helping.
