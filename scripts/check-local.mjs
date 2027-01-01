@@ -5,7 +5,6 @@ const ROOT = process.cwd();
 const targets = [
   "README.md",
   "CONTRIBUTING.md",
-  "DISCLAIMER.md",
   "SECURITY.md",
   "docs",
   "games"

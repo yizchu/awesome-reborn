@@ -105,9 +105,7 @@
 
 - [观察名单](games/watchlist.md)：有线索，但还没核实清楚的项目。
 - [免责声明与标签说明](docs/criteria.md)：标签怎么读，哪些责任我们不承担。
-- [许可说明](docs/licensing.md)：这个仓库的许可，以及第三方项目的权利边界。
 - [路线图](docs/roadmap.md)：接下来做什么。
-- [更新日志](docs/changelog.md)：最近加了什么。
 
 ## Contributing
 

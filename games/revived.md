@@ -88,7 +88,6 @@
 - [线上即玩：打开就能玩的旧游戏](./play-now.md)
 - [观察名单：还没核实的项目](./watchlist.md)
 - [免责声明与标签说明](../docs/criteria.md)
-- [许可和第三方权利](../docs/licensing.md)
 
 ---
 
