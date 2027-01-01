@@ -278,10 +278,10 @@
       "access": "浏览器",
       "client": "none",
       "rights": "archive",
-      "rights_note": "引擎代码 MIT；原始图像与声音仍属 Microsoft 等权利人，开源仓库不包含游戏数据。Kuakua 的在线版未提供授权说明。",
+      "rights_note": "引擎代码是 MIT；原版图像和声音还是 Microsoft 等权利人的，开源仓库里没有游戏数据。Kuakua 的在线版没说授权。",
       "code_license": "MIT（引擎）",
       "release_year": 1995,
-      "summary": "Windows 95 时代的经典弹珠台。社区完成了逆向工程与可重新编译的引擎，也有浏览器版本。",
+      "summary": "Windows 95 自带的弹珠台。有人把引擎逆向出来，做出了能重新编译、也能在浏览器里跑的版本。",
       "links": [
         {
           "label": "Kuakua 在线玩",
@@ -300,7 +300,7 @@
           "url": "https://alula.github.io/SpaceCadetPinball"
         }
       ],
-      "caution": "若要合法使用，请自备原版数据并遵守 Microsoft 等权利人的许可；不要把第三方托管页当作授权来源。",
+      "caution": "想合法用，得自己有原版数据，并按 Microsoft 那边的许可来；别把 Kuakua 的托管当成授权。",
       "featured": true,
       "reviewed": "2027-01-01"
     },
@@ -314,10 +314,10 @@
       "access": "浏览器",
       "client": "none",
       "rights": "official",
-      "rights_note": "Coolmath Games 于 2024 年 1 月宣布接手 Poptropica 的保存与托管；游戏已不再主动更新。",
+      "rights_note": "Coolmath Games 在 2024 年 1 月说接手 Poptropica 的保存和托管；游戏不再加新内容。",
       "code_license": null,
       "release_year": 2007,
-      "summary": "Flash 时代的经典冒险游戏。原站并入 Coolmath Games 后保留了多个岛屿，可以继续通关。",
+      "summary": "Flash 时代的冒险游戏。2024 年原站并入 Coolmath Games，岛还在，能接着玩。",
       "links": [
         {
           "label": "在 Coolmath Games 游玩",
@@ -328,7 +328,7 @@
           "url": "https://www.coolmathgames.com/blog/poptropica-migration"
         }
       ],
-      "caution": "旧会员功能可能不可用；自动访问 Coolmath 可能被 Cloudflare 拦截。",
+      "caution": "旧会员功能可能用不了；Coolmath 可能会拦自动访问。",
       "featured": true,
       "reviewed": "2027-01-01"
     },
@@ -342,10 +342,10 @@
       "access": "浏览器",
       "client": "none",
       "rights": "freeware",
-      "rights_note": "Revolution 于 2003 年将游戏数据以 freeware 发布；ScummVM 提供官方免费下载。",
+      "rights_note": "Revolution 2003 年把游戏数据当 freeware 放出来；ScummVM 有官方免费下载。",
       "code_license": null,
       "release_year": 1994,
-      "summary": "赛博朋克点击冒险经典。建议用 ScummVM 下载并保存正式 freeware 版本，或直接在 ScummWEB 的浏览器前端游玩。",
+      "summary": "赛博朋克点击冒险。2003 年 Revolution 把它作为免费软件放出来，ScummVM 能下，也能在浏览器里玩。",
       "links": [
         {
           "label": "ScummWEB 在线玩",
@@ -356,7 +356,7 @@
           "url": "https://www.scummvm.org/games/"
         }
       ],
-      "caution": "ScummWEB 是第三方前端；请保留官方 freeware 文件作为备份。",
+      "caution": "ScummWEB 是第三方前端；官方免费文件最好留一份。",
       "featured": true,
       "reviewed": "2027-01-01"
     },
@@ -577,11 +577,11 @@
       "access": "项目启动器",
       "client": "launcher",
       "rights": "licensed",
-      "rights_note": "Homecoming 于 2024 年 1 月公告获得 NCSOFT 的有限授权，运营 City of Heroes 服务器并继续开发；论坛页脚也声明其由 Homecoming Servers, LLC 在授权下运营。",
+      "rights_note": "Homecoming 2024 年 1 月说拿到了 NCSOFT 的有限授权，可以开 City of Heroes 服并继续开发；论坛页脚也写着它是在授权下运营。",
       "code_license": null,
       "release_year": 2004,
       "shutdown_year": 2012,
-      "summary": "NCSoft 于 2012 年关闭 City of Heroes 后，Homecoming 于 2024 年获得 NCSOFT 的有限授权继续运营，是少数拥有明确授权的停服 MMO 重建案例。",
+      "summary": "NCSoft 2012 年关了 City of Heroes。Homecoming 2024 年拿到 NCSOFT 的有限授权，现在还在开服。",
       "links": [
         {
           "label": "安装与注册指引",
@@ -596,7 +596,7 @@
           "url": "https://forums.homecomingservers.com/"
         }
       ],
-      "caution": "这是有条件和期限的有限授权，不改变 NCSoft 对 IP 的所有权；需要注册论坛与游戏账号并遵守运营方用户协议。",
+      "caution": "这是有条件和期限的有限授权，不是把 IP 给了 Homecoming。注册账号后要遵守它的协议。",
       "featured": true,
       "reviewed": "2027-01-01"
     },
@@ -611,11 +611,11 @@
       "access": "浏览器",
       "client": "none",
       "rights": "open-assets",
-      "rights_note": "Tiny Speck 以 CC0 公开了 Glitch 的美术与服务器代码；Groddle Afternoon 以此重建，项目代码为 MIT，且不使用 Glitch 名称/Logo。",
+      "rights_note": "Tiny Speck 用 CC0 公开了 Glitch 的美术和服务器代码；Groddle Afternoon 用它重做，项目代码是 MIT，也不使用 Glitch 的名字和 Logo。",
       "code_license": "MIT",
       "release_year": 2011,
       "shutdown_year": 2012,
-      "summary": "基于 Glitch 公开素材的浏览器重制，可单人免账号游玩，也可注册后与其他人共享街道。",
+      "summary": "Glitch 的美术和服务器代码公开后，有人用它们重做的网页版。能单机，也能注册后和别人一起玩。",
       "links": [
         {
           "label": "浏览器联机版",
@@ -630,7 +630,7 @@
           "url": "https://github.com/TinyBitAdventures/groddle-afternoon"
         }
       ],
-      "caution": "项目仍在更新；单人/联机进度与已知缺口见其 restoration 页面。",
+      "caution": "还在更新；哪些地方有差距，看它的修复说明页。",
       "featured": true,
       "reviewed": "2027-01-01"
     },
@@ -761,11 +761,11 @@
       "access": "项目启动器",
       "client": "launcher",
       "rights": "fan",
-      "rights_note": "项目自述为粉丝制作的 Toontown Online 复兴，与 Disney 无关联，未获官方授权。",
+      "rights_note": "项目自己说是粉丝做的 Toontown Online 复兴，和 Disney 没关系，也没有授权。",
       "code_license": "未公开",
       "release_year": 2003,
       "shutdown_year": 2013,
-      "summary": "迪士尼 2013 年关闭 Toontown Online 后，粉丝基于公开资料重建的免费服务器，已持续运营多年。",
+      "summary": "迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。",
       "links": [
         {
           "label": "官网与下载",
@@ -776,7 +776,7 @@
           "url": "https://www.toontownrewritten.com/news"
         }
       ],
-      "caution": "第三方启动器，请只从官网下载；账号与进度由项目自行管理。",
+      "caution": "启动器是第三方的，只从官网下；账号和进度都在项目那边。",
       "featured": true,
       "reviewed": "2027-01-01"
     },
@@ -1052,11 +1052,11 @@
       "access": "Android / Windows / iOS",
       "client": "project-download",
       "rights": "fan",
-      "rights_note": "项目自述为免费、非商业粉丝项目，与 Disney、Lucasfilm、Netmarble 无关联，未获授权。",
+      "rights_note": "项目自己说是免费的、非商业的粉丝项目，和 Disney、Lucasfilm、Netmarble 都没关系，也没有授权。",
       "code_license": "闭源",
       "release_year": 2017,
       "shutdown_year": 2019,
-      "summary": "粉丝重建的 Star Wars: Force Arena，恢复 1v1/2v2 对战；提供 Android、Windows 与 iOS 安装包。",
+      "summary": "Star Wars: Force Arena 关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。",
       "links": [
         {
           "label": "官网",
@@ -1067,7 +1067,7 @@
           "url": "https://forcearena.net/#download"
         }
       ],
-      "caution": "非商店分发，可能触发 Play Protect/SmartScreen；只从官网下载并核对项目提供的校验值。",
+      "caution": "不是商店分发，可能被 Play Protect/SmartScreen 拦；只从官网下，对一下校验值。",
       "featured": true,
       "reviewed": "2027-01-01"
     },

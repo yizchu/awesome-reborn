@@ -1,45 +1,45 @@
-# 停服游戏：重建、资源与获取路径
+# 停服游戏：还能去哪玩
 
 > 自动生成自 [data/entries.json](../data/entries.json)。请修改数据后运行 `npm run build`，不要直接编辑本文件。
 
-这一页只收**已经停止官方服务、又被重新做出来**的游戏。它是“获取路径索引”：大多数项目需要你下载它们自己的启动器，或者自备原版客户端，本仓库不托管安装包。
+这里只收官方已经关服、后来又被做出来的游戏。大部分要下载它自己的启动器，或者自己准备原版客户端。我们不存安装包。
 
-## 先读这一页
+## 先看这几句
 
-- **有明确授权**：权利方直接许可。目前最明确的代表是 Homecoming。
-- **开放素材/代码**：权利人公开了素材或服务器代码。注意“服务器代码开源”与“游戏客户端/美术可用”是两件事。
-- **官方重启**：原厂商或接手运营方自己重启。它们可能是付费买断，也可能只在部分平台可用。
-- **社区重建**：没有隶属关系的粉丝项目。它们保存了游戏文化，但法律状态取决于地区、权利人态度和具体行为；本仓库只记录，不替代法律意见。
-- 有些项目需要**自备原版客户端**；有些项目的启动器会替你下载客户端。请不要从网盘、论坛附件或“整合包”获取来源不明的客户端。
-- 标记体系见 [docs/criteria.md](../docs/criteria.md)。
+- **有明确授权**：权利方点头了。现在最确定的是 Homecoming。
+- **开放素材/代码**：权利方公开了美术或服务器代码。注意，“服务器代码开源”和“游戏客户端/美术能用”是两回事。
+- **官方重启**：原厂或接手的人自己重开。有的要买，有的只在部分平台能玩。
+- **社区重建**：粉丝自己做的，和权利方没关系。它保存了老游戏，但能撑多久、会不会有法律问题，都要看地区和权利人的态度。这里只记录，不替你判断合法不合法。
+- 有的项目要**自己准备原版客户端**，有的启动器会帮你下。别从网盘、论坛附件或者“整合包”里捡来源不明的客户端。
+- 标签说明见 [docs/criteria.md](../docs/criteria.md)。
 
-## 入口速查
+## 先看这里
 
-- 想直接下载、少折腾：优先看**官方重启**和**项目启动器提供客户端**的条目。
-- 想研究逆向工程或学习搭建：优先看标记为**仅代码开源**的服务器项目，例如 Bezgelor、MHServerEmu、Oxide、OpenRSC、OpenFusion。
-- 想找法律基础更清楚的项目：优先看**明确授权**、**开放素材**，以及使用 freeware/shareware 的线上条目。
-- 正在测试或暂时不可玩的：New Foundations 目前是 Alpha 测试阶段；SWGEmu Finalizer 已于 2026-12-31 关闭，由 New Foundations 接续 Pre-CU 社区。
+- 想少折腾：先看**官方重启**，以及**启动器自带客户端**的条目。
+- 想研究或自己搭：先看标了**仅代码开源**的，比如 Bezgelor、MHServerEmu、Oxide、OpenRSC、OpenFusion。
+- 想找来源更清楚的：先看**有明确授权**、**开放素材**，以及线上用 freeware/shareware 的。
+- 还在测试、暂时玩不了的：New Foundations 现在还是 Alpha；SWGEmu Finalizer 已于 2026-12-31 关闭，Pre-CU 社区由 New Foundations 接着做。
 
 ## 一、有明确授权
 
-权利人直接许可的社区运营项目。授权范围、地区与期限以其公开声明和用户协议为准。
+权利方点头同意过的项目。能玩不代表能随便转载，具体还要看它们的协议。
 
 | 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
 | --- | --- | --- | --- | --- | --- |
-| **City of Heroes**<br><sub>2004–2012</sub> | **Homecoming**<br>NCSoft 于 2012 年关闭 City of Heroes 后，Homecoming 于 2024 年获得 NCSOFT 的有限授权继续运营，是少数拥有明确授权的停服 MMO 重建案例。<br>⚠️ 这是有条件和期限的有限授权，不改变 NCSoft 对 IP 的所有权；需要注册论坛与游戏账号并遵守运营方用户协议。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟢 明确授权**<br>Homecoming 于 2024 年 1 月公告获得 NCSOFT 的有限授权，运营 City of Heroes 服务器并继续开发；论坛页脚也声明其由 Homecoming Servers, LLC 在授权下运营。 | [安装与注册指引](https://forums.homecomingservers.com/getting-started/) · [NCSOFT 授权公告](https://forums.homecomingservers.com/topic/47223-ncsoft-homecoming-license-announcement/) · [Homecoming 论坛](https://forums.homecomingservers.com/) |
+| **City of Heroes**<br><sub>2004–2012</sub> | **Homecoming**<br>NCSoft 2012 年关了 City of Heroes。Homecoming 2024 年拿到 NCSOFT 的有限授权，现在还在开服。<br>⚠️ 这是有条件和期限的有限授权，不是把 IP 给了 Homecoming。注册账号后要遵守它的协议。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟢 明确授权**<br>Homecoming 2024 年 1 月说拿到了 NCSOFT 的有限授权，可以开 City of Heroes 服并继续开发；论坛页脚也写着它是在授权下运营。 | [安装与注册指引](https://forums.homecomingservers.com/getting-started/) · [NCSOFT 授权公告](https://forums.homecomingservers.com/topic/47223-ncsoft-homecoming-license-announcement/) · [Homecoming 论坛](https://forums.homecomingservers.com/) |
 
 ## 二、开放素材重建
 
-使用权利人公开为 CC0、freeware 或其他开放许可的素材/代码重建。代码与素材的许可仍要分开看。
+用了权利方公开出来的美术、内容或代码。注意：代码开源不等于游戏素材也能用。
 
 | 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
 | --- | --- | --- | --- | --- | --- |
-| **Glitch**<br><sub>2011–2012</sub> | **Groddle Afternoon**<br>基于 Glitch 公开素材的浏览器重制，可单人免账号游玩，也可注册后与其他人共享街道。<br>⚠️ 项目仍在更新；单人/联机进度与已知缺口见其 restoration 页面。 | 在线 | 浏览器<br><sub>无需原始客户端</sub> | **🟢 开放素材**<br>Tiny Speck 以 CC0 公开了 Glitch 的美术与服务器代码；Groddle Afternoon 以此重建，项目代码为 MIT，且不使用 Glitch 名称/Logo。<br><sub>代码：MIT</sub> | [浏览器联机版](https://groddleafternoon.com/play/online/) · [各 Glitch 重建项目对比](https://groddleafternoon.com/compare/) · [GitHub 组织](https://github.com/TinyBitAdventures/groddle-afternoon) |
+| **Glitch**<br><sub>2011–2012</sub> | **Groddle Afternoon**<br>Glitch 的美术和服务器代码公开后，有人用它们重做的网页版。能单机，也能注册后和别人一起玩。<br>⚠️ 还在更新；哪些地方有差距，看它的修复说明页。 | 在线 | 浏览器<br><sub>无需原始客户端</sub> | **🟢 开放素材**<br>Tiny Speck 用 CC0 公开了 Glitch 的美术和服务器代码；Groddle Afternoon 用它重做，项目代码是 MIT，也不使用 Glitch 的名字和 Logo。<br><sub>代码：MIT</sub> | [浏览器联机版](https://groddleafternoon.com/play/online/) · [各 Glitch 重建项目对比](https://groddleafternoon.com/compare/) · [GitHub 组织](https://github.com/TinyBitAdventures/groddle-afternoon) |
 | **Glitch**<br><sub>2011–2012</sub> | **Odd Giants**<br>用现代引擎重制的 Glitch 共享世界，提供 Windows/Linux/macOS 桌面版。<br>⚠️ 项目自称早期 Alpha；闭源桌面程序，仅从官网下载。 | Alpha | 桌面客户端<br><sub>项目提供下载</sub> | **🟢 开放素材**<br>使用 Tiny Speck 以 CC0 发布的 Glitch 美术；项目代码未公开，使用 Glitch 名称/Logo 的许可边界需自行留意。<br><sub>代码：闭源</sub> | [下载](https://oddgiants.com/downloads) · [项目主页](https://oddgiants.com/) |
 
 ## 三、官方重启
 
-由原厂商或接手运营方正式恢复的项目。它们通常需要付费或使用官方商店，而不是粉丝私服。
+原厂或者接手运营的公司自己重新开的服。一般走官方渠道，有的要买断。
 
 | 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
 | --- | --- | --- | --- | --- | --- |
@@ -49,47 +49,47 @@
 
 ## 四、社区重建
 
-与权利人没有隶属关系的粉丝项目。服务器/启动器代码开源并不意味着游戏客户端、美术或商标已获授权，请按所在地区法律自行判断。
+粉丝自己做的，和权利方没关系。能玩，但服务器可能随时关，法律风险也要自己判断。
 
 | 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
 | --- | --- | --- | --- | --- | --- |
-| **Toontown Online**<br><sub>2003–2013</sub> | **Toontown Rewritten**<br>迪士尼 2013 年关闭 Toontown Online 后，粉丝基于公开资料重建的免费服务器，已持续运营多年。<br>⚠️ 第三方启动器，请只从官网下载；账号与进度由项目自行管理。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>项目自述为粉丝制作的 Toontown Online 复兴，与 Disney 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网与下载](https://www.toontownrewritten.com/) · [最新版本说明](https://www.toontownrewritten.com/news) |
-| **Toontown Online**<br><sub>2003–2013</sub> | **Toontown: Corporate Clash**<br>另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。<br>⚠️ 与 Toontown Rewritten 是不同项目，账号和客户端不互通。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>非营利粉丝项目，自称是 Disney's Toontown Online 的粉丝重制，与 Disney 无关联，未获授权。<br><sub>代码：未公开</sub> | [官网](https://corporateclash.net/) · [FAQ](https://corporateclash.net/help/faq) |
-| **Club Penguin**<br><sub>2005–2017</sub> | **Club Penguin Journey**<br>目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。<br>⚠️ 使用非官方账号；不要复用原版密码，未成年玩家需家长陪同。 | 在线 | 浏览器<br><sub>无需原始客户端</sub> | **🟡 社区项目**<br>独立、免费、粉丝自制的 Club Penguin 复刻，与 Disney 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://cpjourney.net/) · [直接进入游戏](https://play.cpjourney.net/) |
-| **Pirates of the Caribbean Online**<br><sub>2007–2013</sub> | **The Legend of Pirates Online**<br>Pirates of the Caribbean Online 的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。<br>⚠️ 官网自动访问可能触发 Cloudflare 验证；只从官网下载启动器。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>粉丝重制项目，与 Disney 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://tlopo.com/) · [下载页](https://tlopo.com/play/) |
+| **Toontown Online**<br><sub>2003–2013</sub> | **Toontown Rewritten**<br>迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。<br>⚠️ 启动器是第三方的，只从官网下；账号和进度都在项目那边。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 粉丝项目**<br>项目自己说是粉丝做的 Toontown Online 复兴，和 Disney 没关系，也没有授权。<br><sub>代码：未公开</sub> | [官网与下载](https://www.toontownrewritten.com/) · [最新版本说明](https://www.toontownrewritten.com/news) |
+| **Toontown Online**<br><sub>2003–2013</sub> | **Toontown: Corporate Clash**<br>另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。<br>⚠️ 与 Toontown Rewritten 是不同项目，账号和客户端不互通。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 粉丝项目**<br>非营利粉丝项目，自称是 Disney's Toontown Online 的粉丝重制，与 Disney 无关联，未获授权。<br><sub>代码：未公开</sub> | [官网](https://corporateclash.net/) · [FAQ](https://corporateclash.net/help/faq) |
+| **Club Penguin**<br><sub>2005–2017</sub> | **Club Penguin Journey**<br>目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。<br>⚠️ 使用非官方账号；不要复用原版密码，未成年玩家需家长陪同。 | 在线 | 浏览器<br><sub>无需原始客户端</sub> | **🟡 粉丝项目**<br>独立、免费、粉丝自制的 Club Penguin 复刻，与 Disney 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://cpjourney.net/) · [直接进入游戏](https://play.cpjourney.net/) |
+| **Pirates of the Caribbean Online**<br><sub>2007–2013</sub> | **The Legend of Pirates Online**<br>Pirates of the Caribbean Online 的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。<br>⚠️ 官网自动访问可能触发 Cloudflare 验证；只从官网下载启动器。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 粉丝项目**<br>粉丝重制项目，与 Disney 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://tlopo.com/) · [下载页](https://tlopo.com/play/) |
 | **LEGO Universe**<br><sub>2010–2012</sub> | **Darkflame Universe**<br>LEGO Universe 的服务器模拟器，已开源；玩家需要 LEGO Universe 1.10.64 客户端并自行搭建服务器。<br>⚠️ 需要自备客户端并完成自建；不要下载来路不明的客户端包。 | 在线 | 客户端 + 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>DarkflameServer 以 AGPL-3.0 开源；LEGO Universe 客户端与美术归 LEGO 等权利人，项目不提供客户端。<br><sub>代码：AGPL-3.0</sub> | [项目官网](https://www.darkflameuniverse.org/) · [DarkflameServer 源码](https://github.com/DarkflameUniverse/DarkflameServer) |
 | **The Sims Online**<br><sub>2002–2008</sub> | **FreeSO Archive**<br>The Sims Online / FreeSO 的最终归档版：可单机探索 Sunrise Crater 的 14,000 多个地块，也可一键自建服务器与朋友联机。官方 FreeSO 服务器不会回归。<br>⚠️ 只能自建或加入小圈子服务器；下载源请认准 freeso.org。 | 在线 | 客户端 + 自建服务器<br><sub>项目提供下载</sub> | **🟡 仅代码开源**<br>FreeSO 代码以 MPL-2.0 开源；The Sims Online 素材归 EA，项目与 EA 无关联。Archive 客户端会自动安装 TSO，并允许自建服务器。<br><sub>代码：MPL-2.0</sub> | [FreeSO Archive 介绍与下载](https://freeso.org/freeso-archive/) · [FreeSO 源码](https://github.com/riperiperi/FreeSO) |
-| **Warhammer Online: Age of Reckoning**<br><sub>2008–2013</sub> | **Return of Reckoning**<br>Warhammer Online 的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。<br>⚠️ 只从官网和官方社区下载；服务器可能因法律或资金变化而关闭。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>粉丝项目，使用 Games Workshop、Mythic Entertainment、EA 等权利人的素材；项目条款承认其不拥有相关知识产权，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://returnofreckoning.com/) · [安装说明](https://returnofreckoning.com/en/how-to-install) |
+| **Warhammer Online: Age of Reckoning**<br><sub>2008–2013</sub> | **Return of Reckoning**<br>Warhammer Online 的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。<br>⚠️ 只从官网和官方社区下载；服务器可能因法律或资金变化而关闭。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 粉丝项目**<br>粉丝项目，使用 Games Workshop、Mythic Entertainment、EA 等权利人的素材；项目条款承认其不拥有相关知识产权，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://returnofreckoning.com/) · [安装说明](https://returnofreckoning.com/en/how-to-install) |
 | **WildStar**<br><sub>2014–2018</sub> | **Bezgelor**<br>WildStar 的开源社区服务器，2026 年 11 月发布 1.0；需要自备约 30 GB 的 WildStar 客户端。<br>⚠️ 需要自备客户端；项目与 NCSOFT、Carbine 无关联。 | 在线 | 客户端 + 启动器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>Bezgelor 以 AGPL-3.0 开源；WildStar 客户端与资产归 NCSOFT / Carbine Studios，项目不提供客户端。<br><sub>代码：AGPL-3.0</sub> | [项目官网](https://bezgelor.com/) · [下载与连接指引](https://bezgelor.com/download) · [源码](https://github.com/Bezgelor/bezgelor) |
 | **Marvel Heroes**<br><sub>2013–2017</sub> | **MHServerEmu**<br>Marvel Heroes 的服务器模拟器，反向工程实现，面向研究与自建服务器；支持多个客户端版本。<br>⚠️ 需要自备客户端并自行搭建；配置门槛高于普通启动器。 | 测试中 | 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>MHServerEmu 以 AGPL-3.0 开源；Marvel Heroes 客户端与素材归其权利人，项目不提供客户端。<br><sub>代码：AGPL-3.0</sub> | [GitHub 仓库](https://github.com/Crypto137/MHServerEmu) · [项目站点](https://crypto137.github.io/MHServerEmu/) |
 | **Star Wars: Clone Wars Adventures**<br><sub>2010–2014</sub> | **Oxide**<br>兼容 2014 年版 Clone Wars Adventures 客户端的开源服务器（Rust），用于研究与自建。<br>⚠️ 不是开箱即玩的服务器；需要 Rust 构建能力和自备的 2014 客户端。 | 可自建 | 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>Oxide 以 AGPL-3.0 开源；Clone Wars Adventures 客户端与美术归 Lucasfilm / Disney 等权利人，项目不提供。<br><sub>代码：AGPL-3.0</sub> | [GitHub 仓库](https://github.com/soir20/oxide) |
-| **Star Wars: Force Arena**<br><sub>2017–2019</sub> | **Force Arena Reborn**<br>粉丝重建的 Star Wars: Force Arena，恢复 1v1/2v2 对战；提供 Android、Windows 与 iOS 安装包。<br>⚠️ 非商店分发，可能触发 Play Protect/SmartScreen；只从官网下载并核对项目提供的校验值。 | 在线 | Android / Windows / iOS<br><sub>项目提供下载</sub> | **🟡 社区项目**<br>项目自述为免费、非商业粉丝项目，与 Disney、Lucasfilm、Netmarble 无关联，未获授权。<br><sub>代码：闭源</sub> | [官网](https://forcearena.net/) · [安装说明](https://forcearena.net/#download) |
+| **Star Wars: Force Arena**<br><sub>2017–2019</sub> | **Force Arena Reborn**<br>Star Wars: Force Arena 关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。<br>⚠️ 不是商店分发，可能被 Play Protect/SmartScreen 拦；只从官网下，对一下校验值。 | 在线 | Android / Windows / iOS<br><sub>项目提供下载</sub> | **🟡 粉丝项目**<br>项目自己说是免费的、非商业的粉丝项目，和 Disney、Lucasfilm、Netmarble 都没关系，也没有授权。<br><sub>代码：闭源</sub> | [官网](https://forcearena.net/) · [安装说明](https://forcearena.net/#download) |
 | **Star Wars: Commander**<br><sub>2014–2020</sub> | **Commander Reborn**<br>Star Wars: Commander 的粉丝重建版本，提供 Android APK 与网页客户端，恢复基地建设与战斗。<br>⚠️ 页面含付费/捐赠项且未说明商业化授权；不建议付费，安装 APK 前请自行评估风险。 | 在线 | Android + 浏览器<br><sub>项目提供下载</sub> | **🔴 待核实**<br>S-Platform 将其标为独立粉丝项目，与 Lucasfilm/Disney 无关联；页面同时展示 Crystal 付费包与捐赠，未见进一步授权或商业化说明。<br><sub>代码：闭源</sub> | [Commander Reborn 页面](https://swcreborn.online/?game=commander) · [S-Platform 首页](https://swcreborn.online/) |
-| **Star Wars Galaxies**<br><sub>2003–2011</sub> | **SWG Legends**<br>Star Wars Galaxies 的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。<br>⚠️ 启动器会下载客户端文件；相关素材权利状态由项目自行承担。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>非营利粉丝模拟器，与 Lucasfilm、Disney、Daybreak Game Company 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [开始游玩 / 下载](https://swglegends.com/play) · [官网](https://swglegends.com/) |
-| **Star Wars Galaxies**<br><sub>2003–2011</sub> | **Star Wars Galaxies: New Foundations**<br>SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。<br>⚠️ 目前不公开可玩；关注官网与官方社区招募，谨防冒充站点。SWGEmu Finalizer 已于 2026-12-31 关闭。 | Alpha | Alpha 测试（需资格）<br><sub>项目提供下载</sub> | **🟡 社区项目**<br>SWGEmu 团队主导的 Pre-CU 社区服务器，与 Lucasfilm、Disney、Daybreak 无关联；开发闭源，基于 Core3。<br><sub>代码：闭源（基于 AGPL-3.0 Core3）</sub> | [项目官网](https://www.swgnfs.com/) · [更新日志](https://www.swgnfs.com/updates) |
+| **Star Wars Galaxies**<br><sub>2003–2011</sub> | **SWG Legends**<br>Star Wars Galaxies 的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。<br>⚠️ 启动器会下载客户端文件；相关素材权利状态由项目自行承担。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 粉丝项目**<br>非营利粉丝模拟器，与 Lucasfilm、Disney、Daybreak Game Company 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [开始游玩 / 下载](https://swglegends.com/play) · [官网](https://swglegends.com/) |
+| **Star Wars Galaxies**<br><sub>2003–2011</sub> | **Star Wars Galaxies: New Foundations**<br>SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。<br>⚠️ 目前不公开可玩；关注官网与官方社区招募，谨防冒充站点。SWGEmu Finalizer 已于 2026-12-31 关闭。 | Alpha | Alpha 测试（需资格）<br><sub>项目提供下载</sub> | **🟡 粉丝项目**<br>SWGEmu 团队主导的 Pre-CU 社区服务器，与 Lucasfilm、Disney、Daybreak 无关联；开发闭源，基于 Core3。<br><sub>代码：闭源（基于 AGPL-3.0 Core3）</sub> | [项目官网](https://www.swgnfs.com/) · [更新日志](https://www.swgnfs.com/updates) |
 | **RuneScape Classic**<br><sub>2001–2018</sub> | **OpenRSC**<br>通过开源协作与黑盒逆向工程重建的 RuneScape Classic 服务器/客户端框架，提供公开服务器与自建选项。<br>⚠️ rsc.vet 对部分网络自动抓取返回 Cloudflare 拒绝；只从项目官方渠道下载。 | 在线 | 客户端 / 自建服务器<br><sub>项目提供下载</sub> | **🟡 仅代码开源**<br>OpenRSC 以 AGPL-3.0 开源；RuneScape Classic 客户端与资产归 Jagex，未获官方授权。<br><sub>代码：AGPL-3.0</sub> | [项目网站](https://rsc.vet/) · [GitLab 源码](https://gitlab.com/openrsc/openrsc) · [GitHub 镜像](https://github.com/Open-RSC/Core-Framework) |
-| **Phantasy Star Online: Blue Burst**<br><sub>2004–2010</sub> | **Ephinea**<br>长期运行的 Phantasy Star Online: Blue Burst 私服，免费，提供原版体验与少量便利性调整。<br>⚠️ 官网可能触发 Cloudflare 验证；客户端与素材由项目分发，权利状态未确认。 | 在线 | 客户端 + 账号<br><sub>项目提供下载</sub> | **🟡 社区项目**<br>Ephinea 是 PSO: Blue Burst 的粉丝私服，与 Sega 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://ephinea.pioneer2.net/) · [社区 Wiki](https://wiki.pioneer2.net/) |
-| **Battlefield Heroes**<br><sub>2009–2015</sub> | **Rising Hub**<br>恢复 EA 于 2015 年关闭的 Battlefield Heroes；项目仍在发布内容更新。<br>⚠️ 需使用项目分发客户端；不要使用未知来源的 Battlefield Heroes 可执行文件。 | 在线 | 项目客户端<br><sub>项目提供下载</sub> | **🟡 社区项目**<br>粉丝项目，专门恢复 Battlefield Heroes 的在线玩法，与 EA 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://risinghub.net/) · [新闻](https://risinghub.net/news) |
-| **Need for Speed: World**<br><sub>2010–2015</sub> | **Soapbox Race World**<br>Need for Speed: World 的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。<br>⚠️ 启动器会自动下载/安装原游戏文件；注意来源与权限。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 社区项目**<br>非 EA 官方项目；部分工具在 GitHub 开源，但 NFSW 客户端与资产仍属 EA。<br><sub>代码：部分工具/启动器开源（以 GitHub 为准）</sub> | [官网](https://soapboxrace.world/) · [GitHub 组织](https://github.com/SoapboxRaceWorld) |
+| **Phantasy Star Online: Blue Burst**<br><sub>2004–2010</sub> | **Ephinea**<br>长期运行的 Phantasy Star Online: Blue Burst 私服，免费，提供原版体验与少量便利性调整。<br>⚠️ 官网可能触发 Cloudflare 验证；客户端与素材由项目分发，权利状态未确认。 | 在线 | 客户端 + 账号<br><sub>项目提供下载</sub> | **🟡 粉丝项目**<br>Ephinea 是 PSO: Blue Burst 的粉丝私服，与 Sega 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://ephinea.pioneer2.net/) · [社区 Wiki](https://wiki.pioneer2.net/) |
+| **Battlefield Heroes**<br><sub>2009–2015</sub> | **Rising Hub**<br>恢复 EA 于 2015 年关闭的 Battlefield Heroes；项目仍在发布内容更新。<br>⚠️ 需使用项目分发客户端；不要使用未知来源的 Battlefield Heroes 可执行文件。 | 在线 | 项目客户端<br><sub>项目提供下载</sub> | **🟡 粉丝项目**<br>粉丝项目，专门恢复 Battlefield Heroes 的在线玩法，与 EA 无关联，未获官方授权。<br><sub>代码：未公开</sub> | [官网](https://risinghub.net/) · [新闻](https://risinghub.net/news) |
+| **Need for Speed: World**<br><sub>2010–2015</sub> | **Soapbox Race World**<br>Need for Speed: World 的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。<br>⚠️ 启动器会自动下载/安装原游戏文件；注意来源与权限。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 粉丝项目**<br>非 EA 官方项目；部分工具在 GitHub 开源，但 NFSW 客户端与资产仍属 EA。<br><sub>代码：部分工具/启动器开源（以 GitHub 为准）</sub> | [官网](https://soapboxrace.world/) · [GitHub 组织](https://github.com/SoapboxRaceWorld) |
 | **FusionFall**<br><sub>2009–2013</sub> | **OpenFusion**<br>FusionFall 的反向工程服务器与启动器；启动器默认连接两个公共服务器，也可自建。<br>⚠️ 启动器会分发旧客户端与 Electron（见项目 README）；请自行评估授权，并注意同名/仿冒站点。 | 在线 | 项目启动器<br><sub>项目启动器提供</sub> | **🟡 仅代码开源**<br>OpenFusion 代码以 MIT 开源；FusionFall 客户端与素材归 Cartoon Network 等权利人，项目不提供所有权。<br><sub>代码：MIT</sub> | [官网](https://openfusion.dev/) · [下载启动器](https://openfusion.dev/download/) · [GitHub 源码](https://github.com/OpenFusionProject/OpenFusion) |
 | **The Matrix Online**<br><sub>2005–2009</sub> | **Hardline Dreams / mxo-hd**<br>The Matrix Online 的 C# 服务器模拟器，基于零售客户端的数据包捕获与逆向分析重建；仓库在 2026 年仍有更新，另有现代化分支。<br>⚠️ 需要自备零售客户端；这是自建/研究项目，不是公开运营的服务器。 | 可自建 | 自建服务器<br><sub>需自备原版客户端</sub> | **🟡 仅代码开源**<br>Hardline Dreams / mxo-hd 以 MIT 开源；The Matrix Online 客户端与素材归 Warner Bros. 等权利人，项目不提供。<br><sub>代码：MIT</sub> | [Hardline Dreams 源码](https://github.com/hdneo/mxo-hd) · [现代化分支](https://github.com/0xmp3/mxo-hd) |
 
 
-## 下载前请检查
+## 下载前，注意这几件事
 
-1. 只从项目官网、官方 GitHub/GitLab 或官方社区给出的链接下载。
-2. 有 APK/EXE 且不在应用商店分发时，尽量核对项目公布的 SHA-256；没有校验值的，至少只从官方域名下载。
-3. 不要复用原游戏的邮箱/密码；停服游戏的原账号数据库通常不复存在。
-4. 页面出现“购买水晶”“付费 VIP”“代充”等商业化入口时，先确认项目是否有权运营；本仓库会把相关风险写进条目。
-5. 权利人会改变态度，项目也可能关闭服务器；收藏本页不等于长期可用承诺。
+1. 只从项目官网、官方 GitHub/GitLab 或官方社区给的链接下载。
+2. 有 APK/EXE，又不在应用商店里，尽量对一下项目公布的 SHA-256。没有校验值的，至少只从官方域名下。
+3. 别拿原游戏的邮箱和密码去注册。停服游戏的老账号库一般早没了。
+4. 页面出现“买水晶”“付费 VIP”“代充”这类入口时，先搞清楚项目有没有权运营。相关风险我们会写进条目。
+5. 权利人可能改主意，项目也可能关服。收藏这个页面，不代表它一直能用。
 
 ## 相关页面
 
-- [线上即玩：怀旧游戏、门户与档案](./play-now.md)
-- [观察名单：等待核实的项目](./watchlist.md)
-- [收录标准与权利分层](../docs/criteria.md)
-- [许可与第三方权利](../docs/licensing.md)
+- [线上即玩：打开就能玩的旧游戏](./play-now.md)
+- [观察名单：还没核实的项目](./watchlist.md)
+- [收录标准](../docs/criteria.md)
+- [许可和第三方权利](../docs/licensing.md)
 
 ---
 
-最后复核：**2027-01-01**。本页不托管任何客户端、ROM、安装包或服务器地址。
+最近核对：**2027-01-01**。这里不存任何客户端、ROM、安装包或服务器地址。

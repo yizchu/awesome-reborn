@@ -1,38 +1,31 @@
-# 许可与第三方权利
+# 许可说明
 
-## 本仓库的许可
+## 这个仓库的内容
 
-本项目原创的文档、清单、数据与脚本采用：
+文档、清单、数据和脚本，用的是 **CC BY-NC 4.0**（Creative Commons Attribution-NonCommercial 4.0 International）。
 
-**Creative Commons Attribution-NonCommercial 4.0 International（CC BY-NC 4.0）**
+说人话：
 
-你可以：
+- 可以复制、转载、修改；
+- 但要署名，附上许可链接，说明改了什么；
+- 不能拿去赚钱；
+- 不给任何担保。
 
-- 复制、转载、改编本仓库的原创内容；
-- 用于个人、教育、研究、社区等**非商业**场景。
+完整文本在 [LICENSE](../LICENSE)，官方说明在 <https://creativecommons.org/licenses/by-nc/4.0/>。
 
-但必须：
+### 专利和商标
 
-- 给出适当署名；
-- 附上许可链接；
-- 说明是否做过修改；
-- **不得用于商业目的**。
-
-完整文本见 [LICENSE](../LICENSE)，官方说明见 <https://creativecommons.org/licenses/by-nc/4.0/>。
-
-### 这不是 OSI 开源许可
-
-因为包含“非商业”限制，它不符合 OSI 的开源定义。GitHub 的许可证识别可能显示为 “Other” 或 “CC BY-NC 4.0”，这不影响仓库使用，但请在 README 和 release 中说明“非商业”。
-
-### 专利与商标
-
-CC BY-NC 4.0 明确规定：**专利和商标权不在许可授予范围内**。本项目不授予：
+CC BY-NC 4.0 不授予专利和商标权。这里也不授予：
 
 - 任何第三方游戏、角色、商标、美术或客户端的权利；
-- 任何专利的实施许可；
-- 权利人名称或 Logo 的商业使用许可。
+- 任何专利的使用许可；
+- 用权利人名字或 Logo 做商业宣传的许可。
 
-### 署名示例
+### 不是开源软件许可证
+
+因为写着“不能商用”，它不属于 OSI 定义的开源许可。GitHub 的许可证识别可能显示成 “Other” 或 “CC BY-NC 4.0”，这很正常。
+
+### 转载时怎么写
 
 ```text
 Based on awesome-reborn (CC BY-NC 4.0)
@@ -42,40 +35,38 @@ Changes: updated game status and added two resources.
 
 ## 第三方项目
 
-每个被链接的项目都有自己的许可、用户协议和权利基础。我们在条目里尽量记录：
+被链接的项目都有自己的许可、用户协议和来源。我们尽量在条目里写清楚：
 
-- 代码许可（MIT、MPL、AGPL、未公开等）；
-- 素材/客户端是否开放；
-- 是否有权利人授权；
-- 是否要求自备客户端；
-- 是否有付费或捐赠入口。
+- 代码是什么许可（MIT、MPL、AGPL、未公开等）；
+- 素材和客户端有没有公开；
+- 有没有拿到权利方授权；
+- 要不要自己准备客户端；
+- 有没有付费或捐赠入口。
 
-但**代码许可不等于素材许可**。例如：
+但**代码许可不等于素材许可**。比如：
 
-- DarkflameServer 采用 AGPL-3.0，但 LEGO Universe 的客户端和美术仍归 LEGO；
-- Bezgelor 采用 AGPL-3.0，但 WildStar 客户端仍归 NCSOFT/Carbine；
-- OpenFusion 采用 MIT，但 FusionFall 的客户端与角色仍归 Cartoon Network 等权利人；
-- PrinceJS 代码是 Unlicense，但 MS-DOS 版的图像与关卡资源仍受版权保护。
+- DarkflameServer 是 AGPL-3.0，但 LEGO Universe 的客户端和美术还是 LEGO 的；
+- Bezgelor 是 AGPL-3.0，但 WildStar 客户端还是 NCSOFT/Carbine 的；
+- OpenFusion 是 MIT，但 FusionFall 的客户端和角色还是 Cartoon Network 等权利人的；
+- PrinceJS 的代码是 Unlicense，但 MS-DOS 版的图片和关卡资源仍然受版权保护。
 
-同样，**freeware 不等于公有领域**。Revolution 的游戏可以作为免费软件下载，但仍受其许可条款约束。
+还有，freeware 不等于没有版权。Revolution 的游戏可以免费下载，但还是要遵守它自己的许可。
 
-## 本仓库不托管的东西
-
-本仓库不包含：
+## 这里不放什么
 
 - 游戏客户端、ROM、安装包、补丁；
-- 游戏图像、音乐、角色模型或数据文件；
-- 破解工具、序列号、绕过付费/DRM 的方法；
+- 游戏图片、音乐、角色模型或数据文件；
+- 破解工具、序列号、绕过付费或 DRM 的办法；
 - 第三方项目的代码副本。
 
-我们只保存文本、元数据和链接。第三方内容一旦被访问、下载或使用，即进入该项目/权利人的条款范围。
+这里只存文字、信息和链接。你点进第三方网站、下载或使用它，就要看那个项目自己的规则。
 
-## 权利人联系
+## 权利方看到这里
 
-如果你是权利人，认为某个链接、描述或引用超出了合理范围：
+如果你是权利人，觉得某个链接、描述或者引用不合适：
 
-1. 在 GitHub 开 issue，标题写明 `Rights request: <项目名>`；
-2. 附上作品、权利基础与具体请求（删除链接、修改描述等）；
-3. 我们会在核实后尽快处理，不需要公开争论。
+1. 在 GitHub 开 issue，标题写 `Rights request: <项目名>`；
+2. 附上作品、权利依据和你想让我们怎么做（删链接、改描述等）；
+3. 我们核实后会尽快处理，不用在评论区吵。
 
-本仓库不是任何权利人的官方代表，也不提供法律意见。
+这里不代表任何权利人，也不提供法律意见。

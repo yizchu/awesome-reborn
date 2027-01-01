@@ -1,17 +1,17 @@
-# 线上即玩：怀旧游戏、门户与档案
+# 线上即玩：打开就能玩的旧游戏
 
 > 自动生成自 [data/entries.json](../data/entries.json)。请修改数据后运行 `npm run build`，不要直接编辑本文件。
 
-线上即玩的定义是：**打开网页或安装一个小工具即可开始**，不需要自己寻找、搭建或修补一套停服游戏的服务器。这里既有单款游戏，也有能继续玩到大量旧游戏的门户、档案和模拟器。
+这里的东西不用你自己搭服务器，打开网页或者装个小工具就能玩。既有单款游戏，也有能玩到一大堆旧游戏的门户、档案馆和模拟器。
 
-## 先读这一页
+## 先看这几句
 
-- **平台/档案** 是入口型资源，一个站点里有很多游戏；平台合法不等于平台上的每一款游戏都获得再分发授权。
-- **单款游戏** 是能明确指向某个作品的入口；优先选择有 freeware、shareware、官方授权或公开素材依据的版本。
-- **工具** 只负责运行旧内容，不提供游戏；Ruffle 和 Flashpoint 都不会自动让内容变成可自由复制的作品。
-- 标记体系、权利分层和收录标准见 [docs/criteria.md](../docs/criteria.md) 与 [docs/licensing.md](../docs/licensing.md)。
+- **游戏站/档案** 是一个站里有很多游戏。站点能上，不代表站里每个游戏都能随便转载。
+- **单款游戏** 直接指向一个作品。优先选 freeware、shareware、有官方授权或者素材公开的版本。
+- **工具** 只是帮你运行旧内容，不提供游戏。Ruffle 和 Flashpoint 不会让游戏自动变成“随便复制”的东西。
+- 标签怎么来的、为什么这么标，见 [docs/criteria.md](../docs/criteria.md) 和 [docs/licensing.md](../docs/licensing.md)。
 
-## 一、先选入口：游戏门户与在线档案
+## 一、游戏站和在线档案
 
 | 平台 | 内容与注意 | 权利 / 来源 | 入口 |
 | --- | --- | --- | --- |
@@ -31,9 +31,9 @@
 
 | 游戏 | 年代 | 简介与注意 | 权利 / 来源 | 入口 |
 | --- | --- | --- | --- | --- |
-| **三维弹球：太空军校生**<br><sub>3D Pinball for Windows – Space Cadet</sub> | 1995 | Windows 95 时代的经典弹珠台。社区完成了逆向工程与可重新编译的引擎，也有浏览器版本。<br>⚠️ 若要合法使用，请自备原版数据并遵守 Microsoft 等权利人的许可；不要把第三方托管页当作授权来源。 | **🟠 档案 / 第三方**<br>引擎代码 MIT；原始图像与声音仍属 Microsoft 等权利人，开源仓库不包含游戏数据。Kuakua 的在线版未提供授权说明。<br><sub>代码：MIT（引擎）</sub> | [Kuakua 在线玩](https://kuakua.app/zh-CN/games/space-cadet-pinball) · [开源引擎 k4zmu2a](https://github.com/k4zmu2a/SpaceCadetPinball) · [Web 移植（自备数据）](https://github.com/au12/spacecadet-web) · [Alula Web 版](https://alula.github.io/SpaceCadetPinball) |
-| **Poptropica** | 2007 | Flash 时代的经典冒险游戏。原站并入 Coolmath Games 后保留了多个岛屿，可以继续通关。<br>⚠️ 旧会员功能可能不可用；自动访问 Coolmath 可能被 Cloudflare 拦截。 | **🟢 官方运营**<br>Coolmath Games 于 2024 年 1 月宣布接手 Poptropica 的保存与托管；游戏已不再主动更新。 | [在 Coolmath Games 游玩](https://www.coolmathgames.com/0-poptropica) · [2024 迁移公告](https://www.coolmathgames.com/blog/poptropica-migration) |
-| **Beneath a Steel Sky** | 1994 | 赛博朋克点击冒险经典。建议用 ScummVM 下载并保存正式 freeware 版本，或直接在 ScummWEB 的浏览器前端游玩。<br>⚠️ ScummWEB 是第三方前端；请保留官方 freeware 文件作为备份。 | **🟢 官方免费**<br>Revolution 于 2003 年将游戏数据以 freeware 发布；ScummVM 提供官方免费下载。 | [ScummWEB 在线玩](https://scummweb.tsilva.eu/beneath-a-steel-sky/play) · [ScummVM 免费下载](https://www.scummvm.org/games/) |
+| **三维弹球：太空军校生**<br><sub>3D Pinball for Windows – Space Cadet</sub> | 1995 | Windows 95 自带的弹珠台。有人把引擎逆向出来，做出了能重新编译、也能在浏览器里跑的版本。<br>⚠️ 想合法用，得自己有原版数据，并按 Microsoft 那边的许可来；别把 Kuakua 的托管当成授权。 | **🟠 档案 / 第三方**<br>引擎代码是 MIT；原版图像和声音还是 Microsoft 等权利人的，开源仓库里没有游戏数据。Kuakua 的在线版没说授权。<br><sub>代码：MIT（引擎）</sub> | [Kuakua 在线玩](https://kuakua.app/zh-CN/games/space-cadet-pinball) · [开源引擎 k4zmu2a](https://github.com/k4zmu2a/SpaceCadetPinball) · [Web 移植（自备数据）](https://github.com/au12/spacecadet-web) · [Alula Web 版](https://alula.github.io/SpaceCadetPinball) |
+| **Poptropica** | 2007 | Flash 时代的冒险游戏。2024 年原站并入 Coolmath Games，岛还在，能接着玩。<br>⚠️ 旧会员功能可能用不了；Coolmath 可能会拦自动访问。 | **🟢 官方运营**<br>Coolmath Games 在 2024 年 1 月说接手 Poptropica 的保存和托管；游戏不再加新内容。 | [在 Coolmath Games 游玩](https://www.coolmathgames.com/0-poptropica) · [2024 迁移公告](https://www.coolmathgames.com/blog/poptropica-migration) |
+| **Beneath a Steel Sky** | 1994 | 赛博朋克点击冒险。2003 年 Revolution 把它作为免费软件放出来，ScummVM 能下，也能在浏览器里玩。<br>⚠️ ScummWEB 是第三方前端；官方免费文件最好留一份。 | **🟢 官方免费**<br>Revolution 2003 年把游戏数据当 freeware 放出来；ScummVM 有官方免费下载。 | [ScummWEB 在线玩](https://scummweb.tsilva.eu/beneath-a-steel-sky/play) · [ScummVM 免费下载](https://www.scummvm.org/games/) |
 | **Flight of the Amazon Queen** | 1995 | B 级片风格的丛林冒险喜剧。可以在浏览器中通过 ScummWEB 游玩，或下载 freeware 版本配合 ScummVM。<br>⚠️ ScummWEB 为第三方前端；完整对话版文件较大，首次加载需要等待。 | **🟢 官方免费**<br>游戏数据由权利方作为 freeware 发布；ScummVM 提供官方免费下载。 | [ScummWEB 在线玩](https://scummweb.tsilva.eu/flight-of-the-amazon-queen/play) · [ScummVM 免费下载](https://www.scummvm.org/games/) |
 | **Lure of the Temptress** | 1992 | Revolution 的第一款点击冒险游戏，也是 Virtual Theatre 角色系统的起点。<br>⚠️ 即时推进的 NPC 行为与较早期操作可能需要适应。 | **🟢 官方免费**<br>Revolution 于 2003 年将游戏以 freeware 发布；ScummVM 提供官方免费下载。 | [ScummWEB 在线玩](https://scummweb.tsilva.eu/lure-of-the-temptress/play) · [ScummVM 免费下载](https://www.scummvm.org/games/) |
 | **DOOM（共享版第一章）**<br><sub>DOOM</sub> | 1993 | 第一人称射击的里程碑。Internet Archive 提供第一章共享版的浏览器 DOSBox 版本。<br>⚠️ 不要将共享版自由分发理解为整个 DOOM 系列免费；Archive 页面加载可能较慢。 | **🟢 共享软件**<br>id Software 以 shareware 形式免费分发第一章；完整版仍需购买或持有正版。 | [在 Internet Archive 游玩](https://archive.org/details/DoomsharewareEpisode) |
@@ -41,28 +41,28 @@
 | **Commander Keen 1：Marooned on Mars（共享版）**<br><sub>Commander Keen: Invasion of the Vorticons, Episode One: Marooned on Mars</sub> | 1990 | id Software 早期的横版平台游戏，在浏览器中由 DOSBox 运行。<br>⚠️ 共享版仅含第一章；后续章节需要另行购买或使用正版。 | **🟢 共享软件**<br>初代《Commander Keen》第一章为 shareware，可自由分发。 | [在 Internet Archive 游玩](https://archive.org/details/commander_keen_volume_one_131) |
 | **Prince of Persia (PrinceJS)**<br><sub>Prince of Persia</sub> | 1990 | 用 HTML5/JavaScript 重写的初代《波斯王子》（MS-DOS 版），支持键盘、触屏与手柄。<br>⚠️ 代码开源不等于游戏素材可用；适合学习与自用，公开分发前需确认素材授权。 | **🟡 仅代码开源**<br>PrinceJS 代码为 Unlicense；游戏图像与关卡数据来自 MS-DOS 版，版权仍归 Ubisoft 等权利人。Jordan Mechner 公开代码时明确表示不构成 Prince of Persia 权利授予。<br><sub>代码：Unlicense（仅代码）</sub> | [在线游玩](https://princejs.com/) · [源码与说明](https://github.com/oklemenz/PrinceJS) |
 
-## 三、需要安装的工具
+## 三、要先装的工具
 
 | 工具 | 作用与注意 | 授权 | 入口 |
 | --- | --- | --- | --- |
 | **Ruffle** | 用 Rust 和 WebAssembly 实现的 Flash 模拟器，可直接替换网页中的 Flash 播放器。<br>⚠️ 仍处于持续开发中，部分 ActionScript 3 内容与旧站点无法运行。 | **🟡 仅代码开源**<br>Ruffle 以 MIT / Apache-2.0 开源；它不提供游戏内容，只负责运行 Flash。<br><sub>代码：MIT / Apache-2.0</sub> | [官网](https://ruffle.rs/) · [下载扩展与桌面版](https://ruffle.rs/downloads) |
 | **Flashpoint Archive** | 保存网页游戏、动画与交互体验的桌面档案，支持 Flash、Shockwave、HTML5 等多种技术。<br>⚠️ 需要安装桌面客户端；先查看项目的使用条款，再决定是否保存/分享具体游戏。 | **🟠 档案 / 第三方**<br>启动器、代理与安全组件开源；保存的 20 万+ 游戏/动画各自权利不同，程序开源不等于内容授权。<br><sub>代码：各组件的开源许可证不同，以项目仓库为准</sub> | [官网](https://flashpointarchive.org/) · [下载 Flashpoint](https://flashpointarchive.org/downloads) · [搜索条目](https://flashpointarchive.org/search) |
 
-## 使用建议
+## 几句实在话
 
-1. 先试 **ScummWEB** 或 Internet Archive 的浏览器版本，确认自己能接受旧操作和模拟器延迟。
-2. 想找特定作品时，先看它是否有官方免费版本；例如 Revolution 的几款冒险游戏可以直接从 ScummVM 下载。
-3. 不要为了“激活”一个免费旧游戏而安装破解补丁、修改器或来源不明的浏览器扩展。
-4. 第三方聚合站的广告、跳转和下载按钮不一定指向原始游戏；优先从官方或项目自己的域名下载。
-5. 如果只是怀旧 Flash 内容，先装 **Ruffle**，再访问仍保留旧内容的官方门户；不要从下载站获取已停止维护的 Flash Player。
+1. 先试 **ScummWEB** 或者 Internet Archive 的浏览器版。旧操作、加载慢，能接受再往下玩。
+2. 找特定游戏时，先看有没有官方免费版。比如 Revolution 那几款冒险游戏，ScummVM 上就能直接下。
+3. 别为了“激活”一个免费旧游戏去装破解补丁、修改器，或者来路不明的浏览器扩展。
+4. 聚合站的广告、跳转和“下载”按钮不一定真指向原游戏。能从官网或项目自己的域名下，就从那里下。
+5. 只想怀旧 Flash 的话，先装 **Ruffle**，再去还留着旧内容的官方站点。别去下载站找早就停更的 Flash Player。
 
 ## 相关页面
 
-- [停服游戏：重建与获取路径](./revived.md)
-- [观察名单：等待核实的项目](./watchlist.md)
-- [收录标准与权利分层](../docs/criteria.md)
-- [许可与第三方权利](../docs/licensing.md)
+- [停服游戏：还能去哪玩](./revived.md)
+- [观察名单：还没核实的项目](./watchlist.md)
+- [收录标准](../docs/criteria.md)
+- [许可和第三方权利](../docs/licensing.md)
 
 ---
 
-最后复核：**2027-01-01**。本页是入口索引，不是对任何第三方内容的授权或安全审计。
+最近核对：**2027-01-01**。这里只是指路，不替任何第三方项目做担保。
