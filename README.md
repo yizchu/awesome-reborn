@@ -8,7 +8,6 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 ## Contents
 
 - [线上即玩](#线上即玩)
-- [GitHub 项目](#github-项目)
 - [停运复活](#停运复活)
 - [网站重建](#网站重建)
 - [应用重制](#应用重制)
@@ -32,20 +31,15 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | [ClassicReload](https://classicreload.com/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
 | [在线 DOS 游戏（dos.lol）](https://dos.lol/) | 在线 | 浏览器 | 档案 / 第三方 | 2027-01-01 |
 | [Prince of Persia (PrinceJS)](https://princejs.com/) | 在线 | 浏览器 | 仅代码开源 | 2027-01-01 |
-| [红色警戒2：Chrono Divide](https://game.chronodivide.com/) | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
-
-## GitHub 项目
-
-| 名称 | 项目 | 类型 | 状态 | 平台 | 来源 | 最后上传 |
-| --- | --- | --- | --- | --- | --- | --- |
-| **仙剑奇侠传** | [SDLPal](https://github.com/sdlpal/sdlpal) | 引擎重制 | 在线 | Windows / macOS / Linux / 移动端 | 仅代码开源 | 2027-01-01 |
-| **流星蝴蝶剑** | [流星蝴蝶剑 Web](https://github.com/facingMaple/meteor-web) | 浏览器移植 | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
-| **Zelda II: The Adventure of Link** | [z2rs](https://github.com/troyedwardsjr/z2rs) | 浏览器移植 | 在线 | 浏览器 / 桌面 | 仅代码开源 | 2027-01-01 |
-| **Command & Conquer: Generals – Zero Hour** | [GeneralsX for Web](https://github.com/fadi-labib/generals-dx8wasm) | 浏览器移植 | 测试中 | 浏览器 | 仅代码开源 | 2027-01-01 |
-| **RollerCoaster Tycoon 2** | [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | 引擎重制 | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
-| **The Elder Scrolls III: Morrowind** | [OpenMW](https://github.com/OpenMW/openmw) | 引擎重制 | 在线 | Windows / macOS / Linux / Android | 仅代码开源 | 2027-01-01 |
-| **Command & Conquer: Red Alert** | [OpenRA](https://github.com/OpenRA/OpenRA) | 引擎重制 | 在线 | Windows / macOS / Linux / BSD | 仅代码开源 | 2027-01-01 |
-| **Transport Tycoon Deluxe** | [OpenTTD](https://github.com/OpenTTD/OpenTTD) | 引擎重制 | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
+| [红色警戒2：Chrono Divide](https://game.chronodivide.com/)<br><sub>Command & Conquer: Red Alert 2</sub> | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
+| [SDLPal](https://github.com/sdlpal/sdlpal)<br><sub>仙剑奇侠传 · 引擎重制</sub> | 在线 | Windows / macOS / Linux / 移动端 | 仅代码开源 | 2027-01-01 |
+| [流星蝴蝶剑 Web](https://github.com/facingMaple/meteor-web)<br><sub>流星蝴蝶剑 · 浏览器移植</sub> | 测试中 | 浏览器 | 社区项目 | 2027-01-01 |
+| [z2rs](https://github.com/troyedwardsjr/z2rs)<br><sub>Zelda II: The Adventure of Link · 浏览器移植</sub> | 在线 | 浏览器 / 桌面 | 仅代码开源 | 2027-01-01 |
+| [GeneralsX for Web](https://github.com/fadi-labib/generals-dx8wasm)<br><sub>Command & Conquer: Generals – Zero Hour · 浏览器移植</sub> | 测试中 | 浏览器 | 仅代码开源 | 2027-01-01 |
+| [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2)<br><sub>RollerCoaster Tycoon 2 · 引擎重制</sub> | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
+| [OpenMW](https://github.com/OpenMW/openmw)<br><sub>The Elder Scrolls III: Morrowind · 引擎重制</sub> | 在线 | Windows / macOS / Linux / Android | 仅代码开源 | 2027-01-01 |
+| [OpenRA](https://github.com/OpenRA/OpenRA)<br><sub>Command & Conquer: Red Alert · 引擎重制</sub> | 在线 | Windows / macOS / Linux / BSD | 仅代码开源 | 2027-01-01 |
+| [OpenTTD](https://github.com/OpenTTD/OpenTTD)<br><sub>Transport Tycoon Deluxe · 引擎重制</sub> | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
 
 ## 停运复活
 

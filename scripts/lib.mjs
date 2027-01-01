@@ -131,10 +131,24 @@ function sourceTag(e) {
   return tag.label;
 }
 
+function onlineNameCell(e) {
+  const link = firstLink(e);
+  if (e.section === "github") {
+    const details = [esc(e.game)];
+    const type = GITHUB_TYPES[e.category];
+    if (type) details.push(esc(type));
+    return `[${esc(e.name)}](${link.url})<br><sub>${details.join(" · ")}</sub>`;
+  }
+  const original =
+    e.original_name && !e.name.includes(e.original_name)
+      ? `<br><sub>${esc(e.original_name)}</sub>`
+      : "";
+  return `[${esc(e.name)}](${link.url})${original}`;
+}
+
 function onlineTable(entries, firstHeader) {
   const rows = entries.map((e) => {
-    const link = firstLink(e);
-    return `| [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
+    return `| ${onlineNameCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
   return `| ${firstHeader} | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- |
@@ -148,16 +162,6 @@ function shutdownTable(entries) {
   });
   return `| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
-${rows.join("\n")}`;
-}
-
-function githubTable(entries) {
-  const rows = entries.map((e) => {
-    const link = firstLink(e);
-    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(GITHUB_TYPES[e.category] ?? e.category)} | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
-  });
-  return `| 名称 | 项目 | 类型 | 状态 | 平台 | 来源 | 最后上传 |
-| --- | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
 
@@ -179,15 +183,14 @@ export function awesomeListMd(data) {
   const apps = data.entries.filter((e) => e.section === "app");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
-  const onlineEntries = [...platform, ...games];
+  const githubGames = github.filter((e) => e.category !== "tool");
+  const githubTools = github.filter((e) => e.category === "tool");
+  const onlineEntries = [...platform, ...games, ...githubGames];
+  const appEntries = [...apps, ...githubTools];
 
   return `## 线上即玩
 
 ${onlineTable(onlineEntries, "名称")}
-
-## GitHub 项目
-
-${githubTable(github)}
 
 ## 停运复活
 
@@ -199,7 +202,7 @@ ${serviceTable(websites)}
 
 ## 应用重制
 
-${serviceTable(apps)}`;
+${serviceTable(appEntries)}`;
 }
 
 export function playNowMd(data) {

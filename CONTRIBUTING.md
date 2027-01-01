@@ -34,6 +34,7 @@ Open a PR that adds an entry to the `entries` array in `data/entries.json`. If y
 - `section` is `online`, `github`, `shutdown`, `website` or `app`.
 - `online` entries use `kind`: `platform` or `game`.
 - `github` entries use `category`: `browser`, `engine-remake`, `mod`, `rom-hack`, `fan-game` or `tool`. The primary link must be the project page on `github.com`.
+- GitHub-hosted game projects are shown in 线上即玩; `tool` projects are shown in 应用重制. There is no separate GitHub chapter.
 - `shutdown` entries use `category`: `licensed`, `open`, `official` or `community`, and also need `shutdown_year`.
 - `website` and `app` entries use `name` for the revival project, `original_name` for the original service, and the same `release_year` / `shutdown_year` pair. They do not use `kind`, `category` or `game`.
 - Allowed values for `status`, `rights` and `client` are in the existing entries and in [docs/criteria.md](docs/criteria.md).
