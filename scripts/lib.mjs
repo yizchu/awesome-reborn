@@ -32,7 +32,11 @@ export const CLIENTS = {
 
 export const GITHUB_TYPES = {
   browser: "浏览器移植",
-  "engine-remake": "引擎重制"
+  "engine-remake": "引擎重制",
+  mod: "MOD",
+  "rom-hack": "ROM 修改",
+  "fan-game": "同人游戏",
+  tool: "工具"
 };
 
 export const CATEGORIES = {

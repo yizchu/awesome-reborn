@@ -6,7 +6,14 @@ const ids = new Set();
 const allowedSections = new Set(["online", "github", "shutdown"]);
 const allowedKinds = new Set(["platform", "game"]);
 const allowedCategories = new Set(Object.keys(CATEGORIES));
-const allowedGithubCategories = new Set(["browser", "engine-remake"]);
+const allowedGithubCategories = new Set([
+  "browser",
+  "engine-remake",
+  "mod",
+  "rom-hack",
+  "fan-game",
+  "tool"
+]);
 const allowedStatuses = new Set(Object.keys(STATUS));
 const allowedClients = new Set(Object.keys(CLIENTS));
 const allowedRights = new Set(Object.keys(RIGHTS));

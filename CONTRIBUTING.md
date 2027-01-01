@@ -33,7 +33,7 @@ Open a PR that adds an entry to the `entries` array in `data/entries.json`. If y
 - `id` must be unique.
 - `section` is `online`, `github` or `shutdown`.
 - `online` entries use `kind`: `platform` or `game`.
-- `github` entries use `category`: `browser` or `engine-remake`. The primary link must be the project page on `github.com`.
+- `github` entries use `category`: `browser`, `engine-remake`, `mod`, `rom-hack`, `fan-game` or `tool`. The primary link must be the project page on `github.com`.
 - `shutdown` entries use `category`: `licensed`, `open`, `official` or `community`, and also need `shutdown_year`.
 - Allowed values for `status`, `rights` and `client` are in the existing entries and in [docs/criteria.md](docs/criteria.md).
 - `reviewed` is the date shown in the last-upload column.
@@ -43,11 +43,11 @@ Open a PR that adds an entry to the `entries` array in `data/entries.json`. If y
 - **Online:** game sites or old-game archives, or browser/source ports and engine remakes of individual old games. A single game that is simply still running in its original form does not qualify here.
 - **Shutdown revivals:** official or authorized relaunches, community servers, and single-player reimplementations of games that actually shut down. If it never shut down, it is not a revival.
 - **GitHub projects:** browser ports and engine remakes, with a primary link to a `github.com` project page.
+- **Mods, ROM hacks, fan games and tools:** accepted as GitHub projects. For a mod or ROM hack, put the original game in `game`; for a fan game or tool with no original game, use its own name. Link to the project page, not to a ROM, client or patch file.
 - There must be at least one public, working page or repository. Official authorization is not required for community projects, but the rights status must be stated honestly.
 
 ## What is never accepted
 
-- Mods, ROM hacks, unrelated fan games, or general-purpose tools.
 - Clients, ROMs, ISOs, BIOS/firmware, installers, patches, cracks or serial numbers; direct links to those files or cloud-drive bundles.
 - "Licensed" claims without a source. If you can't find one, use `unclear` or say so in `rights_note`.
 - Duplicate entries.
