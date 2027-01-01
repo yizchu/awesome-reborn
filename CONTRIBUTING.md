@@ -125,7 +125,7 @@ PR 里至少给一个能点开的依据：
 - [ ] 状态、客户端要求、来源说明能对上；
 - [ ] 改了旧条目的话，把依据也放上。
 
-PR 标题写短一点就行，比如 `Add: Homecoming`、`Update: SWGEmu Finalizer status`。描述里写清楚：为什么收、从哪进、凭什么说它是这个来源。
+PR 标题写短一点就行，比如 `Add: Homecoming`、`Update: SWGEmu Finalizer status`。描述里写清楚：为什么值得加、从哪进、凭什么说它是这个来源。
 
 ## 讨论方式
 

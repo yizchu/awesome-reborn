@@ -2,11 +2,7 @@
 
 > 能玩的旧游戏，和停服游戏重新跑起来的地方。
 
-这里收集三类东西：浏览器里还能玩的经典游戏、停服后被官方或粉丝重新做出来的游戏，以及保存和运行它们的工具。每条会写清楚怎么进、要不要自己准备客户端、来源靠不靠谱。
-
-目前只做游戏。网站和应用以后补。
-
-**标记**：🟢 明确授权、官方、开放素材、免费或共享软件；🟡 仅代码开源、粉丝项目；🟠 第三方站点；🔴 待核实。完整说明见 [docs/criteria.md](docs/criteria.md)。
+**标记**：🟢 明确授权、官方、开放素材、免费或共享软件；🟡 仅代码开源、粉丝项目；🟠 第三方站点；🔴 待核实。免责声明和标签说明见 [docs/criteria.md](docs/criteria.md)。
 
 ## Contents
 
@@ -22,7 +18,6 @@
 - [Notes](#notes)
 - [Related](#related)
 - [Contributing](#contributing)
-- [License](#license)
 
 <!-- LIST:START -->
 ## 线上即玩
@@ -109,7 +104,7 @@
 ## Related
 
 - [观察名单](games/watchlist.md)：有线索，但还没核实清楚的项目。
-- [收录标准](docs/criteria.md)：什么收、什么不收，标签怎么定。
+- [免责声明与标签说明](docs/criteria.md)：标签怎么读，哪些责任我们不承担。
 - [许可说明](docs/licensing.md)：这个仓库的许可，以及第三方项目的权利边界。
 - [路线图](docs/roadmap.md)：接下来做什么。
 - [更新日志](docs/changelog.md)：最近加了什么。
@@ -123,7 +118,3 @@
 ```
 
 别发客户端、ROM、安装包、补丁、破解，或者没来源的网盘链接。具体规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
-
-## License
-
-仓库里的文字、清单、数据和脚本用 [CC BY-NC 4.0](LICENSE)（署名—非商业性使用）。可以转载、修改，但要署名，也不能商用。这个许可不覆盖被链接的第三方游戏和项目。

@@ -190,7 +190,7 @@ export function playNowMd(data) {
 - **游戏站/档案** 是一个站里有很多游戏。站点能上，不代表站里每个游戏都能随便转载。
 - **单款游戏** 直接指向一个作品。优先选 freeware、shareware、有官方授权或者素材公开的版本。
 - **工具** 只是帮你运行旧内容，不提供游戏。Ruffle 和 Flashpoint 不会让游戏自动变成“随便复制”的东西。
-- 标签怎么来的、为什么这么标，见 [docs/criteria.md](../docs/criteria.md) 和 [docs/licensing.md](../docs/licensing.md)。
+- 免责声明和标签说明见 [docs/criteria.md](../docs/criteria.md)，第三方许可见 [docs/licensing.md](../docs/licensing.md)。
 
 ## 一、游戏站和在线档案
 
@@ -222,7 +222,7 @@ ${toolRows.join("\n")}
 
 - [停服游戏：还能去哪玩](./revived.md)
 - [观察名单：还没核实的项目](./watchlist.md)
-- [收录标准](../docs/criteria.md)
+- [免责声明与标签说明](../docs/criteria.md)
 - [许可和第三方权利](../docs/licensing.md)
 
 ---
@@ -264,7 +264,7 @@ ${rows.join("\n")}
 - **官方重启**：原厂或接手的人自己重开。有的要买，有的只在部分平台能玩。
 - **粉丝项目**：粉丝自己做的，和权利方没关系。它保存了老游戏，但能撑多久、会不会有法律问题，都要看地区和权利人的态度。这里只记录，不替你判断合法不合法。
 - 有的项目要**自己准备原版客户端**，有的启动器会帮你下。别从网盘、论坛附件或者“整合包”里捡来源不明的客户端。
-- 标签说明见 [docs/criteria.md](../docs/criteria.md)。
+- 标签和免责声明见 [docs/criteria.md](../docs/criteria.md)。
 
 ## 先看这里
 
@@ -287,7 +287,7 @@ ${sections.join("\n")}
 
 - [线上即玩：打开就能玩的旧游戏](./play-now.md)
 - [观察名单：还没核实的项目](./watchlist.md)
-- [收录标准](../docs/criteria.md)
+- [免责声明与标签说明](../docs/criteria.md)
 - [许可和第三方权利](../docs/licensing.md)
 
 ---

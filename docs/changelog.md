@@ -11,6 +11,7 @@
   - [停服重建](../games/revived.md)
   - [观察名单](../games/watchlist.md)
 - README 按 awesome list 的常见结构重排：目录、分类列表、一句话条目、Notes、Related、Contributing、License；
+- `docs/criteria.md` 改成免责声明 + 标签说明，不再写“什么能收、什么不能收”。
 - 定了几个来源标签：明确授权、开放素材、官方重启、粉丝项目，还有“仅代码开源”的提醒；
 - 加了数据校验、Markdown 生成、链接检查和 GitHub Actions；
 - 采用 **CC BY-NC 4.0** 非商业许可。
