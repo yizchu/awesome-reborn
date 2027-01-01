@@ -84,13 +84,10 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 
 | 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
-| **DMOZ / Open Directory Project** | [Curlie](https://curlie.org/) | 在线 | 浏览器 | 开放素材 | 2027-01-01 |
 | **Orkut** | [Angiru](https://www.angiru.com.py/) | 在线 | 浏览器 | 社区项目 | 2027-01-01 |
 | **iGoogle** | [iGoogle revival](https://github.com/sardistic/iGoogle) | 测试中 | 本地 / 自建 | 社区项目 | 2027-01-01 |
-| **The Palace** | [Avatar Palace](https://avatarpalace.net/) | 在线 | 桌面客户端 | 社区项目 | 2027-01-01 |
 | **天涯社区** | [天涯社区](https://www.tianya.net/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
 | **西祠胡同** | [西祠胡同](https://www.xici.com/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
-| **射手网** | [射手网(伪) / ASSRT](https://assrt.net/) | 在线 | 浏览器 | 社区项目 | 2027-01-01 |
 | **IGN 中国** | [IGN中国](https://www.ign.com.cn/) | 在线 | 浏览器 | 官方运营 | 2027-01-01 |
 
 ## 应用重制
