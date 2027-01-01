@@ -1,0 +1,16 @@
+{
+  "name": "awesome-reborn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated resources for legally experiencing revived games and other lost online worlds.",
+  "license": "CC-BY-NC-4.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/validate.mjs && node scripts/check-local.mjs && node scripts/build.mjs --check",
+    "links": "node scripts/check-links.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

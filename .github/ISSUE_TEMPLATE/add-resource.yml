@@ -1,0 +1,71 @@
+name: 推荐资源
+description: 推荐一个线上可玩或停服重建的游戏资源
+title: "Add: "
+labels:
+  - resource
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先阅读 CONTRIBUTING.md。不要在这里上传客户端、ROM、安装包或破解。
+  - type: input
+    id: project
+    attributes:
+      label: 项目名称
+      placeholder: "例如：Homecoming / Toontown Rewritten"
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: 类别
+      options:
+        - 线上即玩
+        - 停服重建（有明确授权）
+        - 停服重建（开放素材）
+        - 停服重建（官方重启）
+        - 停服重建（社区项目）
+        - 只是线索（观察名单）
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: 原游戏/服务名与停服年份
+      placeholder: "Star Wars Galaxies（2003–2011）"
+  - type: input
+    id: url
+    attributes:
+      label: 入口链接
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: clients
+    attributes:
+      label: 客户端要求
+      placeholder: "浏览器 / 项目启动器 / 需自备原版客户端 / 自建服务器"
+  - type: textarea
+    id: rights
+    attributes:
+      label: 权利依据
+      description: 请给出官网、许可证、公告或仓库链接；没有证据就写“未发现授权声明”。
+      placeholder: "官网/仓库/许可证链接，以及你看到的授权说明。"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得收录
+      placeholder: "它保存了什么？对玩家/研究者有什么价值？有什么风险？"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我没有上传任何客户端、ROM、安装包或破解。
+          required: true
+        - label: 我至少手动打开过项目官网或官方代码仓库。
+          required: true

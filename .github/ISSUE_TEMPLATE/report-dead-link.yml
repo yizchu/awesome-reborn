@@ -1,0 +1,37 @@
+name: 报告失效链接
+description: 报告 404、域名过期、项目关闭或入口变化
+title: "Link: "
+labels:
+  - link-report
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 条目名称
+      placeholder: "例如：SWG Legends"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 失效或变化的链接
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 观察到的现象
+      description: 404/410、域名过期、Cloudflare 拦截、项目停止维护、迁移到新域名等。
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: 可用的替代入口（可选）
+      placeholder: "https://..."
+  - type: input
+    id: source
+    attributes:
+      label: 来源（可选）
+      placeholder: "项目公告、GitHub、Wayback Machine 等"
