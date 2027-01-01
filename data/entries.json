@@ -14,7 +14,7 @@
       "rights": "archive",
       "rights_note": "Internet Archive 的保存型馆藏；每款游戏权利不同，不能把整个馆藏当作自由软件。",
       "code_license": null,
-      "summary": "数千款 MS-DOS 游戏通过 DOSBox 在浏览器里运行，从共享软件到商业作品都有，包括共享版 DOOM、Wolfenstein 3D 和 Commander Keen。",
+      "summary": "数千款 MS-DOS 游戏通过 DOSBox 在浏览器里运行；共享版《毁灭战士》《德军总部3D》《指挥官基恩》，以及《波斯王子》《猴岛小英雄》等都能找到。",
       "links": [
         {
           "label": "浏览合集",
@@ -40,7 +40,7 @@
       "rights": "archive",
       "rights_note": "街机 ROM 的版权与保存合法性因地区和作品而异；这里仅作为档案入口。",
       "code_license": null,
-      "summary": "在浏览器中模拟街机游戏，由 Internet Archive 维护的街机馆藏。",
+      "summary": "Internet Archive 维护的街机馆藏，浏览器里能玩到《街头霸王2》《青蛙过河》《打气人》等 900 多款 70 到 90 年代街机。",
       "links": [
         {
           "label": "浏览街机馆藏",
@@ -62,7 +62,7 @@
       "rights": "freeware",
       "rights_note": "游戏库中的完整游戏以 freeware 发布，同时收录演示版；具体以各游戏页的许可证说明为准。ScummWEB 前端为 0BSD，ScummVM 引擎为 GPL。",
       "code_license": "0BSD（前端）；GPL（ScummVM 引擎）",
-      "summary": "独立的 ScummVM 浏览器前端，内置一个小型冒险游戏库（含 Beneath a Steel Sky、Flight of the Amazon Queen、Lure of the Temptress 等 freeware 和演示版），也支持导入自己的游戏包。",
+      "summary": "独立的 ScummVM 浏览器前端，内置几款免费冒险游戏，也能导入自己的《猴岛小英雄》《触手也疯狂》等 ScummVM 游戏数据。",
       "links": [
         {
           "label": "打开 ScummWEB",
@@ -92,7 +92,7 @@
       "rights": "official",
       "rights_note": "站点由 Newgrounds 官方运营；每款游戏的版权仍归其作者，站点上架不等于允许任意转载。",
       "code_license": null,
-      "summary": "老牌 Flash 与 HTML5 游戏社区，保留了大量作者自行上传的经典作品。",
+      "summary": "老牌 Flash 与 HTML5 游戏社区，4399 上不少小游戏的原版来源；《狂扁小朋友》（Dad 'n Me）、《外星原人》（Alien Hominid）等都在。",
       "links": [
         {
           "label": "游戏区",
@@ -114,7 +114,7 @@
       "rights": "official",
       "rights_note": "门户由 Armor Games 官方运营；游戏由开发者或发行方授权上架。",
       "code_license": null,
-      "summary": "老牌网页游戏门户，仍保留许多 Flash 游戏（页面会标注 Flash）。",
+      "summary": "老牌网页游戏门户，4399 上常见的《战争进化史》（Age of War）等 Flash 游戏的原版站；页面会标注 Flash。",
       "links": [
         {
           "label": "Armor Games",
@@ -136,7 +136,7 @@
       "rights": "official",
       "rights_note": "Nitrome 官方门户；旧 Flash 游戏由其自行转换为 HTML5，版权归 Nitrome。",
       "code_license": null,
-      "summary": "英国像素风网页游戏工作室，官方把 30 多款经典 Flash 游戏转换成了 HTML5，可直接在线玩。",
+      "summary": "英国像素风网页游戏工作室；《坏蛋冰淇淋》（Bad Ice-Cream）等经典 Flash 游戏已经转成 HTML5，点开就能玩。",
       "links": [
         {
           "label": "全部游戏",
@@ -158,7 +158,7 @@
       "rights": "official",
       "rights_note": "站点官方运营；2024 年起接手 Poptropica 的保存与托管，其他游戏权利归各自权利人。",
       "code_license": null,
-      "summary": "老牌益智游戏站，保存了 Poptropica 等旧游戏。",
+      "summary": "老牌益智游戏站；《老爹汉堡店》（Papa's Burgeria）、《Run 3》和 Poptropica 等 Flash 时代经典还能玩。",
       "links": [
         {
           "label": "Coolmath Games",
@@ -184,7 +184,7 @@
       "rights": "official",
       "rights_note": "Miniclip 官方门户；经典游戏的上架与下架由平台决定。",
       "code_license": null,
-      "summary": "老牌网页小游戏门户，仍可玩到多款经典休闲游戏。",
+      "summary": "老牌网页小游戏门户；《台球》（8 Ball Pool）等经典休闲游戏还在。",
       "links": [
         {
           "label": "Miniclip",
@@ -206,7 +206,7 @@
       "rights": "archive",
       "rights_note": "第三方中文站点，托管或嵌入了 3D Pinball 等怀旧游戏；未提供权利授权说明。",
       "code_license": null,
-      "summary": "中文心理与益智工具站，游戏区提供 3D Pinball 等点开即玩的怀旧内容。",
+      "summary": "中文心理与益智工具站，游戏区能点开玩《三维弹球》（3D Pinball）等怀旧游戏。",
       "links": [
         {
           "label": "游戏区",
@@ -232,7 +232,7 @@
       "rights": "archive",
       "rights_note": "聚合站，游戏多由第三方提供或通过网页嵌入；需逐款判断授权。",
       "code_license": null,
-      "summary": "聚合大量免费小游戏的英文站点，覆盖许多轻度怀旧玩法。",
+      "summary": "英文免费小游戏站；《森林冰火人》（Fireboy and Watergirl）等双人小游戏能直接玩。",
       "links": [
         {
           "label": "MiniGamesVille",
@@ -254,7 +254,7 @@
       "rights": "archive",
       "rights_note": "第三方保存站，自称收录 abandonware；abandonware 不等于权利人授权，仍需按辖区判断。",
       "code_license": null,
-      "summary": "提供 6000 多款 DOS、Windows 与主机游戏的浏览器模拟，包括《俄勒冈之旅》《文明》《波斯王子》等。",
+      "summary": "提供 6000 多款 DOS、Windows 与主机游戏的浏览器模拟；《文明》《波斯王子》《德军总部3D》《DOOM II》等都在。",
       "links": [
         {
           "label": "ClassicReload",
@@ -303,7 +303,7 @@
       "rights": "archive",
       "rights_note": "个人维护的中文 DOS 游戏合集；游戏版权归各自权利人，站点没有提供逐款授权说明。",
       "code_license": null,
-      "summary": "1800 多款中文 DOS 游戏，点开就能在浏览器里跑；《金庸群侠传》《大富翁3》《三国志II》等都在。",
+      "summary": "1800 多款中文 DOS 游戏，点开就能在浏览器里跑；《仙剑奇侠传》《金庸群侠传》《大富翁3》《三国志II》等都在。",
       "links": [
         {
           "label": "在线 DOS 游戏",
@@ -414,7 +414,7 @@
       "rights_note": "z2rs 代码为 MIT；游戏 ROM、美术和角色归 Nintendo 等权利人，项目要求自备 ROM。",
       "code_license": "MIT",
       "release_year": 1987,
-      "summary": "用 Rust 重写的 Zelda II，桌面和浏览器都能跑；需要自备 NES ROM。",
+      "summary": "用 Rust 重写的《塞尔达传说2：林克的冒险》（Zelda II），桌面和浏览器都能跑；需要自备 NES ROM。",
       "links": [
         {
           "label": "GitHub",
@@ -442,7 +442,7 @@
       "rights_note": "GeneralsX for Web 以 GPL-3.0 开源，基于 EA 公开的 GeneralsGameCode；游戏数据仍需自备正版副本，EA 未背书。",
       "code_license": "GPL-3.0",
       "release_year": 2003,
-      "summary": "把开源版 C&C Generals: Zero Hour 引擎编译成 WebAssembly，在浏览器里跑；需要自备游戏文件。",
+      "summary": "把《命令与征服：将军 绝命时刻》的开源引擎编译成 WebAssembly，在浏览器里跑；需要自备游戏文件。",
       "links": [
         {
           "label": "GitHub",
@@ -526,7 +526,7 @@
       "rights_note": "OpenRA 代码以 GPL-3.0 开源；自带免费素材，部分第三方模组可能仍需要原版游戏文件。",
       "code_license": "GPL-3.0",
       "release_year": 1996,
-      "summary": "用 C# 重写的早期 Westwood RTS 引擎，可玩 Red Alert、Tiberian Dawn 和 Dune 2000 风格内容。",
+      "summary": "用 C# 重写的早期 Westwood RTS 引擎，可玩《红色警戒》《泰伯利亚黎明》《沙丘2000》风格内容。",
       "links": [
         {
           "label": "GitHub",
@@ -608,7 +608,7 @@
       "code_license": null,
       "release_year": 2004,
       "shutdown_year": 2012,
-      "summary": "NCSoft 2012 年关了 City of Heroes。Homecoming 2024 年拿到 NCSOFT 的有限授权，现在还在开服。",
+      "summary": "NCSoft 2012 年关了《英雄城市》（City of Heroes）。Homecoming 2024 年拿到 NCSOFT 的有限授权，现在还在开服。",
       "links": [
         {
           "label": "安装与注册指引",
@@ -703,7 +703,7 @@
       "code_license": null,
       "release_year": 2013,
       "shutdown_year": 2021,
-      "summary": "Gamigo 于 2021 年关闭 Defiance；Fawkes Games 接手后重启，基础游戏与 5 个 DLC 免费提供。",
+      "summary": "Gamigo 于 2021 年关闭《反抗》（Defiance）；Fawkes Games 接手后重启，基础游戏与 5 个 DLC 免费提供。",
       "links": [
         {
           "label": "Defiance 页面",
@@ -732,7 +732,7 @@
       "code_license": null,
       "release_year": 2003,
       "shutdown_year": 2015,
-      "summary": "2015 年停服后由 KOG 重启；Steam 全球版 GrandChase 于 2021-07-28 上线，部分亚洲渠道使用 GrandChase Classic 名称。",
+      "summary": "2015 年停服后由 KOG 重启；《永恒冒险》的 Steam 全球版 GrandChase 于 2021-07-28 上线，部分亚洲渠道使用 GrandChase Classic 名称。",
       "links": [
         {
           "label": "官方页面（Playpark / GCC）",
@@ -761,7 +761,7 @@
       "code_license": null,
       "release_year": 2017,
       "shutdown_year": 2018,
-      "summary": "原 5v5 英雄射击 MMO 于 2018 年停服，2024 年以买断制 Rampage Edition 回归，支持跨平台联机。",
+      "summary": "原 5v5 英雄射击 MMO《巨兽战争》（Gigantic）于 2018 年停服，2024 年以买断制 Rampage Edition 回归，支持跨平台联机。",
       "links": [
         {
           "label": "官方网站",
@@ -790,7 +790,7 @@
       "code_license": "未公开",
       "release_year": 2003,
       "shutdown_year": 2013,
-      "summary": "迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。",
+      "summary": "迪士尼 2013 年关了《卡通城》（Toontown Online）。粉丝按公开资料重建了一个免费服，一直开到现在。",
       "links": [
         {
           "label": "官网与下载",
@@ -819,7 +819,7 @@
       "code_license": "未公开",
       "release_year": 2003,
       "shutdown_year": 2013,
-      "summary": "另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。",
+      "summary": "另一个长期运行的《卡通城》粉丝服务器，重做平衡并加入大量新内容，免费游玩。",
       "links": [
         {
           "label": "官网",
@@ -848,7 +848,7 @@
       "code_license": "未公开",
       "release_year": 2005,
       "shutdown_year": 2017,
-      "summary": "目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。",
+      "summary": "《企鹅俱乐部》（Club Penguin）目前较活跃的粉丝服务器，直接在浏览器中游玩，支持注册、好友与定期活动。",
       "links": [
         {
           "label": "官网",
@@ -877,7 +877,7 @@
       "code_license": "未公开",
       "release_year": 2007,
       "shutdown_year": 2013,
-      "summary": "Pirates of the Caribbean Online 的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。",
+      "summary": "《加勒比海盗Online》（Pirates of the Caribbean Online）的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。",
       "links": [
         {
           "label": "官网",
@@ -906,7 +906,7 @@
       "code_license": "AGPL-3.0",
       "release_year": 2010,
       "shutdown_year": 2012,
-      "summary": "LEGO Universe 的服务器模拟器，已开源；玩家需要 LEGO Universe 1.10.64 客户端并自行搭建服务器。",
+      "summary": "《乐高宇宙》（LEGO Universe）的服务器模拟器，已开源；玩家需要 LEGO Universe 1.10.64 客户端并自行搭建服务器。",
       "links": [
         {
           "label": "项目官网",
@@ -935,7 +935,7 @@
       "code_license": "MPL-2.0",
       "release_year": 2002,
       "shutdown_year": 2008,
-      "summary": "The Sims Online / FreeSO 的最终归档版：可单机探索 Sunrise Crater 的 14,000 多个地块，也可一键自建服务器与朋友联机。官方 FreeSO 服务器不会回归。",
+      "summary": "《模拟人生Online》/ FreeSO 的最终归档版：可单机探索 Sunrise Crater 的 14,000 多个地块，也可一键自建服务器与朋友联机。官方 FreeSO 服务器不会回归。",
       "links": [
         {
           "label": "FreeSO Archive 介绍与下载",
@@ -964,7 +964,7 @@
       "code_license": "未公开",
       "release_year": 2008,
       "shutdown_year": 2013,
-      "summary": "Warhammer Online 的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。",
+      "summary": "《战锤Online》的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。",
       "links": [
         {
           "label": "官网",
@@ -993,7 +993,7 @@
       "code_license": "AGPL-3.0",
       "release_year": 2014,
       "shutdown_year": 2018,
-      "summary": "WildStar 的开源社区服务器，2026 年 11 月发布 1.0；需要自备约 30 GB 的 WildStar 客户端。",
+      "summary": "《荒野星球》（WildStar）的开源社区服务器，2026 年 11 月发布 1.0；需要自备约 30 GB 的 WildStar 客户端。",
       "links": [
         {
           "label": "项目官网",
@@ -1026,7 +1026,7 @@
       "code_license": "AGPL-3.0",
       "release_year": 2013,
       "shutdown_year": 2017,
-      "summary": "Marvel Heroes 的服务器模拟器，反向工程实现，面向研究与自建服务器；支持多个客户端版本。",
+      "summary": "《漫威英雄》（Marvel Heroes）的服务器模拟器，反向工程实现，面向研究与自建服务器；支持多个客户端版本。",
       "links": [
         {
           "label": "GitHub 仓库",
@@ -1055,7 +1055,7 @@
       "code_license": "AGPL-3.0",
       "release_year": 2010,
       "shutdown_year": 2014,
-      "summary": "兼容 2014 年版 Clone Wars Adventures 客户端的开源服务器（Rust），用于研究与自建。",
+      "summary": "兼容 2014 年版《星球大战：克隆人战争冒险》（Clone Wars Adventures）客户端的开源服务器（Rust），用于研究与自建。",
       "links": [
         {
           "label": "GitHub 仓库",
@@ -1080,7 +1080,7 @@
       "code_license": "闭源",
       "release_year": 2017,
       "shutdown_year": 2019,
-      "summary": "Star Wars: Force Arena 关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。",
+      "summary": "《星球大战：原力竞技场》（Star Wars: Force Arena）关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。",
       "links": [
         {
           "label": "官网",
@@ -1109,7 +1109,7 @@
       "code_license": "闭源",
       "release_year": 2014,
       "shutdown_year": 2020,
-      "summary": "Star Wars: Commander 的粉丝重建版本，提供 Android APK 与网页客户端，恢复基地建设与战斗。",
+      "summary": "《星球大战：指挥官》（Star Wars: Commander）的粉丝重建版本，提供 Android APK 与网页客户端，恢复基地建设与战斗。",
       "links": [
         {
           "label": "Commander Reborn 页面",
@@ -1138,7 +1138,7 @@
       "code_license": "未公开",
       "release_year": 2003,
       "shutdown_year": 2011,
-      "summary": "Star Wars Galaxies 的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。",
+      "summary": "《星球大战：星系》（Star Wars Galaxies）的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。",
       "links": [
         {
           "label": "开始游玩 / 下载",
@@ -1167,7 +1167,7 @@
       "code_license": "闭源（基于 AGPL-3.0 Core3）",
       "release_year": 2003,
       "shutdown_year": 2011,
-      "summary": "SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。",
+      "summary": "《星球大战：星系》SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。",
       "links": [
         {
           "label": "项目官网",
@@ -1229,7 +1229,7 @@
       "code_license": "未公开",
       "release_year": 2004,
       "shutdown_year": 2010,
-      "summary": "长期运行的 Phantasy Star Online: Blue Burst 私服，免费，提供原版体验与少量便利性调整。",
+      "summary": "《梦幻之星Online：蓝色脉冲》（Phantasy Star Online: Blue Burst）的长期私服，免费，提供原版体验与少量便利性调整。",
       "links": [
         {
           "label": "官网",
@@ -1258,7 +1258,7 @@
       "code_license": "未公开",
       "release_year": 2009,
       "shutdown_year": 2015,
-      "summary": "恢复 EA 于 2015 年关闭的 Battlefield Heroes；项目仍在发布内容更新。",
+      "summary": "恢复 EA 于 2015 年关闭的《战地英雄》（Battlefield Heroes）；项目仍在发布内容更新。",
       "links": [
         {
           "label": "官网",
@@ -1287,7 +1287,7 @@
       "code_license": "部分工具/启动器开源（以 GitHub 为准）",
       "release_year": 2010,
       "shutdown_year": 2015,
-      "summary": "Need for Speed: World 的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。",
+      "summary": "《极品飞车：世界》（Need for Speed: World）的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。",
       "links": [
         {
           "label": "官网",
@@ -1349,7 +1349,7 @@
       "code_license": "MIT",
       "release_year": 2005,
       "shutdown_year": 2009,
-      "summary": "The Matrix Online 的 C# 服务器模拟器，基于零售客户端的数据包捕获与逆向分析重建；仓库在 2026 年仍有更新，另有现代化分支。",
+      "summary": "《黑客帝国Online》（The Matrix Online）的 C# 服务器模拟器，基于零售客户端的数据包捕获与逆向分析重建；仓库在 2026 年仍有更新，另有现代化分支。",
       "links": [
         {
           "label": "Hardline Dreams 源码",
@@ -1378,7 +1378,7 @@
       "code_license": "AGPL-3.0",
       "release_year": 1999,
       "shutdown_year": 2017,
-      "summary": "Asheron's Call 的开源服务器模拟器，已持续维护多年；需要自备客户端并自己搭建。",
+      "summary": "《阿瑟龙的召唤》（Asheron's Call）的开源服务器模拟器，已持续维护多年；需要自备客户端并自己搭建。",
       "links": [
         {
           "label": "GitHub",
@@ -1555,7 +1555,7 @@
       "code_license": null,
       "release_year": 2004,
       "shutdown_year": 2014,
-      "summary": "独立团队做的 Orkut 风格社区，界面和熟人/社区玩法仿旧版。",
+      "summary": "独立团队做的 Google Orkut 风格社区，界面和熟人/社区玩法仿旧版。",
       "links": [
         {
           "label": "Angiru",
@@ -1578,7 +1578,7 @@
       "code_license": "未声明",
       "release_year": 2005,
       "shutdown_year": 2013,
-      "summary": "把 iGoogle 的标签页、RSS、天气、新闻和主题重新实现；需要本地打开或自己部署。",
+      "summary": "把 Google 的 iGoogle 首页重新实现：标签页、RSS、天气、新闻和主题；需要本地打开或自己部署。",
       "links": [
         {
           "label": "GitHub",
@@ -1739,7 +1739,7 @@
       "code_license": "闭源",
       "release_year": 2007,
       "shutdown_year": 2015,
-      "summary": "把 Windows 7 的桌面 Gadget 平台和一批小工具装回 Windows 10/11。",
+      "summary": "把 Windows 7 的桌面 Gadget 平台和时钟、日历、CPU 监控等小工具装回 Windows 10/11。",
       "links": [
         {
           "label": "GadgetPack",
@@ -1762,7 +1762,7 @@
       "code_license": "MIT / Apache-2.0",
       "release_year": 1996,
       "shutdown_year": 2020,
-      "summary": "在现代浏览器和桌面系统上运行旧 Flash 内容的开源模拟器。",
+      "summary": "在现代浏览器里运行旧 Flash 内容；早年 4399 上的 Flash 小游戏和动画可以先用它试。",
       "links": [
         {
           "label": "Ruffle",
@@ -1854,7 +1854,7 @@
       "code_license": "GPL-3.0",
       "release_year": 2002,
       "shutdown_year": 2016,
-      "summary": "用 Python/Qt 重写的 Picasa 3.9，支持相册、编辑和 .picasa.ini。",
+      "summary": "用 Python/Qt 重写的 Picasa 3.9，支持相册、基础编辑和 .picasa.ini；老照片管理还在。",
       "links": [
         {
           "label": "GitHub",
