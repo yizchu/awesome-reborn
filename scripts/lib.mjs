@@ -189,15 +189,15 @@ ${onlineTable(onlineEntries, "名称")}
 
 ${githubTable(github)}
 
-## 停运重建
+## 停运复活
 
 ${shutdownTable(shutdown)}
 
-## 网站
+## 网站重建
 
 ${serviceTable(websites)}
 
-## 应用
+## 应用重制
 
 ${serviceTable(apps)}`;
 }

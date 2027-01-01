@@ -9,9 +9,9 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 
 - [线上即玩](#线上即玩)
 - [GitHub 项目](#github-项目)
-- [停运重建](#停运重建)
-- [网站](#网站)
-- [应用](#应用)
+- [停运复活](#停运复活)
+- [网站重建](#网站重建)
+- [应用重制](#应用重制)
 - [Contributing](#contributing)
 
 <!-- LIST:START -->
@@ -47,7 +47,7 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Command & Conquer: Red Alert** | [OpenRA](https://github.com/OpenRA/OpenRA) | 引擎重制 | 在线 | Windows / macOS / Linux / BSD | 仅代码开源 | 2027-01-01 |
 | **Transport Tycoon Deluxe** | [OpenTTD](https://github.com/OpenTTD/OpenTTD) | 引擎重制 | 在线 | Windows / macOS / Linux | 仅代码开源 | 2027-01-01 |
 
-## 停运重建
+## 停运复活
 
 | 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **QQ音速** | [R2Beat：音速觉醒](https://store.steampowered.com/app/1630280/R2Beat/) | 在线 | Steam / PC | 官方运营 | 2027-01-01 |
 | **泡泡战士** | [BubbleFighter CN0280 Server](https://github.com/K1roSama/BubbleFighter_CN0280_Server) | 可自建 | 自建服务器 | 仅代码开源 | 2027-01-01 |
 
-## 网站
+## 网站重建
 
 | 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **The Palace** | [Avatar Palace](https://avatarpalace.net/) | 在线 | 桌面客户端 | 社区项目 | 2027-01-01 |
 | **Friendster** | [Friendster](https://friendster.com/) | 在线 | 网页 / iOS / Android | 待核实 | 2027-01-01 |
 
-## 应用
+## 应用重制
 
 | 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
