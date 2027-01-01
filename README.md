@@ -2,7 +2,7 @@
 
 > 能玩的旧游戏和停服游戏重新跑起来的地方。
 
-**来源标签**：明确授权、官方运营、开放素材、官方免费、共享软件、仅代码开源、社区项目、档案 / 第三方、待核实。标签说明见 [docs/criteria.md](docs/criteria.md)。
+**来源标签**：明确授权、官方运营、开放素材、官方免费、共享软件、仅代码开源、社区项目、档案 / 第三方、待核实。更多说明见 [docs/criteria.md](docs/criteria.md)。
 
 ## Contents
 
@@ -11,7 +11,6 @@
   - [单款游戏](#单款游戏)
 - [GitHub 项目](#github-项目)
 - [停服重建](#停服重建)
-- [Notes](#notes)
 - [Contributing](#contributing)
 
 <!-- LIST:START -->
@@ -94,18 +93,12 @@
 | **泡泡战士** | [BubbleFighter CN0280 Server](https://github.com/K1roSama/BubbleFighter_CN0280_Server) | 可自建 | 自建服务器 | 仅代码开源 | 2027-01-01 |
 <!-- LIST:END -->
 
-## Notes
-
-- 这里只存文字和链接，不放客户端、ROM、安装包或破解。
-- 很多社区项目没有官方授权。标签只说明来源，不替你判断合不合法。
-- README 只列入口和基本信息。客户端要求、风险、说明和更多链接在 [线上即玩](games/play-now.md) 和 [停服重建](games/revived.md) 的详细页里。
-- GitHub 项目里有些需要自备 ROM 或游戏文件，具体看项目自己的 README。
-- 项目会关、会改名、会被权利人找上门。状态以官网为准。
-- 表格列名固定：用“名称”，不用“游戏”；日期列叫“最后上传”，不叫“核对”；来源只写文字标签，不加彩色圆圈。
-- “获取”写的是进入方式：浏览器、官方启动器、自建服务器、手机客户端等。
-
 ## Contributing
 
-欢迎提 PR。所有内容都在 [data/entries.json](data/entries.json)，改完跑 `npm run check`，README 里的表格会自动生成。
+欢迎提 PR，也欢迎直接开 Issue。推荐游戏、报告失效链接、纠正年份或来源都可以；知道多少写多少，不确定就标“待核实”，不用等准备得很完美。
 
-别发客户端、ROM、安装包、补丁、破解，或者没来源的网盘链接。具体规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+所有内容都在 [data/entries.json](data/entries.json)。改完跑 `npm run check`，README 和 `games/` 里的表格会自动生成。第一次提 PR 也不用怕，按 [CONTRIBUTING.md](CONTRIBUTING.md) 的格式来就行。
+
+别发客户端、ROM、安装包、补丁、破解，或者没来源的网盘链接。
+
+谢谢每一个补条目、核链接、修错和提建议的人。这个列表是大家一起攒出来的。
