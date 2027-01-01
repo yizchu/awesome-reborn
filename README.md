@@ -1,8 +1,8 @@
 # Awesome Reborn [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 能玩的旧游戏，和停服游戏重新跑起来的地方。
+> 能玩的旧游戏和停服游戏重新跑起来的地方。
 
-**标记**：🟢 明确授权、官方、开放素材、免费或共享软件；🟡 仅代码开源、粉丝项目；🟠 第三方站点；🔴 待核实。免责声明和标签说明见 [docs/criteria.md](docs/criteria.md)。
+**标记**：🟢 明确授权、官方、开放素材、免费或共享软件；🟡 仅代码开源、社区项目；🟠 第三方站点；🔴 待核实。免责声明和标签说明见 [docs/criteria.md](docs/criteria.md)。
 
 ## Contents
 
@@ -14,7 +14,7 @@
   - [有明确授权](#有明确授权)
   - [开放素材重建](#开放素材重建)
   - [官方重启](#官方重启)
-  - [粉丝项目](#粉丝项目)
+  - [社区项目](#社区项目)
 - [Notes](#notes)
 - [Related](#related)
 - [Contributing](#contributing)
@@ -70,26 +70,26 @@
 - [GrandChase / GrandChase Classic](https://gcc.playpark.com/) - 2015 年停服后由 KOG 重启；Steam 全球版 GrandChase 于 2021-07-28 上线，部分亚洲渠道使用 GrandChase Classic 名称。（🟢 官方运营）
 - [Gigantic: Rampage Edition](https://www.gogigantic.com/) - 原 5v5 英雄射击 MMO 于 2018 年停服，2024 年以买断制 Rampage Edition 回归，支持跨平台联机。（🟢 官方运营）
 
-### 粉丝项目
+### 社区项目
 
-- [Toontown Rewritten](https://www.toontownrewritten.com/) - 迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。（🟡 粉丝项目）
-- [Toontown: Corporate Clash](https://corporateclash.net/) - 另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。（🟡 粉丝项目）
-- [Club Penguin Journey](https://cpjourney.net/) - 目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。（🟡 粉丝项目）
-- [The Legend of Pirates Online](https://tlopo.com/) - Pirates of the Caribbean Online 的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。（🟡 粉丝项目）
+- [Toontown Rewritten](https://www.toontownrewritten.com/) - 迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。（🟡 社区项目）
+- [Toontown: Corporate Clash](https://corporateclash.net/) - 另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。（🟡 社区项目）
+- [Club Penguin Journey](https://cpjourney.net/) - 目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。（🟡 社区项目）
+- [The Legend of Pirates Online](https://tlopo.com/) - Pirates of the Caribbean Online 的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。（🟡 社区项目）
 - [Darkflame Universe](https://www.darkflameuniverse.org/) - LEGO Universe 的服务器模拟器，已开源；玩家需要 LEGO Universe 1.10.64 客户端并自行搭建服务器。（🟡 仅代码开源）
 - [FreeSO Archive](https://freeso.org/freeso-archive/) - The Sims Online / FreeSO 的最终归档版：可单机探索 Sunrise Crater 的 14,000 多个地块，也可一键自建服务器与朋友联机。官方 FreeSO 服务器不会回归。（🟡 仅代码开源）
-- [Return of Reckoning](https://returnofreckoning.com/) - Warhammer Online 的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。（🟡 粉丝项目）
+- [Return of Reckoning](https://returnofreckoning.com/) - Warhammer Online 的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。（🟡 社区项目）
 - [Bezgelor](https://bezgelor.com/) - WildStar 的开源社区服务器，2026 年 11 月发布 1.0；需要自备约 30 GB 的 WildStar 客户端。（🟡 仅代码开源）
 - [MHServerEmu](https://github.com/Crypto137/MHServerEmu) - Marvel Heroes 的服务器模拟器，反向工程实现，面向研究与自建服务器；支持多个客户端版本。（🟡 仅代码开源）
 - [Oxide](https://github.com/soir20/oxide) - 兼容 2014 年版 Clone Wars Adventures 客户端的开源服务器（Rust），用于研究与自建。（🟡 仅代码开源）
-- [Force Arena Reborn](https://forcearena.net/) - Star Wars: Force Arena 关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。（🟡 粉丝项目）
+- [Force Arena Reborn](https://forcearena.net/) - Star Wars: Force Arena 关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。（🟡 社区项目）
 - [Commander Reborn](https://swcreborn.online/?game=commander) - Star Wars: Commander 的粉丝重建版本，提供 Android APK 与网页客户端，恢复基地建设与战斗。（🔴 待核实）
-- [SWG Legends](https://swglegends.com/play) - Star Wars Galaxies 的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。（🟡 粉丝项目）
-- [Star Wars Galaxies: New Foundations](https://www.swgnfs.com/) - SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。（🟡 粉丝项目）
+- [SWG Legends](https://swglegends.com/play) - Star Wars Galaxies 的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。（🟡 社区项目）
+- [Star Wars Galaxies: New Foundations](https://www.swgnfs.com/) - SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。（🟡 社区项目）
 - [OpenRSC](https://rsc.vet/) - 通过开源协作与黑盒逆向工程重建的 RuneScape Classic 服务器/客户端框架，提供公开服务器与自建选项。（🟡 仅代码开源）
-- [Ephinea](https://ephinea.pioneer2.net/) - 长期运行的 Phantasy Star Online: Blue Burst 私服，免费，提供原版体验与少量便利性调整。（🟡 粉丝项目）
-- [Rising Hub](https://risinghub.net/) - 恢复 EA 于 2015 年关闭的 Battlefield Heroes；项目仍在发布内容更新。（🟡 粉丝项目）
-- [Soapbox Race World](https://soapboxrace.world/) - Need for Speed: World 的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。（🟡 粉丝项目）
+- [Ephinea](https://ephinea.pioneer2.net/) - 长期运行的 Phantasy Star Online: Blue Burst 私服，免费，提供原版体验与少量便利性调整。（🟡 社区项目）
+- [Rising Hub](https://risinghub.net/) - 恢复 EA 于 2015 年关闭的 Battlefield Heroes；项目仍在发布内容更新。（🟡 社区项目）
+- [Soapbox Race World](https://soapboxrace.world/) - Need for Speed: World 的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。（🟡 社区项目）
 - [OpenFusion](https://openfusion.dev/) - FusionFall 的反向工程服务器与启动器；启动器默认连接两个公共服务器，也可自建。（🟡 仅代码开源）
 - [Hardline Dreams / mxo-hd](https://github.com/hdneo/mxo-hd) - The Matrix Online 的 C# 服务器模拟器，基于零售客户端的数据包捕获与逆向分析重建；仓库在 2026 年仍有更新，另有现代化分支。（🟡 仅代码开源）
 <!-- LIST:END -->
@@ -97,7 +97,7 @@
 ## Notes
 
 - 这里只存文字和链接，不放客户端、ROM、安装包或破解。
-- 很多粉丝项目没有官方授权。标签只说明来源，不替你判断合不合法。
+- 很多社区项目没有官方授权。标签只说明来源，不替你判断合不合法。
 - README 只给入口和一句说明。客户端要求、风险、更多链接在 [线上即玩](games/play-now.md) 和 [停服重建](games/revived.md) 的详细页里。
 - 项目会关、会改名、会被权利人找上门。状态以官网为准。
 
