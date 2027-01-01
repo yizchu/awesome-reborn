@@ -1,77 +1,76 @@
 # Contributing
 
-谢谢帮忙。这个清单的表格是**生成的**：README 里 `<!-- LIST:START -->` 到 `<!-- LIST:END -->` 之间，以及 `games/play-now.md`、`games/revived.md`。别手改这些地方；要改内容就改 [data/entries.json](data/entries.json)，然后跑一下脚本。
+Thanks for helping! This list is **generated**. The list section in `README.md` (between `<!-- LIST:START -->` and `<!-- LIST:END -->`) and the tables in `games/play-now.md` and `games/revived.md` are rebuilt from [data/entries.json](data/entries.json). Don't edit those generated parts by hand; change the data and run the scripts.
 
-## 加一个项目
+## Add a project
 
-开 PR，在 `data/entries.json` 的 `entries` 数组里加一条。不熟 JSON 的话，直接开 Issue 写项目名和链接也行，维护者可以补。
+Open a PR that adds an entry to the `entries` array in `data/entries.json`. If you don't want to touch JSON, open an issue with the project name and link instead; a maintainer can add it.
 
 ```json
 {
   "id": "owner-repo",
   "section": "github",
   "category": "browser",
-  "name": "项目名",
-  "game": "原游戏名",
+  "name": "Project Name",
+  "game": "Game Name",
   "original_name": "Original Game",
   "status": "live",
-  "access": "浏览器",
+  "access": "browser",
   "client": "own-client",
   "rights": "open-code",
-  "rights_note": "代码和素材的权利状态，一句写清楚。",
+  "rights_note": "Code is MIT; the original game data is not included.",
   "code_license": "MIT",
   "release_year": 1998,
-  "summary": "一句话说明这个项目是什么。",
+  "summary": "One line about what this project is.",
   "links": [
     { "label": "GitHub", "url": "https://github.com/owner/repo" }
   ],
-  "caution": "使用前要注意什么。",
+  "caution": "What to know before playing.",
   "reviewed": "2027-01-01"
 }
 ```
 
-- `id` 不要和现有条目重复。
-- `section` 用 `online`、`github` 或 `shutdown`。
-- `online` 用 `kind`（`platform` / `game`）。
-- `github` 用 `category`（`browser` / `engine-remake`），主链接必须是 `github.com` 上的项目页。
-- `shutdown` 用 `category`（`licensed` / `open` / `official` / `community`），还要 `shutdown_year`。
-- `status`、`rights`、`client` 的值见现有条目和 [docs/criteria.md](docs/criteria.md)。
-- `reviewed` 写成最后上传或复核的日期。
+- `id` must be unique.
+- `section` is `online`, `github` or `shutdown`.
+- `online` entries use `kind`: `platform` or `game`.
+- `github` entries use `category`: `browser` or `engine-remake`. The primary link must be the project page on `github.com`.
+- `shutdown` entries use `category`: `licensed`, `open`, `official` or `community`, and also need `shutdown_year`.
+- Allowed values for `status`, `rights` and `client` are in the existing entries and in [docs/criteria.md](docs/criteria.md).
+- `reviewed` is the date shown in the last-upload column.
 
-## 收什么
+## What qualifies
 
-- 线上能玩的：游戏站、老游戏档案站，或者单款旧游戏的浏览器移植、源码移植、引擎重制。
-- 停服后真的重新跑起来的：官方重启、授权重启、社区服务器或单机复刻。**原来一直在运营的游戏不算复活。**
-- 至少有一个公开能打开的官网、项目页或代码仓库。
-- 没有官方授权也可以收，但 `rights` 要如实写；没找到就写 `unclear` 或“未发现授权声明”。
+- **Online:** game sites or old-game archives, or browser/source ports and engine remakes of individual old games. A single game that is simply still running in its original form does not qualify here.
+- **Shutdown revivals:** official or authorized relaunches, community servers, and single-player reimplementations of games that actually shut down. If it never shut down, it is not a revival.
+- **GitHub projects:** browser ports and engine remakes, with a primary link to a `github.com` project page.
+- There must be at least one public, working page or repository. Official authorization is not required for community projects, but the rights status must be stated honestly.
 
-## 不收什么
+## What is never accepted
 
-- 纯 MOD、ROM 修改版、跟原游戏无关的同人新作。
-- 单独的工具项目。
-- 客户端、ROM、ISO、BIOS、安装包、补丁、破解、序列号；指向这些文件的直链，或者网盘整合包。
-- 没证据就写“已授权”。
-- 重复条目。
-- 把还在运营的游戏写成“停服复活”。
+- Mods, ROM hacks, unrelated fan games, or general-purpose tools.
+- Clients, ROMs, ISOs, BIOS/firmware, installers, patches, cracks or serial numbers; direct links to those files or cloud-drive bundles.
+- "Licensed" claims without a source. If you can't find one, use `unclear` or say so in `rights_note`.
+- Duplicate entries.
+- Still-running games presented as shutdown revivals.
 
-## 改已有条目
+## Fix an entry
 
-在 `data/entries.json` 找到对应 `id` 改字段，把 `reviewed` 改成这次日期。链接失效、项目改名、停止下载、改成归档站，都可以直接更新；拿不准就开 Issue。
+Find the entry's `id` in `data/entries.json`, update the fields, and set `reviewed` to the date of the change. Broken links, renamed projects, moved sites, stopped downloads and reclassified archives can all be updated directly. If you're not sure, open an issue.
 
-## 本地跑一遍
+## Run it locally
 
-需要 Node.js 20+，不用装依赖。
+Node.js 20+ is required; there are no dependencies to install.
 
 ```bash
-npm run build   # 生成 README 列表和 games/ 页面
-npm run check   # 校验数据、本地链接和生成文件是否同步
-npm run links   # 检查外部链接，写 reports/link-check.md
+npm run build   # regenerate the README list and games pages
+npm run check   # validate data, local links and generated files
+npm run links   # check external links and write reports/link-check.md
 ```
 
-## 权利人
+## Rights holders
 
-如果你希望删除某个条目，开 Issue 说明是哪一个，我们会处理。
+If you want an entry removed, open an issue and we'll take it down.
 
 ---
 
-PR 标题写短一点，比如 `Add: Homepage`、`Update: Example status`。不用写得很正式，剩下的我们来整理。谢谢帮忙。
+Keep PR titles short, for example `Add: Homepage` or `Update: Example status`. No need to make it perfect; the review and cleanup are on us. Thanks for helping.
