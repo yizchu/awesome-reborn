@@ -107,7 +107,6 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Eudora** | [Eudora 7.2](https://github.com/HansWurst81675/Eudora7.2) | 在线 | Windows | 社区项目 | 2027-01-01 |
 | **Picasa** | [PicasaPy](https://github.com/sanchomuzax/PicasaPy) | 测试中 | Linux | 仅代码开源 | 2027-01-01 |
 | **QQ宠物** | [QQ宠物（手机QQ）](https://im.qq.com/) | 在线 | 手机 QQ 内 | 官方运营 | 2027-01-01 |
-| **微视** | [微视](https://weishi.qq.com/) | 在线 | iOS / Android | 官方运营 | 2027-01-01 |
 <!-- LIST:END -->
 
 ## Contributing

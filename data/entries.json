@@ -1955,29 +1955,6 @@
       ],
       "caution": "入口是手机 QQ 搜索“QQ宠物”；不是原 PC 版，老宠物数据没有。",
       "reviewed": "2027-01-01"
-    },
-    {
-      "id": "weishi",
-      "section": "app",
-      "name": "微视",
-      "original_name": "微视",
-      "status": "live",
-      "access": "iOS / Android",
-      "client": "project-download",
-      "rights": "official",
-      "rights_note": "腾讯官方；2017 年停运后于 2018 年重启。",
-      "code_license": null,
-      "release_year": 2013,
-      "shutdown_year": 2017,
-      "summary": "腾讯短视频 App 微视在 2017 年停运后重启，现在还在运营。",
-      "links": [
-        {
-          "label": "微视",
-          "url": "https://weishi.qq.com/"
-        }
-      ],
-      "caution": "重启版和 2013 版的内容、产品形态不同。",
-      "reviewed": "2027-01-01"
     }
   ]
 }
