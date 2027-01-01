@@ -122,10 +122,6 @@ export function gameCell(e) {
   return `**${esc(e.game)}**${original}<br><sub>${yearRange(e)}</sub>`;
 }
 
-export function accessCell(e) {
-  return `${esc(e.access)}<br><sub>${esc(CLIENTS[e.client] ?? e.client)}</sub>`;
-}
-
 function sourceTag(e) {
   const tag = RIGHTS[e.rights] ?? RIGHTS.unclear;
   return tag.label;
@@ -148,9 +144,9 @@ function onlineNameCell(e) {
 
 function onlineTable(entries, firstHeader) {
   const rows = entries.map((e) => {
-    return `| ${onlineNameCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
+    return `| ${onlineNameCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.summary)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| ${firstHeader} | 状态 | 获取 | 来源 | 最后上传 |
+  return `| ${firstHeader} | 状态 | 简介 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
@@ -158,9 +154,9 @@ ${rows.join("\n")}`;
 function shutdownTable(entries) {
   const rows = entries.map((e) => {
     const link = firstLink(e);
-    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
+    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.summary)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
+  return `| 名称 | 项目 | 状态 | 简介 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
@@ -168,9 +164,9 @@ ${rows.join("\n")}`;
 function serviceTable(entries) {
   const rows = entries.map((e) => {
     const link = firstLink(e);
-    return `| **${esc(e.original_name)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
+    return `| **${esc(e.original_name)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.summary)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
+  return `| 名称 | 项目 | 状态 | 简介 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
@@ -266,7 +262,7 @@ export function revivedMd(data) {
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
   const rows = shutdown.map(
     (e) =>
-      `| ${gameCell(e)} | ${projectCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${accessCell(e)} | ${rightsMd(e)} | ${linksMd(e.links)} |`
+      `| ${gameCell(e)} | ${projectCell(e)} | ${esc(STATUS[e.status] ?? e.status)} | ${rightsMd(e)} | ${linksMd(e.links)} |`
   );
 
   return `# 停服游戏：还能去哪玩
@@ -293,8 +289,8 @@ export function revivedMd(data) {
 
 ## 项目列表
 
-| 名称 | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
-| --- | --- | --- | --- | --- | --- |
+| 名称 | 项目与说明 | 状态 | 权利 / 代码 | 入口 |
+| --- | --- | --- | --- | --- |
 ${rows.join("\n")}
 
 ## 下载前，注意这几件事
