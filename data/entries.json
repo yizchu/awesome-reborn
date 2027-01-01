@@ -345,29 +345,6 @@
       "reviewed": "2027-01-01"
     },
     {
-      "id": "mole-mole",
-      "section": "online",
-      "kind": "game",
-      "name": "摩尔庄园（页游）",
-      "original_name": "摩尔庄园",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "official",
-      "rights_note": "淘米官方页游；部分旧玩法和小游戏仍在运营，官网是当前入口。",
-      "code_license": null,
-      "release_year": 2008,
-      "summary": "淘米的经典网页社区，社区和部分经典多人小游戏还在；适合老玩家回去看看。",
-      "links": [
-        {
-          "label": "官网",
-          "url": "http://mole.61.com/"
-        }
-      ],
-      "caution": "有些旧玩法需要账号或已经下线；别用第三方“夜间版”“破解版”。",
-      "reviewed": "2027-01-01"
-    },
-    {
       "id": "sdlpal",
       "section": "github",
       "category": "engine-remake",
@@ -1438,6 +1415,131 @@
         }
       ],
       "caution": "目前仍在开发阶段，不是开箱即玩的服务器；需要 Tabula Rasa 客户端。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "stone-age-reborn",
+      "section": "shutdown",
+      "category": "official",
+      "name": "《石器时代》复刻版",
+      "game": "石器时代",
+      "original_name": "Stone Age",
+      "status": "live",
+      "access": "PC / 手机",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "Netmarble 正版授权，创天互娱联合银河聚阵运营的复刻新作；2026-12-04 开启不删档公测。",
+      "code_license": null,
+      "release_year": 2001,
+      "shutdown_year": 2016,
+      "summary": "Netmarble 正版授权的《石器时代》复刻版，2026 年 12 月重新开服；抓宠、家族和回合制战斗都还在。",
+      "links": [
+        {
+          "label": "官网",
+          "url": "https://sqsd.8yx.com/"
+        }
+      ],
+      "caution": "免费下载但含付费内容；账号和服务器状态以官网为准。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "tales-runner-reborn",
+      "section": "shutdown",
+      "category": "official",
+      "name": "超级跑跑（创天互娱）",
+      "game": "超级跑跑",
+      "original_name": "TalesRunner",
+      "status": "live",
+      "access": "PC 客户端",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "创天互娱获得 Rhaon Entertainment 授权后重新代理，国服于 2023-06-27 重启公测。",
+      "code_license": null,
+      "release_year": 2007,
+      "shutdown_year": 2017,
+      "summary": "韩国 Rhaon 授权、创天互娱代理的竞速网游；2017 年停服，2023 年重新开服，支持多人接力与生存模式。",
+      "links": [
+        {
+          "label": "官网",
+          "url": "http://tr.8yx.com/"
+        }
+      ],
+      "caution": "国服由创天互娱独立运营，账号与原始客户端不互通；下载走官网。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "thousand-years-return",
+      "section": "shutdown",
+      "category": "official",
+      "name": "千年：归来",
+      "game": "千年",
+      "original_name": "1000 Years",
+      "status": "live",
+      "access": "iOS / Android",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "Actoz Soft 正版授权，广州鹿麟科技开发的《千年》重制手游。",
+      "code_license": null,
+      "release_year": 2001,
+      "shutdown_year": 2006,
+      "summary": "Actoz 正版授权的《千年》重制手游，原版国服 2006 年停服；新版已上架移动商店。",
+      "links": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.lulingame.qnss.gp&hl=zh"
+        }
+      ],
+      "caution": "这是手游重制版，不是原端游；地区和付费方式看应用商店。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "qq-r2beat",
+      "section": "shutdown",
+      "category": "official",
+      "name": "R2Beat：音速觉醒",
+      "game": "QQ音速",
+      "original_name": "R2Beat",
+      "status": "live",
+      "access": "Steam / PC",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "由 VALOFE 推出的《QQ音速》官方传承版本，原腾讯国服已于 2019-12-31 停运。",
+      "code_license": null,
+      "release_year": 2006,
+      "shutdown_year": 2019,
+      "summary": "《QQ音速》停服后的官方重制版，保留音乐竞速玩法，2022 年上架 Steam。",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/1630280/R2Beat/"
+        }
+      ],
+      "caution": "不是原来的腾讯客户端；国服/国际服渠道和账号不同，以官方渠道为准。",
+      "reviewed": "2027-01-01"
+    },
+    {
+      "id": "bubble-fighter-server",
+      "section": "shutdown",
+      "category": "community",
+      "name": "BubbleFighter CN0280 Server",
+      "game": "泡泡战士",
+      "original_name": "Bubble Fighter",
+      "status": "self-host",
+      "access": "自建服务器",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "服务端代码以 MIT 开源；泡泡战士客户端与素材归腾讯/Neowiz 等权利人，项目不提供客户端。",
+      "code_license": "MIT",
+      "release_year": 2011,
+      "shutdown_year": 2019,
+      "summary": "面向国服 BubbleFighter 0.2.80.1 客户端的 Windows 服务端实现，用来研究或自建怀旧服。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/K1roSama/BubbleFighter_CN0280_Server"
+        }
+      ],
+      "caution": "需要自备旧客户端和 MySQL，配置门槛高；不是腾讯官方服务器。",
       "reviewed": "2027-01-01"
     }
   ]

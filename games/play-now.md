@@ -33,7 +33,6 @@
 | --- | --- | --- | --- | --- |
 | **Prince of Persia (PrinceJS)**<br><sub>Prince of Persia</sub> | 1990 | 用 HTML5/JavaScript 重写的初代《波斯王子》（MS-DOS 版），支持键盘、触屏与手柄。<br>⚠️ 代码开源不等于游戏素材可用；适合学习与自用，公开分发前需确认素材授权。 | **🟡 仅代码开源**<br>PrinceJS 代码为 Unlicense；游戏图像与关卡数据来自 MS-DOS 版，版权仍归 Ubisoft 等权利人。Jordan Mechner 公开代码时明确表示不构成 Prince of Persia 权利授予。<br><sub>代码：Unlicense（仅代码）</sub> | [在线游玩](https://princejs.com/) · [源码与说明](https://github.com/oklemenz/PrinceJS) |
 | **红色警戒2：Chrono Divide**<br><sub>Command & Conquer: Red Alert 2</sub> | 2000 | 把《红色警戒2》重做成网页版，支持多人对战；需要自备原版游戏文件。<br>⚠️ 非 EA 官方；国内联机延迟可能高；需要自己准备游戏文件。 | **🟡 社区项目**<br>Chrono Divide 是非营利粉丝项目，和 EA 无关、未获授权；需要自备原版 Red Alert 2 游戏文件。<br><sub>代码：未公开</sub> | [直接玩](https://game.chronodivide.com/) · [项目主页](https://chronodivide.com/) |
-| **摩尔庄园（页游）**<br><sub>摩尔庄园</sub> | 2008 | 淘米的经典网页社区，社区和部分经典多人小游戏还在；适合老玩家回去看看。<br>⚠️ 有些旧玩法需要账号或已经下线；别用第三方“夜间版”“破解版”。 | **🟢 官方运营**<br>淘米官方页游；部分旧玩法和小游戏仍在运营，官网是当前入口。 | [官网](http://mole.61.com/) |
 
 ## 几句实在话
 

@@ -40,7 +40,6 @@
 | --- | --- | --- | --- | --- |
 | [Prince of Persia (PrinceJS)](https://princejs.com/) | 在线 | 浏览器 | 🟡 仅代码开源 | 2027-01-01 |
 | [红色警戒2：Chrono Divide](https://game.chronodivide.com/) | 测试中 | 浏览器 | 🟡 社区项目 | 2027-01-01 |
-| [摩尔庄园（页游）](http://mole.61.com/) | 在线 | 浏览器 | 🟢 官方运营 | 2027-01-01 |
 
 ## GitHub 项目
 
@@ -88,6 +87,11 @@
 | **The Matrix Online** | [Hardline Dreams / mxo-hd](https://github.com/hdneo/mxo-hd) | 可自建 | 自建服务器 | 🟡 仅代码开源 | 2027-01-01 |
 | **Asheron's Call** | [ACE (ACEmulator)](https://github.com/ACEmulator/ACE) | 在线 | 自建服务器 | 🟡 仅代码开源 | 2027-01-01 |
 | **Tabula Rasa** | [Rasa.NET (Infinite Rasa)](https://github.com/InfiniteRasa/Rasa.NET) | Alpha | 自建服务器 | 🟡 仅代码开源 | 2027-01-01 |
+| **石器时代** | [《石器时代》复刻版](https://sqsd.8yx.com/) | 在线 | PC / 手机 | 🟢 官方运营 | 2027-01-01 |
+| **超级跑跑** | [超级跑跑（创天互娱）](http://tr.8yx.com/) | 在线 | PC 客户端 | 🟢 官方运营 | 2027-01-01 |
+| **千年** | [千年：归来](https://play.google.com/store/apps/details?id=com.lulingame.qnss.gp&hl=zh) | 在线 | iOS / Android | 🟢 官方运营 | 2027-01-01 |
+| **QQ音速** | [R2Beat：音速觉醒](https://store.steampowered.com/app/1630280/R2Beat/) | 在线 | Steam / PC | 🟢 官方运营 | 2027-01-01 |
+| **泡泡战士** | [BubbleFighter CN0280 Server](https://github.com/K1roSama/BubbleFighter_CN0280_Server) | 可自建 | 自建服务器 | 🟡 仅代码开源 | 2027-01-01 |
 <!-- LIST:END -->
 
 ## Notes
