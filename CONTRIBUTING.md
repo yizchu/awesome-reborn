@@ -102,7 +102,7 @@ npm run build
 - `status`：`live` / `beta` / `alpha` / `preserved` / `self-host`；
 - `rights`：标签的意思见 [docs/criteria.md](docs/criteria.md)；
 - `client`：`none` / `launcher` / `own-client` / `project-download`；
-- `reviewed`：这次核对的日期。
+- `reviewed`：最后上传（复核）的日期。
 
 GitHub 项目的主链接必须是 `github.com` 上的项目页；README 表格里的“类型”会按 `category` 显示成“浏览器移植”或“引擎重制”。
 

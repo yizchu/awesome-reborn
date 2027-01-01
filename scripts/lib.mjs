@@ -4,15 +4,15 @@ import path from "node:path";
 export const ROOT = process.cwd();
 
 export const RIGHTS = {
-  licensed: { icon: "🟢", label: "明确授权" },
-  official: { icon: "🟢", label: "官方运营" },
-  "open-assets": { icon: "🟢", label: "开放素材" },
-  "open-code": { icon: "🟡", label: "仅代码开源" },
-  freeware: { icon: "🟢", label: "官方免费" },
-  shareware: { icon: "🟢", label: "共享软件" },
-  fan: { icon: "🟡", label: "社区项目" },
-  archive: { icon: "🟠", label: "档案 / 第三方" },
-  unclear: { icon: "🔴", label: "待核实" }
+  licensed: { label: "明确授权" },
+  official: { label: "官方运营" },
+  "open-assets": { label: "开放素材" },
+  "open-code": { label: "仅代码开源" },
+  freeware: { label: "官方免费" },
+  shareware: { label: "共享软件" },
+  fan: { label: "社区项目" },
+  archive: { label: "档案 / 第三方" },
+  unclear: { label: "待核实" }
 };
 
 export const STATUS = {
@@ -81,7 +81,7 @@ export function firstLink(e) {
 
 export function rightsMd(e) {
   const meta = RIGHTS[e.rights] ?? RIGHTS.unclear;
-  const lines = [`**${meta.icon} ${meta.label}**`];
+  const lines = [`**${meta.label}**`];
   if (e.rights_note) lines.push(esc(e.rights_note));
   if (e.code_license) lines.push(`<sub>代码：${esc(e.code_license)}</sub>`);
   return lines.join("<br>");
@@ -124,7 +124,7 @@ export function accessCell(e) {
 
 function sourceTag(e) {
   const tag = RIGHTS[e.rights] ?? RIGHTS.unclear;
-  return `${tag.icon} ${tag.label}`;
+  return tag.label;
 }
 
 function onlineTable(entries, firstHeader) {
@@ -132,7 +132,7 @@ function onlineTable(entries, firstHeader) {
     const link = firstLink(e);
     return `| [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| ${firstHeader} | 状态 | 获取 | 来源 | 核对 |
+  return `| ${firstHeader} | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
@@ -142,7 +142,7 @@ function shutdownTable(entries) {
     const link = firstLink(e);
     return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| 游戏 | 项目 | 状态 | 获取 | 来源 | 核对 |
+  return `| 名称 | 项目 | 状态 | 获取 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
@@ -152,7 +152,7 @@ function githubTable(entries) {
     const link = firstLink(e);
     return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(GITHUB_TYPES[e.category] ?? e.category)} | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${sourceTag(e)} | ${e.reviewed} |`;
   });
-  return `| 游戏 | 项目 | 类型 | 状态 | 平台 | 来源 | 核对 |
+  return `| 名称 | 项目 | 类型 | 状态 | 平台 | 来源 | 最后上传 |
 | --- | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}`;
 }
@@ -172,7 +172,7 @@ ${onlineTable(platform, "名称")}
 
 ### 单款游戏
 
-${onlineTable(games, "游戏")}
+${onlineTable(games, "名称")}
 
 ## GitHub 项目
 
@@ -217,7 +217,7 @@ ${platformRows.join("\n")}
 
 ## 二、单款游戏
 
-| 游戏 | 年代 | 简介与注意 | 权利 / 来源 | 入口 |
+| 名称 | 年代 | 简介与注意 | 权利 / 来源 | 入口 |
 | --- | --- | --- | --- | --- |
 ${gameRows.join("\n")}
 
@@ -236,7 +236,7 @@ ${gameRows.join("\n")}
 
 ---
 
-最近核对：**${data.updated}**。这里只是指路，不替任何第三方项目做担保。
+最后上传：**${data.updated}**。这里只是指路，不替任何第三方项目做担保。
 `;
 }
 
@@ -271,7 +271,7 @@ export function revivedMd(data) {
 
 ## 项目列表
 
-| 游戏（原停服） | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
+| 名称 | 项目与说明 | 状态 | 获取 | 权利 / 代码 | 入口 |
 | --- | --- | --- | --- | --- | --- |
 ${rows.join("\n")}
 
@@ -291,6 +291,6 @@ ${rows.join("\n")}
 
 ---
 
-最近核对：**${data.updated}**。这里不存任何客户端、ROM、安装包或服务器地址。
+最后上传：**${data.updated}**。这里不存任何客户端、ROM、安装包或服务器地址。
 `;
 }
