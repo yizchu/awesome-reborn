@@ -14,7 +14,7 @@
       "rights": "archive",
       "rights_note": "Internet Archive 的保存型馆藏；每款游戏权利不同，不能把整个馆藏当作自由软件。",
       "code_license": null,
-      "summary": "数千款 MS-DOS 游戏通过 DOSBox 在浏览器里运行，从共享软件到商业作品都有。",
+      "summary": "数千款 MS-DOS 游戏通过 DOSBox 在浏览器里运行，从共享软件到商业作品都有，包括共享版 DOOM、Wolfenstein 3D 和 Commander Keen。",
       "links": [
         {
           "label": "浏览合集",
@@ -62,7 +62,7 @@
       "rights": "freeware",
       "rights_note": "游戏库中的完整游戏以 freeware 发布，同时收录演示版；具体以各游戏页的许可证说明为准。ScummWEB 前端为 0BSD，ScummVM 引擎为 GPL。",
       "code_license": "0BSD（前端）；GPL（ScummVM 引擎）",
-      "summary": "独立的 ScummVM 浏览器前端，内置一个可浏览器运行的小型冒险游戏库（含 freeware 与演示版），也支持导入自己的游戏包。",
+      "summary": "独立的 ScummVM 浏览器前端，内置一个小型冒险游戏库（含 Beneath a Steel Sky、Flight of the Amazon Queen、Lure of the Temptress 等 freeware 和演示版），也支持导入自己的游戏包。",
       "links": [
         {
           "label": "打开 ScummWEB",
@@ -92,18 +92,14 @@
       "rights": "official",
       "rights_note": "站点由 Newgrounds 官方运营；每款游戏的版权仍归其作者，站点上架不等于允许任意转载。",
       "code_license": null,
-      "summary": "老牌 Flash 与 HTML5 游戏社区，保留了大量作者自行上传的经典作品，旧内容可由 Ruffle 运行。",
+      "summary": "老牌 Flash 与 HTML5 游戏社区，保留了大量作者自行上传的经典作品。",
       "links": [
         {
           "label": "游戏区",
           "url": "https://www.newgrounds.com/games"
-        },
-        {
-          "label": "Ruffle 模拟器",
-          "url": "https://ruffle.rs/"
         }
       ],
-      "caution": "自动访问可能触发人机验证；Ruffle 对旧 Flash 游戏的兼容性并不完美。",
+      "caution": "自动访问可能触发人机验证；旧 Flash 内容不一定都能正常跑。",
       "reviewed": "2027-01-01"
     },
     {
@@ -118,14 +114,14 @@
       "rights": "official",
       "rights_note": "门户由 Armor Games 官方运营；游戏由开发者或发行方授权上架。",
       "code_license": null,
-      "summary": "老牌网页游戏门户，仍保留许多 Flash 游戏（页面会标注 Flash），可用 Ruffle 游玩。",
+      "summary": "老牌网页游戏门户，仍保留许多 Flash 游戏（页面会标注 Flash）。",
       "links": [
         {
           "label": "Armor Games",
           "url": "https://armorgames.com/"
         }
       ],
-      "caution": "部分游戏需要登录或显示广告；Flash 游戏在 Ruffle 下可能有兼容性问题。",
+      "caution": "部分游戏需要登录或显示广告；旧 Flash 游戏偶尔会有兼容性问题。",
       "reviewed": "2027-01-01"
     },
     {
@@ -162,7 +158,7 @@
       "rights": "official",
       "rights_note": "站点官方运营；2024 年起接手 Poptropica 的保存与托管，其他游戏权利归各自权利人。",
       "code_license": null,
-      "summary": "老牌益智游戏站，旧 Flash 游戏可通过 Ruffle 运行，并保存了 Poptropica。",
+      "summary": "老牌益智游戏站，保存了 Poptropica 等旧游戏。",
       "links": [
         {
           "label": "Coolmath Games",
@@ -213,12 +209,12 @@
       "summary": "中文心理与益智工具站，游戏区提供 3D Pinball 等点开即玩的怀旧内容。",
       "links": [
         {
-          "label": "3D Pinball 页面",
-          "url": "https://kuakua.app/zh-CN/games/space-cadet-pinball"
-        },
-        {
           "label": "游戏区",
           "url": "https://kuakua.app/zh-CN/games"
+        },
+        {
+          "label": "3D Pinball 页面",
+          "url": "https://kuakua.app/zh-CN/games/space-cadet-pinball"
         }
       ],
       "caution": "第三方托管，游戏数据权利未确认；只作为入口线索，不代表取得复制或再分发许可。",
@@ -269,218 +265,6 @@
       "reviewed": "2027-01-01"
     },
     {
-      "id": "space-cadet-pinball",
-      "section": "online",
-      "kind": "game",
-      "name": "三维弹球：太空军校生",
-      "original_name": "3D Pinball for Windows – Space Cadet",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "archive",
-      "rights_note": "引擎代码是 MIT；原版图像和声音还是 Microsoft 等权利人的，开源仓库里没有游戏数据。Kuakua 的在线版没说授权。",
-      "code_license": "MIT（引擎）",
-      "release_year": 1995,
-      "summary": "Windows 95 自带的弹珠台。有人把引擎逆向出来，做出了能重新编译、也能在浏览器里跑的版本。",
-      "links": [
-        {
-          "label": "Kuakua 在线玩",
-          "url": "https://kuakua.app/zh-CN/games/space-cadet-pinball"
-        },
-        {
-          "label": "开源引擎 k4zmu2a",
-          "url": "https://github.com/k4zmu2a/SpaceCadetPinball"
-        },
-        {
-          "label": "Web 移植（自备数据）",
-          "url": "https://github.com/au12/spacecadet-web"
-        },
-        {
-          "label": "Alula Web 版",
-          "url": "https://alula.github.io/SpaceCadetPinball"
-        }
-      ],
-      "caution": "想合法用，得自己有原版数据，并按 Microsoft 那边的许可来；别把 Kuakua 的托管当成授权。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "poptropica",
-      "section": "online",
-      "kind": "game",
-      "name": "Poptropica",
-      "original_name": "Poptropica",
-      "status": "preserved",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "official",
-      "rights_note": "Coolmath Games 在 2024 年 1 月说接手 Poptropica 的保存和托管；游戏不再加新内容。",
-      "code_license": null,
-      "release_year": 2007,
-      "summary": "Flash 时代的冒险游戏。2024 年原站并入 Coolmath Games，岛还在，能接着玩。",
-      "links": [
-        {
-          "label": "在 Coolmath Games 游玩",
-          "url": "https://www.coolmathgames.com/0-poptropica"
-        },
-        {
-          "label": "2024 迁移公告",
-          "url": "https://www.coolmathgames.com/blog/poptropica-migration"
-        }
-      ],
-      "caution": "旧会员功能可能用不了；Coolmath 可能会拦自动访问。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "beneath-a-steel-sky",
-      "section": "online",
-      "kind": "game",
-      "name": "Beneath a Steel Sky",
-      "original_name": "Beneath a Steel Sky",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "freeware",
-      "rights_note": "Revolution 2003 年把游戏数据当 freeware 放出来；ScummVM 有官方免费下载。",
-      "code_license": null,
-      "release_year": 1994,
-      "summary": "赛博朋克点击冒险。2003 年 Revolution 把它作为免费软件放出来，ScummVM 能下，也能在浏览器里玩。",
-      "links": [
-        {
-          "label": "ScummWEB 在线玩",
-          "url": "https://scummweb.tsilva.eu/beneath-a-steel-sky/play"
-        },
-        {
-          "label": "ScummVM 免费下载",
-          "url": "https://www.scummvm.org/games/"
-        }
-      ],
-      "caution": "ScummWEB 是第三方前端；官方免费文件最好留一份。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "flight-of-the-amazon-queen",
-      "section": "online",
-      "kind": "game",
-      "name": "Flight of the Amazon Queen",
-      "original_name": "Flight of the Amazon Queen",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "freeware",
-      "rights_note": "游戏数据由权利方作为 freeware 发布；ScummVM 提供官方免费下载。",
-      "code_license": null,
-      "release_year": 1995,
-      "summary": "B 级片风格的丛林冒险喜剧。可以在浏览器中通过 ScummWEB 游玩，或下载 freeware 版本配合 ScummVM。",
-      "links": [
-        {
-          "label": "ScummWEB 在线玩",
-          "url": "https://scummweb.tsilva.eu/flight-of-the-amazon-queen/play"
-        },
-        {
-          "label": "ScummVM 免费下载",
-          "url": "https://www.scummvm.org/games/"
-        }
-      ],
-      "caution": "ScummWEB 为第三方前端；完整对话版文件较大，首次加载需要等待。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "lure-of-the-temptress",
-      "section": "online",
-      "kind": "game",
-      "name": "Lure of the Temptress",
-      "original_name": "Lure of the Temptress",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "freeware",
-      "rights_note": "Revolution 于 2003 年将游戏以 freeware 发布；ScummVM 提供官方免费下载。",
-      "code_license": null,
-      "release_year": 1992,
-      "summary": "Revolution 的第一款点击冒险游戏，也是 Virtual Theatre 角色系统的起点。",
-      "links": [
-        {
-          "label": "ScummWEB 在线玩",
-          "url": "https://scummweb.tsilva.eu/lure-of-the-temptress/play"
-        },
-        {
-          "label": "ScummVM 免费下载",
-          "url": "https://www.scummvm.org/games/"
-        }
-      ],
-      "caution": "即时推进的 NPC 行为与较早期操作可能需要适应。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "doom-shareware",
-      "section": "online",
-      "kind": "game",
-      "name": "DOOM（共享版第一章）",
-      "original_name": "DOOM",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "shareware",
-      "rights_note": "id Software 以 shareware 形式免费分发第一章；完整版仍需购买或持有正版。",
-      "code_license": null,
-      "release_year": 1993,
-      "summary": "第一人称射击的里程碑。Internet Archive 提供第一章共享版的浏览器 DOSBox 版本。",
-      "links": [
-        {
-          "label": "在 Internet Archive 游玩",
-          "url": "https://archive.org/details/DoomsharewareEpisode"
-        }
-      ],
-      "caution": "不要将共享版自由分发理解为整个 DOOM 系列免费；Archive 页面加载可能较慢。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "wolfenstein-3d-shareware",
-      "section": "online",
-      "kind": "game",
-      "name": "Wolfenstein 3D（共享版）",
-      "original_name": "Wolfenstein 3D",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "shareware",
-      "rights_note": "第一章作为 shareware 分发；后续章节与完整版属于商业内容。",
-      "code_license": null,
-      "release_year": 1992,
-      "summary": "id Software 的经典第一人称射击，浏览器内提供共享版章节。",
-      "links": [
-        {
-          "label": "在 Internet Archive 游玩",
-          "url": "https://archive.org/details/msdos_Wolfenstein_3D_1992"
-        }
-      ],
-      "caution": "Archive 上的条目不一定随附清晰的权利说明；请自行确认具体版本。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "commander-keen-marooned-on-mars",
-      "section": "online",
-      "kind": "game",
-      "name": "Commander Keen 1：Marooned on Mars（共享版）",
-      "original_name": "Commander Keen: Invasion of the Vorticons, Episode One: Marooned on Mars",
-      "status": "live",
-      "access": "浏览器",
-      "client": "none",
-      "rights": "shareware",
-      "rights_note": "初代《Commander Keen》第一章为 shareware，可自由分发。",
-      "code_license": null,
-      "release_year": 1990,
-      "summary": "id Software 早期的横版平台游戏，在浏览器中由 DOSBox 运行。",
-      "links": [
-        {
-          "label": "在 Internet Archive 游玩",
-          "url": "https://archive.org/details/commander_keen_volume_one_131"
-        }
-      ],
-      "caution": "共享版仅含第一章；后续章节需要另行购买或使用正版。",
-      "reviewed": "2027-01-01"
-    },
-    {
       "id": "princejs",
       "section": "online",
       "kind": "game",
@@ -505,62 +289,6 @@
         }
       ],
       "caution": "代码开源不等于游戏素材可用；适合学习与自用，公开分发前需确认素材授权。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "ruffle",
-      "section": "online",
-      "kind": "tool",
-      "name": "Ruffle",
-      "original_name": null,
-      "status": "live",
-      "access": "浏览器扩展 / 桌面程序",
-      "client": "none",
-      "rights": "open-code",
-      "rights_note": "Ruffle 以 MIT / Apache-2.0 开源；它不提供游戏内容，只负责运行 Flash。",
-      "code_license": "MIT / Apache-2.0",
-      "summary": "用 Rust 和 WebAssembly 实现的 Flash 模拟器，可直接替换网页中的 Flash 播放器。",
-      "links": [
-        {
-          "label": "官网",
-          "url": "https://ruffle.rs/"
-        },
-        {
-          "label": "下载扩展与桌面版",
-          "url": "https://ruffle.rs/downloads"
-        }
-      ],
-      "caution": "仍处于持续开发中，部分 ActionScript 3 内容与旧站点无法运行。",
-      "reviewed": "2027-01-01"
-    },
-    {
-      "id": "flashpoint-archive",
-      "section": "online",
-      "kind": "tool",
-      "name": "Flashpoint Archive",
-      "original_name": null,
-      "status": "live",
-      "access": "桌面程序",
-      "client": "project-download",
-      "rights": "archive",
-      "rights_note": "启动器、代理与安全组件开源；保存的 20 万+ 游戏/动画各自权利不同，程序开源不等于内容授权。",
-      "code_license": "各组件的开源许可证不同，以项目仓库为准",
-      "summary": "保存网页游戏、动画与交互体验的桌面档案，支持 Flash、Shockwave、HTML5 等多种技术。",
-      "links": [
-        {
-          "label": "官网",
-          "url": "https://flashpointarchive.org/"
-        },
-        {
-          "label": "下载 Flashpoint",
-          "url": "https://flashpointarchive.org/downloads"
-        },
-        {
-          "label": "搜索条目",
-          "url": "https://flashpointarchive.org/search"
-        }
-      ],
-      "caution": "需要安装桌面客户端；先查看项目的使用条款，再决定是否保存/分享具体游戏。",
       "reviewed": "2027-01-01"
     },
     {

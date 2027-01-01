@@ -117,14 +117,36 @@ export function accessCell(e) {
   return `${esc(e.access)}<br><sub>${esc(CLIENTS[e.client] ?? e.client)}</sub>`;
 }
 
-function listItem(e) {
-  const link = firstLink(e);
-  const tag = RIGHTS[e.rights] ?? RIGHTS.unclear;
-  return `- [${esc(e.name)}](${link.url}) - ${esc(e.summary)}（${tag.icon} ${tag.label}）`;
+function extraLinks(e) {
+  const links = e.links
+    .slice(1)
+    .map(({ label, url }) => `[${esc(label)}](${url})`);
+  return links.length > 0 ? links.join(" · ") : "—";
 }
 
-function listItems(entries) {
-  return entries.map(listItem).join("\n");
+function sourceTag(e) {
+  const tag = RIGHTS[e.rights] ?? RIGHTS.unclear;
+  return `${tag.icon} ${tag.label}`;
+}
+
+function onlineTable(entries, firstHeader) {
+  const rows = entries.map((e) => {
+    const link = firstLink(e);
+    return `| [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${esc(CLIENTS[e.client] ?? e.client)} | ${sourceTag(e)} | ${e.reviewed} | ${extraLinks(e)} |`;
+  });
+  return `| ${firstHeader} | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- |
+${rows.join("\n")}`;
+}
+
+function shutdownTable(entries) {
+  const rows = entries.map((e) => {
+    const link = firstLink(e);
+    return `| **${esc(e.game)}** | [${esc(e.name)}](${link.url}) | ${esc(STATUS[e.status] ?? e.status)} | ${esc(e.access)} | ${esc(CLIENTS[e.client] ?? e.client)} | ${sourceTag(e)} | ${e.reviewed} | ${extraLinks(e)} |`;
+  });
+  return `| 游戏 | 项目 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+${rows.join("\n")}`;
 }
 
 export function awesomeListMd(data) {
@@ -132,28 +154,23 @@ export function awesomeListMd(data) {
   const shutdown = data.entries.filter((e) => e.section === "shutdown");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
-  const tools = online.filter((e) => e.kind === "tool");
   const categoryOrder = ["licensed", "open", "official", "community"];
   const categorySections = categoryOrder.map((category) => {
     const entries = shutdown.filter((e) => e.category === category);
     return `### ${CATEGORIES[category].title}
 
-${listItems(entries)}`;
+${shutdownTable(entries)}`;
   });
 
   return `## 线上即玩
 
 ### 游戏站与档案
 
-${listItems(platform)}
+${onlineTable(platform, "名称")}
 
 ### 单款游戏
 
-${listItems(games)}
-
-### 工具
-
-${listItems(tools)}
+${onlineTable(games, "游戏")}
 
 ## 停服重建
 
@@ -164,7 +181,6 @@ export function playNowMd(data) {
   const online = data.entries.filter((e) => e.section === "online");
   const platform = online.filter((e) => e.kind === "platform");
   const games = online.filter((e) => e.kind === "game");
-  const tools = online.filter((e) => e.kind === "tool");
 
   const platformRows = platform.map(
     (e) =>
@@ -174,22 +190,17 @@ export function playNowMd(data) {
     (e) =>
       `| ${onlineGameTitle(e)} | ${yearRange(e)} | ${onlineSummary(e)} | ${rightsMd(e)} | ${linksMd(e.links)} |`
   );
-  const toolRows = tools.map(
-    (e) =>
-      `| **${esc(e.name)}** | ${onlineSummary(e)} | ${rightsMd(e)} | ${linksMd(e.links)} |`
-  );
 
   return `# 线上即玩：打开就能玩的旧游戏
 
 > 自动生成自 [data/entries.json](../data/entries.json)。请修改数据后运行 \`npm run build\`，不要直接编辑本文件。
 
-这里的东西不用你自己搭服务器，打开网页或者装个小工具就能玩。既有单款游戏，也有能玩到一大堆旧游戏的门户、档案馆和模拟器。
+这里的东西不用你自己搭服务器，浏览器里打开就能玩。既有单款游戏，也有能玩到一大堆旧游戏的门户和档案馆。
 
 ## 先看这几句
 
 - **游戏站/档案** 是一个站里有很多游戏。站点能上，不代表站里每个游戏都能随便转载。
 - **单款游戏** 直接指向一个作品。优先选 freeware、shareware、有官方授权或者素材公开的版本。
-- **工具** 只是帮你运行旧内容，不提供游戏。Ruffle 和 Flashpoint 不会让游戏自动变成“随便复制”的东西。
 - 免责声明和标签说明见 [docs/criteria.md](../docs/criteria.md)。
 
 ## 一、游戏站和在线档案
@@ -204,19 +215,12 @@ ${platformRows.join("\n")}
 | --- | --- | --- | --- | --- |
 ${gameRows.join("\n")}
 
-## 三、要先装的工具
-
-| 工具 | 作用与注意 | 授权 | 入口 |
-| --- | --- | --- | --- |
-${toolRows.join("\n")}
-
 ## 几句实在话
 
 1. 先试 **ScummWEB** 或者 Internet Archive 的浏览器版。旧操作、加载慢，能接受再往下玩。
 2. 找特定游戏时，先看有没有官方免费版。比如 Revolution 那几款冒险游戏，ScummVM 上就能直接下。
 3. 别为了“激活”一个免费旧游戏去装破解补丁、修改器，或者来路不明的浏览器扩展。
 4. 聚合站的广告、跳转和“下载”按钮不一定真指向原游戏。能从官网或项目自己的域名下，就从那里下。
-5. 只想怀旧 Flash 的话，先装 **Ruffle**，再去还留着旧内容的官方站点。别去下载站找早就停更的 Flash Player。
 
 ## 相关页面
 

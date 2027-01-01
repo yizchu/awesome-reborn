@@ -9,14 +9,12 @@
 - [线上即玩](#线上即玩)
   - [游戏站与档案](#游戏站与档案)
   - [单款游戏](#单款游戏)
-  - [工具](#工具)
 - [停服重建](#停服重建)
   - [有明确授权](#有明确授权)
   - [开放素材重建](#开放素材重建)
   - [官方重启](#官方重启)
   - [社区项目](#社区项目)
 - [Notes](#notes)
-- [Related](#related)
 - [Contributing](#contributing)
 
 <!-- LIST:START -->
@@ -24,95 +22,84 @@
 
 ### 游戏站与档案
 
-- [Internet Archive · MS-DOS Games](https://archive.org/details/softwarelibrary_msdos_games) - 数千款 MS-DOS 游戏通过 DOSBox 在浏览器里运行，从共享软件到商业作品都有。（🟠 档案 / 第三方）
-- [Internet Archive · The Internet Arcade](https://archive.org/details/internetarcade) - 在浏览器中模拟街机游戏，由 Internet Archive 维护的街机馆藏。（🟠 档案 / 第三方）
-- [ScummWEB](https://scummweb.tsilva.eu/) - 独立的 ScummVM 浏览器前端，内置一个可浏览器运行的小型冒险游戏库（含 freeware 与演示版），也支持导入自己的游戏包。（🟢 官方免费）
-- [Newgrounds](https://www.newgrounds.com/games) - 老牌 Flash 与 HTML5 游戏社区，保留了大量作者自行上传的经典作品，旧内容可由 Ruffle 运行。（🟢 官方运营）
-- [Armor Games](https://armorgames.com/) - 老牌网页游戏门户，仍保留许多 Flash 游戏（页面会标注 Flash），可用 Ruffle 游玩。（🟢 官方运营）
-- [Nitrome](https://www.nitrome.com/all-games/) - 英国像素风网页游戏工作室，官方把 30 多款经典 Flash 游戏转换成了 HTML5，可直接在线玩。（🟢 官方运营）
-- [Coolmath Games](https://www.coolmathgames.com/) - 老牌益智游戏站，旧 Flash 游戏可通过 Ruffle 运行，并保存了 Poptropica。（🟢 官方运营）
-- [Miniclip](https://www.miniclip.com/) - 老牌网页小游戏门户，仍可玩到多款经典休闲游戏。（🟢 官方运营）
-- [Kuakua 游戏区](https://kuakua.app/zh-CN/games/space-cadet-pinball) - 中文心理与益智工具站，游戏区提供 3D Pinball 等点开即玩的怀旧内容。（🟠 档案 / 第三方）
-- [MiniGamesVille](https://minigamesville.com/) - 聚合大量免费小游戏的英文站点，覆盖许多轻度怀旧玩法。（🟠 档案 / 第三方）
-- [ClassicReload](https://classicreload.com/) - 提供 6000 多款 DOS、Windows 与主机游戏的浏览器模拟，包括《俄勒冈之旅》《文明》《波斯王子》等。（🟠 档案 / 第三方）
+| 名称 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Internet Archive · MS-DOS Games](https://archive.org/details/softwarelibrary_msdos_games) | 在线 | 浏览器 | 无需原始客户端 | 🟠 档案 / 第三方 | 2027-01-01 | [Internet Archive](https://archive.org/) |
+| [Internet Archive · The Internet Arcade](https://archive.org/details/internetarcade) | 在线 | 浏览器 | 无需原始客户端 | 🟠 档案 / 第三方 | 2027-01-01 | — |
+| [ScummWEB](https://scummweb.tsilva.eu/) | 在线 | 浏览器 | 无需原始客户端 | 🟢 官方免费 | 2027-01-01 | [ScummVM 免费游戏列表](https://www.scummvm.org/games/) · [项目源码](https://github.com/tsilva/scummweb) |
+| [Newgrounds](https://www.newgrounds.com/games) | 在线 | 浏览器 | 无需原始客户端 | 🟢 官方运营 | 2027-01-01 | — |
+| [Armor Games](https://armorgames.com/) | 在线 | 浏览器 | 无需原始客户端 | 🟢 官方运营 | 2027-01-01 | — |
+| [Nitrome](https://www.nitrome.com/all-games/) | 在线 | 浏览器 | 无需原始客户端 | 🟢 官方运营 | 2027-01-01 | — |
+| [Coolmath Games](https://www.coolmathgames.com/) | 在线 | 浏览器 | 无需原始客户端 | 🟢 官方运营 | 2027-01-01 | [Poptropica 专区](https://www.coolmathgames.com/0-poptropica) |
+| [Miniclip](https://www.miniclip.com/) | 在线 | 浏览器 | 无需原始客户端 | 🟢 官方运营 | 2027-01-01 | — |
+| [Kuakua 游戏区](https://kuakua.app/zh-CN/games) | 在线 | 浏览器 | 无需原始客户端 | 🟠 档案 / 第三方 | 2027-01-01 | [3D Pinball 页面](https://kuakua.app/zh-CN/games/space-cadet-pinball) |
+| [MiniGamesVille](https://minigamesville.com/) | 在线 | 浏览器 | 无需原始客户端 | 🟠 档案 / 第三方 | 2027-01-01 | — |
+| [ClassicReload](https://classicreload.com/) | 在线 | 浏览器 | 无需原始客户端 | 🟠 档案 / 第三方 | 2027-01-01 | — |
 
 ### 单款游戏
 
-- [三维弹球：太空军校生](https://kuakua.app/zh-CN/games/space-cadet-pinball) - Windows 95 自带的弹珠台。有人把引擎逆向出来，做出了能重新编译、也能在浏览器里跑的版本。（🟠 档案 / 第三方）
-- [Poptropica](https://www.coolmathgames.com/0-poptropica) - Flash 时代的冒险游戏。2024 年原站并入 Coolmath Games，岛还在，能接着玩。（🟢 官方运营）
-- [Beneath a Steel Sky](https://scummweb.tsilva.eu/beneath-a-steel-sky/play) - 赛博朋克点击冒险。2003 年 Revolution 把它作为免费软件放出来，ScummVM 能下，也能在浏览器里玩。（🟢 官方免费）
-- [Flight of the Amazon Queen](https://scummweb.tsilva.eu/flight-of-the-amazon-queen/play) - B 级片风格的丛林冒险喜剧。可以在浏览器中通过 ScummWEB 游玩，或下载 freeware 版本配合 ScummVM。（🟢 官方免费）
-- [Lure of the Temptress](https://scummweb.tsilva.eu/lure-of-the-temptress/play) - Revolution 的第一款点击冒险游戏，也是 Virtual Theatre 角色系统的起点。（🟢 官方免费）
-- [DOOM（共享版第一章）](https://archive.org/details/DoomsharewareEpisode) - 第一人称射击的里程碑。Internet Archive 提供第一章共享版的浏览器 DOSBox 版本。（🟢 共享软件）
-- [Wolfenstein 3D（共享版）](https://archive.org/details/msdos_Wolfenstein_3D_1992) - id Software 的经典第一人称射击，浏览器内提供共享版章节。（🟢 共享软件）
-- [Commander Keen 1：Marooned on Mars（共享版）](https://archive.org/details/commander_keen_volume_one_131) - id Software 早期的横版平台游戏，在浏览器中由 DOSBox 运行。（🟢 共享软件）
-- [Prince of Persia (PrinceJS)](https://princejs.com/) - 用 HTML5/JavaScript 重写的初代《波斯王子》（MS-DOS 版），支持键盘、触屏与手柄。（🟡 仅代码开源）
-
-### 工具
-
-- [Ruffle](https://ruffle.rs/) - 用 Rust 和 WebAssembly 实现的 Flash 模拟器，可直接替换网页中的 Flash 播放器。（🟡 仅代码开源）
-- [Flashpoint Archive](https://flashpointarchive.org/) - 保存网页游戏、动画与交互体验的桌面档案，支持 Flash、Shockwave、HTML5 等多种技术。（🟠 档案 / 第三方）
+| 游戏 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Prince of Persia (PrinceJS)](https://princejs.com/) | 在线 | 浏览器 | 无需原始客户端 | 🟡 仅代码开源 | 2027-01-01 | [源码与说明](https://github.com/oklemenz/PrinceJS) |
 
 ## 停服重建
 
 ### 有明确授权
 
-- [Homecoming](https://forums.homecomingservers.com/getting-started/) - NCSoft 2012 年关了 City of Heroes。Homecoming 2024 年拿到 NCSOFT 的有限授权，现在还在开服。（🟢 明确授权）
+| 游戏 | 项目 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **City of Heroes** | [Homecoming](https://forums.homecomingservers.com/getting-started/) | 在线 | 项目启动器 | 项目启动器提供 | 🟢 明确授权 | 2027-01-01 | [NCSOFT 授权公告](https://forums.homecomingservers.com/topic/47223-ncsoft-homecoming-license-announcement/) · [Homecoming 论坛](https://forums.homecomingservers.com/) |
 
 ### 开放素材重建
 
-- [Groddle Afternoon](https://groddleafternoon.com/play/online/) - Glitch 的美术和服务器代码公开后，有人用它们重做的网页版。能单机，也能注册后和别人一起玩。（🟢 开放素材）
-- [Odd Giants](https://oddgiants.com/downloads) - 用现代引擎重制的 Glitch 共享世界，提供 Windows/Linux/macOS 桌面版。（🟢 开放素材）
+| 游戏 | 项目 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Glitch** | [Groddle Afternoon](https://groddleafternoon.com/play/online/) | 在线 | 浏览器 | 无需原始客户端 | 🟢 开放素材 | 2027-01-01 | [各 Glitch 重建项目对比](https://groddleafternoon.com/compare/) · [GitHub 组织](https://github.com/TinyBitAdventures/groddle-afternoon) |
+| **Glitch** | [Odd Giants](https://oddgiants.com/downloads) | Alpha | 桌面客户端 | 项目提供下载 | 🟢 开放素材 | 2027-01-01 | [项目主页](https://oddgiants.com/) |
 
 ### 官方重启
 
-- [Defiance（Fawkes Games）](https://fawkesgames.com/en/defiance/) - Gamigo 于 2021 年关闭 Defiance；Fawkes Games 接手后重启，基础游戏与 5 个 DLC 免费提供。（🟢 官方运营）
-- [GrandChase / GrandChase Classic](https://gcc.playpark.com/) - 2015 年停服后由 KOG 重启；Steam 全球版 GrandChase 于 2021-07-28 上线，部分亚洲渠道使用 GrandChase Classic 名称。（🟢 官方运营）
-- [Gigantic: Rampage Edition](https://www.gogigantic.com/) - 原 5v5 英雄射击 MMO 于 2018 年停服，2024 年以买断制 Rampage Edition 回归，支持跨平台联机。（🟢 官方运营）
+| 游戏 | 项目 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Defiance** | [Defiance（Fawkes Games）](https://fawkesgames.com/en/defiance/) | 在线 | Fawkes Hub 启动器 | 项目启动器提供 | 🟢 官方运营 | 2027-01-01 | [Fawkes Games 首页](https://fawkesgames.com/) |
+| **Grand Chase** | [GrandChase / GrandChase Classic](https://gcc.playpark.com/) | 在线 | Steam / 官方平台 | 项目提供下载 | 🟢 官方运营 | 2027-01-01 | [Steam 全球版](https://store.steampowered.com/app/985810/GrandChase/) |
+| **Gigantic** | [Gigantic: Rampage Edition](https://www.gogigantic.com/) | 在线 | PC / 主机商店 | 项目提供下载 | 🟢 官方运营 | 2027-01-01 | [Arc Games 商店页](https://www.arcgames.com/en/store/gigantic-rampage-edition/4419) |
 
 ### 社区项目
 
-- [Toontown Rewritten](https://www.toontownrewritten.com/) - 迪士尼 2013 年关了 Toontown Online。粉丝按公开资料重建了一个免费服，一直开到现在。（🟡 社区项目）
-- [Toontown: Corporate Clash](https://corporateclash.net/) - 另一个长期运行的 Toontown 粉丝服务器，重做平衡并加入大量新内容，免费游玩。（🟡 社区项目）
-- [Club Penguin Journey](https://cpjourney.net/) - 目前较活跃的 Club Penguin 私服，直接在浏览器中游玩，支持注册、好友与定期活动。（🟡 社区项目）
-- [The Legend of Pirates Online](https://tlopo.com/) - Pirates of the Caribbean Online 的粉丝重制服务器，免费运营，包含原作内容与多年新增内容。（🟡 社区项目）
-- [Darkflame Universe](https://www.darkflameuniverse.org/) - LEGO Universe 的服务器模拟器，已开源；玩家需要 LEGO Universe 1.10.64 客户端并自行搭建服务器。（🟡 仅代码开源）
-- [FreeSO Archive](https://freeso.org/freeso-archive/) - The Sims Online / FreeSO 的最终归档版：可单机探索 Sunrise Crater 的 14,000 多个地块，也可一键自建服务器与朋友联机。官方 FreeSO 服务器不会回归。（🟡 仅代码开源）
-- [Return of Reckoning](https://returnofreckoning.com/) - Warhammer Online 的长期粉丝重生服务器，免费运营，持续增加地下城、64 位客户端与图形更新。（🟡 社区项目）
-- [Bezgelor](https://bezgelor.com/) - WildStar 的开源社区服务器，2026 年 11 月发布 1.0；需要自备约 30 GB 的 WildStar 客户端。（🟡 仅代码开源）
-- [MHServerEmu](https://github.com/Crypto137/MHServerEmu) - Marvel Heroes 的服务器模拟器，反向工程实现，面向研究与自建服务器；支持多个客户端版本。（🟡 仅代码开源）
-- [Oxide](https://github.com/soir20/oxide) - 兼容 2014 年版 Clone Wars Adventures 客户端的开源服务器（Rust），用于研究与自建。（🟡 仅代码开源）
-- [Force Arena Reborn](https://forcearena.net/) - Star Wars: Force Arena 关服后，粉丝把服务器重新做出来了。有安卓、Windows 和 iOS 版。（🟡 社区项目）
-- [Commander Reborn](https://swcreborn.online/?game=commander) - Star Wars: Commander 的粉丝重建版本，提供 Android APK 与网页客户端，恢复基地建设与战斗。（🔴 待核实）
-- [SWG Legends](https://swglegends.com/play) - Star Wars Galaxies 的 NGE 时代粉丝服务器；启动器可直接安装客户端，官方称无需原版光盘。（🟡 社区项目）
-- [Star Wars Galaxies: New Foundations](https://www.swgnfs.com/) - SWGEmu 社区的后继项目，加入 Jump to Lightspeed、Kashyyyk、Mustafar 等。Closed Alpha 1 于 2026-10-25 结束，之后进入基础设施重建；尚未公开开服。（🟡 社区项目）
-- [OpenRSC](https://rsc.vet/) - 通过开源协作与黑盒逆向工程重建的 RuneScape Classic 服务器/客户端框架，提供公开服务器与自建选项。（🟡 仅代码开源）
-- [Ephinea](https://ephinea.pioneer2.net/) - 长期运行的 Phantasy Star Online: Blue Burst 私服，免费，提供原版体验与少量便利性调整。（🟡 社区项目）
-- [Rising Hub](https://risinghub.net/) - 恢复 EA 于 2015 年关闭的 Battlefield Heroes；项目仍在发布内容更新。（🟡 社区项目）
-- [Soapbox Race World](https://soapboxrace.world/) - Need for Speed: World 的粉丝服务器生态；启动器负责安装游戏并连接多个社区服务器。（🟡 社区项目）
-- [OpenFusion](https://openfusion.dev/) - FusionFall 的反向工程服务器与启动器；启动器默认连接两个公共服务器，也可自建。（🟡 仅代码开源）
-- [Hardline Dreams / mxo-hd](https://github.com/hdneo/mxo-hd) - The Matrix Online 的 C# 服务器模拟器，基于零售客户端的数据包捕获与逆向分析重建；仓库在 2026 年仍有更新，另有现代化分支。（🟡 仅代码开源）
+| 游戏 | 项目 | 状态 | 获取 | 客户端 | 来源 | 核对 | 链接 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Toontown Online** | [Toontown Rewritten](https://www.toontownrewritten.com/) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 社区项目 | 2027-01-01 | [最新版本说明](https://www.toontownrewritten.com/news) |
+| **Toontown Online** | [Toontown: Corporate Clash](https://corporateclash.net/) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 社区项目 | 2027-01-01 | [FAQ](https://corporateclash.net/help/faq) |
+| **Club Penguin** | [Club Penguin Journey](https://cpjourney.net/) | 在线 | 浏览器 | 无需原始客户端 | 🟡 社区项目 | 2027-01-01 | [直接进入游戏](https://play.cpjourney.net/) |
+| **Pirates of the Caribbean Online** | [The Legend of Pirates Online](https://tlopo.com/) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 社区项目 | 2027-01-01 | [下载页](https://tlopo.com/play/) |
+| **LEGO Universe** | [Darkflame Universe](https://www.darkflameuniverse.org/) | 在线 | 客户端 + 自建服务器 | 需自备原版客户端 | 🟡 仅代码开源 | 2027-01-01 | [DarkflameServer 源码](https://github.com/DarkflameUniverse/DarkflameServer) |
+| **The Sims Online** | [FreeSO Archive](https://freeso.org/freeso-archive/) | 在线 | 客户端 + 自建服务器 | 项目提供下载 | 🟡 仅代码开源 | 2027-01-01 | [FreeSO 源码](https://github.com/riperiperi/FreeSO) |
+| **Warhammer Online: Age of Reckoning** | [Return of Reckoning](https://returnofreckoning.com/) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 社区项目 | 2027-01-01 | [安装说明](https://returnofreckoning.com/en/how-to-install) |
+| **WildStar** | [Bezgelor](https://bezgelor.com/) | 在线 | 客户端 + 启动器 | 需自备原版客户端 | 🟡 仅代码开源 | 2027-01-01 | [下载与连接指引](https://bezgelor.com/download) · [源码](https://github.com/Bezgelor/bezgelor) |
+| **Marvel Heroes** | [MHServerEmu](https://github.com/Crypto137/MHServerEmu) | 测试中 | 自建服务器 | 需自备原版客户端 | 🟡 仅代码开源 | 2027-01-01 | [项目站点](https://crypto137.github.io/MHServerEmu/) |
+| **Star Wars: Clone Wars Adventures** | [Oxide](https://github.com/soir20/oxide) | 可自建 | 自建服务器 | 需自备原版客户端 | 🟡 仅代码开源 | 2027-01-01 | — |
+| **Star Wars: Force Arena** | [Force Arena Reborn](https://forcearena.net/) | 在线 | Android / Windows / iOS | 项目提供下载 | 🟡 社区项目 | 2027-01-01 | [安装说明](https://forcearena.net/#download) |
+| **Star Wars: Commander** | [Commander Reborn](https://swcreborn.online/?game=commander) | 在线 | Android + 浏览器 | 项目提供下载 | 🔴 待核实 | 2027-01-01 | [S-Platform 首页](https://swcreborn.online/) |
+| **Star Wars Galaxies** | [SWG Legends](https://swglegends.com/play) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 社区项目 | 2027-01-01 | [官网](https://swglegends.com/) |
+| **Star Wars Galaxies** | [Star Wars Galaxies: New Foundations](https://www.swgnfs.com/) | Alpha | Alpha 测试（需资格） | 项目提供下载 | 🟡 社区项目 | 2027-01-01 | [更新日志](https://www.swgnfs.com/updates) |
+| **RuneScape Classic** | [OpenRSC](https://rsc.vet/) | 在线 | 客户端 / 自建服务器 | 项目提供下载 | 🟡 仅代码开源 | 2027-01-01 | [GitLab 源码](https://gitlab.com/openrsc/openrsc) · [GitHub 镜像](https://github.com/Open-RSC/Core-Framework) |
+| **Phantasy Star Online: Blue Burst** | [Ephinea](https://ephinea.pioneer2.net/) | 在线 | 客户端 + 账号 | 项目提供下载 | 🟡 社区项目 | 2027-01-01 | [社区 Wiki](https://wiki.pioneer2.net/) |
+| **Battlefield Heroes** | [Rising Hub](https://risinghub.net/) | 在线 | 项目客户端 | 项目提供下载 | 🟡 社区项目 | 2027-01-01 | [新闻](https://risinghub.net/news) |
+| **Need for Speed: World** | [Soapbox Race World](https://soapboxrace.world/) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 社区项目 | 2027-01-01 | [GitHub 组织](https://github.com/SoapboxRaceWorld) |
+| **FusionFall** | [OpenFusion](https://openfusion.dev/) | 在线 | 项目启动器 | 项目启动器提供 | 🟡 仅代码开源 | 2027-01-01 | [下载启动器](https://openfusion.dev/download/) · [GitHub 源码](https://github.com/OpenFusionProject/OpenFusion) |
+| **The Matrix Online** | [Hardline Dreams / mxo-hd](https://github.com/hdneo/mxo-hd) | 可自建 | 自建服务器 | 需自备原版客户端 | 🟡 仅代码开源 | 2027-01-01 | [现代化分支](https://github.com/0xmp3/mxo-hd) |
 <!-- LIST:END -->
 
 ## Notes
 
 - 这里只存文字和链接，不放客户端、ROM、安装包或破解。
 - 很多社区项目没有官方授权。标签只说明来源，不替你判断合不合法。
-- README 只给入口和一句说明。客户端要求、风险、更多链接在 [线上即玩](games/play-now.md) 和 [停服重建](games/revived.md) 的详细页里。
+- README 只列入口和基本信息。客户端要求、风险、说明和更多链接在 [线上即玩](games/play-now.md) 和 [停服重建](games/revived.md) 的详细页里。
 - 项目会关、会改名、会被权利人找上门。状态以官网为准。
-
-## Related
-
-- [观察名单](games/watchlist.md)：有线索，但还没核实清楚的项目。
-- [免责声明与标签说明](docs/criteria.md)：标签怎么读，哪些责任我们不承担。
-- [路线图](docs/roadmap.md)：接下来做什么。
 
 ## Contributing
 
-欢迎提 PR。格式照这个来：
-
-```text
-- [名称](链接) - 一句话说明（🟢 标签）
-```
+欢迎提 PR。所有内容都在 [data/entries.json](data/entries.json)，改完跑 `npm run check`，README 里的表格会自动生成。
 
 别发客户端、ROM、安装包、补丁、破解，或者没来源的网盘链接。具体规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。

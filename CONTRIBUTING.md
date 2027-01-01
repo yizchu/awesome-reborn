@@ -97,7 +97,7 @@ npm run build
 字段含义：
 
 - `section`：`online` 或 `shutdown`；
-- `kind`：只给线上条目，`platform` / `game` / `tool`；
+- `kind`：只给线上条目，`platform` / `game`；
 - `category`：只给停服条目，`licensed` / `open` / `official` / `community`；
 - `status`：`live` / `beta` / `alpha` / `preserved` / `self-host`；
 - `rights`：标签的意思见 [docs/criteria.md](docs/criteria.md)；
