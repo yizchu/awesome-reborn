@@ -25,8 +25,8 @@
 | 官方免费 | `freeware` | 权利方把完整游戏免费开放 | Revolution 的几款冒险游戏 |
 | 共享软件 | `shareware` | 权利方允许免费开放试玩版或其中一章 | DOOM、Wolfenstein 3D、Commander Keen |
 | 仅代码开源 | `open-code` | 代码有开源许可，但客户端、美术、商标未公开 | Bezgelor、MHServerEmu、Oxide |
-| 社区项目 | `fan` | 玩家自己做的，没找到授权；或者项目自己就说和权利方无关 | Toontown Rewritten、Club Penguin Journey |
+| 社区项目 | `fan` | 玩家自己做的 | Toontown Rewritten、Club Penguin Journey |
 | 档案 / 第三方 | `archive` | 图书馆、保存站、聚合站；里面每个游戏情况不同 | Internet Archive、Kuakua、ClassicReload |
-| 待核实 | `unclear` | 授权、收费或者谁在运营，说不清楚 | Commander Reborn |
+| 待核实 | `unclear` | 不清楚授权、收费或者谁在运营 | Commander Reborn |
 
 **一句话：服务器代码用 AGPL/MIT 开源，不代表游戏客户端、图片、音乐、角色和商标也能复制。**
