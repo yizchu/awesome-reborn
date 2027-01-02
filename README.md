@@ -114,6 +114,8 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Eudora** | [Eudora 7.2](https://github.com/HansWurst81675/Eudora7.2) | 在线 | 社区继续维护的 Eudora 邮件客户端分支，保留了老式本地邮件工作流。 | 社区项目 | 2027-01-01 |
 | **Picasa** | [PicasaPy](https://github.com/sanchomuzax/PicasaPy) | 测试中 | 用 Python/Qt 重写的 Picasa 3.9，支持相册、基础编辑和 .picasa.ini；老照片管理还在。 | 仅代码开源 | 2027-01-01 |
 | **QQ宠物** | [QQ宠物（手机QQ）](https://im.qq.com/) | 在线 | 腾讯在 2026 年 7 月把 QQ 宠物放回手机 QQ，支持 AI 性格和好友互动。 | 官方运营 | 2027-01-01 |
+| **千千静听** | [TTPlayer (Thousand Tunes Player)](https://github.com/Sonic853/TTPlayer) | 在线 | 千千静听 5.7.9 的社区复刻版，保留本地播放、歌词和任务栏控制，在线来源走插件。 | 仅代码开源 | 2027-01-02 |
+| **虾米音乐** | [快乐虾米 (HappyShrimp)](https://www.happyshrimp.cn/) | 在线 | 虾米音乐停运五年后，阿里在 2026 年 11 月推出 AI 音乐创作 App 快乐虾米。 | 官方运营 | 2027-01-02 |
 <!-- LIST:END -->
 
 ## Contributing
