@@ -79,6 +79,10 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **千年** | [千年：归来](https://play.google.com/store/apps/details?id=com.lulingame.qnss.gp&hl=zh) | 在线 | Actoz 正版授权的《千年》重制手游，原版国服 2006 年停服；新版已上架移动商店。 | 官方运营 | 2027-01-01 |
 | **QQ音速** | [R2Beat：音速觉醒](https://store.steampowered.com/app/1630280/R2Beat/) | 在线 | 《QQ音速》停服后的官方重制版，保留音乐竞速玩法，2022 年上架 Steam。 | 官方运营 | 2027-01-01 |
 | **泡泡战士** | [BubbleFighter CN0280 Server](https://github.com/K1roSama/BubbleFighter_CN0280_Server) | 可自建 | 面向国服 BubbleFighter 0.2.80.1 客户端的 Windows 服务端实现，用来研究或自建怀旧服。 | 仅代码开源 | 2027-01-01 |
+| **There** | [There.com (ThereTNG)](https://www.there.com/) | 在线 | 3D 社交虚拟世界 There.com；2010 年关服、2012 年重新开服，现在正在测试新一代客户端 ThereTNG。 | 官方运营 | 2027-01-02 |
+| **Bin Weevils** | [Bin Weevils Rewritten](https://bwrewritten.net/) | 测试中 | Bin Weevils 的粉丝复活版，2021 年上线；现在公开 Beta，能进 Nest、玩小游戏、装饰房间。 | 社区项目 | 2027-01-02 |
+| **Free Realms** | [Free Realms Expanded](https://github.com/FadedSociety/free-realms-expanded) | 测试中 | 用 Rust 重写的 Free Realms 服务端，附启动器和内容工具；可以自己开服或联机。 | 仅代码开源 | 2027-01-02 |
+| **Pet Society** | [Pet Town](https://github.com/TaskaPaska/pet-town) | 测试中 | Pet Society 的私人联机版，2026 年底上线；用浏览器经 Ruffle 运行，支持账号、存档和实时联机。 | 仅代码开源 | 2027-01-02 |
 
 ## 网站重建
 

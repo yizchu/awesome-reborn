@@ -1955,6 +1955,114 @@
       ],
       "caution": "入口是手机 QQ 搜索“QQ宠物”；不是原 PC 版，老宠物数据没有。",
       "reviewed": "2027-01-01"
+    },
+    {
+      "id": "there",
+      "section": "shutdown",
+      "category": "official",
+      "name": "There.com (ThereTNG)",
+      "game": "There",
+      "original_name": "There",
+      "status": "live",
+      "access": "Windows / macOS",
+      "client": "project-download",
+      "rights": "official",
+      "rights_note": "Makena Technologies 官方运营；There.com 2010 年关服后，2012 年重新开服，2026 年开始测试新一代客户端 ThereTNG。",
+      "code_license": null,
+      "release_year": 2003,
+      "shutdown_year": 2010,
+      "summary": "3D 社交虚拟世界 There.com；2010 年关服、2012 年重新开服，现在正在测试新一代客户端 ThereTNG。",
+      "links": [
+        {
+          "label": "There.com",
+          "url": "https://www.there.com/"
+        },
+        {
+          "label": "官方博客",
+          "url": "https://there.blog/"
+        }
+      ],
+      "caution": "ThereTNG 还在 Beta；虚拟世界内的订阅和虚拟物品消费要自己看清。",
+      "reviewed": "2027-01-02"
+    },
+    {
+      "id": "bin-weevils-rewritten",
+      "section": "shutdown",
+      "category": "community",
+      "name": "Bin Weevils Rewritten",
+      "game": "Bin Weevils",
+      "original_name": "Bin Weevils",
+      "status": "beta",
+      "access": "浏览器",
+      "client": "none",
+      "rights": "fan",
+      "rights_note": "玩家自制的 Bin Weevils 复活项目；不是原公司官方。",
+      "code_license": "未公开",
+      "release_year": 2007,
+      "shutdown_year": 2021,
+      "summary": "Bin Weevils 的粉丝复活版，2021 年上线；现在公开 Beta，能进 Nest、玩小游戏、装饰房间。",
+      "links": [
+        {
+          "label": "BW Rewritten",
+          "url": "https://bwrewritten.net/"
+        }
+      ],
+      "caution": "不是官方；Alpha/Beta 功能还不全；旧账号和数据不会回来。",
+      "reviewed": "2027-01-02"
+    },
+    {
+      "id": "free-realms-expanded",
+      "section": "shutdown",
+      "category": "community",
+      "name": "Free Realms Expanded",
+      "game": "Free Realms",
+      "original_name": "Free Realms",
+      "status": "beta",
+      "access": "Windows 客户端",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "Free Realms 的开源复活项目，代码以 AGPL-3.0 发布；不是 SOE 官方。",
+      "code_license": "AGPL-3.0",
+      "release_year": 2009,
+      "shutdown_year": 2014,
+      "summary": "用 Rust 重写的 Free Realms 服务端，附启动器和内容工具；可以自己开服或联机。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/FadedSociety/free-realms-expanded"
+        },
+        {
+          "label": "启动器",
+          "url": "https://github.com/FadedSociety/free-realms-launcher"
+        }
+      ],
+      "caution": "不是 SOE 官方；需要项目启动器；还在 Beta，内容和稳定性有限。",
+      "reviewed": "2027-01-02"
+    },
+    {
+      "id": "pet-town",
+      "section": "shutdown",
+      "category": "community",
+      "name": "Pet Town",
+      "game": "Pet Society",
+      "original_name": "Pet Society",
+      "status": "beta",
+      "access": "浏览器 / 自建",
+      "client": "project-download",
+      "rights": "open-code",
+      "rights_note": "Pet Society 的私人服务器项目，代码以 GPL-3.0 发布；不是 EA/Playfish 官方。",
+      "code_license": "GPL-3.0",
+      "release_year": 2008,
+      "shutdown_year": 2013,
+      "summary": "Pet Society 的私人联机版，2026 年底上线；用浏览器经 Ruffle 运行，支持账号、存档和实时联机。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TaskaPaska/pet-town"
+        }
+      ],
+      "caution": "需要 Docker；目前是双人/小规模私服；不是 EA/Playfish 官方。",
+      "reviewed": "2027-01-02"
     }
   ]
 }
