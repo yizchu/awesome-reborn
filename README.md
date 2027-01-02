@@ -83,6 +83,9 @@ AI使复活过去的游戏、网站、应用成为可能，于是我们构建了
 | **Bin Weevils** | [Bin Weevils Rewritten](https://bwrewritten.net/) | 测试中 | Bin Weevils 的粉丝复活版，2021 年上线；现在公开 Beta，能进 Nest、玩小游戏、装饰房间。 | 社区项目 | 2027-01-02 |
 | **Free Realms** | [Free Realms Expanded](https://github.com/FadedSociety/free-realms-expanded) | 测试中 | 用 Rust 重写的 Free Realms 服务端，附启动器和内容工具；可以自己开服或联机。 | 仅代码开源 | 2027-01-02 |
 | **Pet Society** | [Pet Town](https://github.com/TaskaPaska/pet-town) | 测试中 | Pet Society 的私人联机版，2026 年底上线；用浏览器经 Ruffle 运行，支持账号、存档和实时联机。 | 仅代码开源 | 2027-01-02 |
+| **龙族** | [Dragon Raja](https://github.com/FungCoder/dragonraja) | 测试中 | 把 2001 年的《龙族》重做到 Windows/MySQL；仓库提供客户端、服务端源码和数据库文件。 | 社区项目 | 2027-01-02 |
+| **劲乐团** | [O2Jam Single Player Server](https://github.com/nov30th/O2jamSinglePlayerServer) | 已保存 | 配原版客户端使用的《劲乐团》单机服务器，可以离线跑原曲和原谱面。 | 仅代码开源 | 2027-01-02 |
+| **QQ飞行岛** | [openNanaimo](https://github.com/Rudeus-x-Sylphy/openNanaimo) | 测试中 | 给旧版 QQ飞行岛客户端补本地协议适配和 Windows 启动器；正在恢复角色、任务、商店、住房和地宫。 | 仅代码开源 | 2027-01-02 |
 
 ## 网站重建
 

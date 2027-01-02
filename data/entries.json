@@ -2063,6 +2063,85 @@
       ],
       "caution": "需要 Docker；目前是双人/小规模私服；不是 EA/Playfish 官方。",
       "reviewed": "2027-01-02"
+    },
+    {
+      "id": "dragon-raja",
+      "section": "shutdown",
+      "category": "community",
+      "name": "Dragon Raja",
+      "game": "龙族",
+      "original_name": "Dragon Raja",
+      "status": "beta",
+      "access": "Windows / MySQL 自建",
+      "client": "own-client",
+      "rights": "fan",
+      "rights_note": "2000 年《龙族》的社区代码重制项目；没有看到许可证，也不是官方。",
+      "code_license": "未声明",
+      "release_year": 2001,
+      "shutdown_year": 2014,
+      "summary": "把 2001 年的《龙族》重做到 Windows/MySQL；仓库提供客户端、服务端源码和数据库文件。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/FungCoder/dragonraja"
+        },
+        {
+          "label": "功能分支",
+          "url": "https://github.com/otkdl/dragonraja"
+        }
+      ],
+      "caution": "不是官方；仓库不含完整游戏资源；需要自己搭 MySQL 和准备资源。",
+      "reviewed": "2027-01-02"
+    },
+    {
+      "id": "o2jam-single-player",
+      "section": "shutdown",
+      "category": "community",
+      "name": "O2Jam Single Player Server",
+      "game": "劲乐团",
+      "original_name": "O2Jam",
+      "status": "preserved",
+      "access": "Windows 单机",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "社区做的《劲乐团》单机服务器，代码以 Apache-2.0 发布；不是官方。",
+      "code_license": "Apache-2.0",
+      "release_year": 2005,
+      "shutdown_year": 2008,
+      "summary": "配原版客户端使用的《劲乐团》单机服务器，可以离线跑原曲和原谱面。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nov30th/O2jamSinglePlayerServer"
+        }
+      ],
+      "caution": "仓库已归档，最后更新停在 2019；需要自备原版客户端；只有单机，没有多人。",
+      "reviewed": "2027-01-02"
+    },
+    {
+      "id": "open-nanaimo",
+      "section": "shutdown",
+      "category": "community",
+      "name": "openNanaimo",
+      "game": "QQ飞行岛",
+      "original_name": "Nanaimo",
+      "status": "beta",
+      "access": "Windows 自建",
+      "client": "own-client",
+      "rights": "open-code",
+      "rights_note": "QQ飞行岛旧客户端的社区本地协议适配项目，代码以 AGPL-3.0 发布；不是官方。",
+      "code_license": "AGPL-3.0",
+      "release_year": 2008,
+      "shutdown_year": 2014,
+      "summary": "给旧版 QQ飞行岛客户端补本地协议适配和 Windows 启动器；正在恢复角色、任务、商店、住房和地宫。",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Rudeus-x-Sylphy/openNanaimo"
+        }
+      ],
+      "caution": "非官方；需要旧版客户端；部分内容还在恢复，不是开箱即玩的正式服。",
+      "reviewed": "2027-01-02"
     }
   ]
 }
